@@ -1,0 +1,67 @@
+﻿# lingo.lab
+
+Ứng dụng học tiếng Anh và tiếng Trung bằng PHP, MySQL, CSS và JavaScript. Có thể chạy trên XAMPP hoặc hosting PHP/MySQL như InfinityFree.
+
+## Chạy ứng dụng
+
+1. Bật Apache và MySQL trong XAMPP Control Panel.
+2. Mở `http://localhost/project/Englishstudy/English-Study/`.
+3. Tạo tài khoản từ trang đăng nhập.
+
+Trang đăng ký mở trực tiếp tại `http://localhost/project/Englishstudy/English-Study/register.php` (hoặc bấm tab **Tạo tài khoản** ở trang đăng nhập).
+
+## Tài khoản thử nghiệm
+
+- Tên: `admin1`
+- Email / đăng nhập: `admin1@example.test`
+- Số điện thoại / đăng nhập: `0900000001`
+- Mật khẩu: `Admin1Test!`
+
+Đây là tài khoản học thử thông thường, chưa có quyền quản trị riêng.
+
+MySQL XAMPP trên máy này chạy cổng `3307` vì MySQL Server 8.0 riêng đang dùng cổng `3306`. Có thể đổi kết nối bằng các biến `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASS` trong `includes/config.local.php` (file này không được đưa lên Git).
+
+## Triển khai lên InfinityFree
+
+1. Tạo MySQL database trong control panel của InfinityFree. Lấy đúng database host, database name, username và password ở đó; thông tin này khác với MySQL XAMPP.
+2. Sau lần deploy đầu, tạo `includes/config.local.php` trên hosting (qua FTP) dựa trên `includes/config.local.example.php`. Điền thông tin InfinityFree và đặt `DB_CREATE_DATABASE` thành `'0'`. Không commit hoặc chia sẻ file có mật khẩu thật.
+3. Trong GitHub repository, vào **Settings → Secrets and variables → Actions → New repository secret** và tạo `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD`, `FTP_SERVER_DIR`. Dùng FTP hostname/username/password trong control panel; `FTP_SERVER_DIR` thường là `/htdocs/` nhưng hãy xác nhận thư mục đích bằng FTP.
+4. Push commit lên nhánh `main`. Workflow `.github/workflows/deploy-infinityfree.yml` sẽ tải mã nguồn và các file CSV lên hosting bằng FTP. Có thể chạy thủ công từ tab **Actions**.
+5. Mở website online. `database/schema.php` tự tạo bảng và `database/seed.php` nhập từ vựng/cấu trúc từ CSV nếu hai bảng danh mục đang trống.
+
+GitHub Actions chỉ tự deploy file code/CSV; nó không đồng bộ các hàng tài khoản, tiến độ học hoặc thay đổi database khác. Hosting miễn phí không có SSH/PHP CLI, vì vậy `database/sync.php` chỉ dùng ở máy local. Khi cần sửa cấu trúc, cập nhật migration/schema có thể chạy trên hosting; khi cần cập nhật từ vựng, CSV sẽ được nạp nếu bảng còn trống, còn thay đổi cho bảng đã có dữ liệu cần nhập qua phpMyAdmin hoặc một bước quản trị riêng.
+
+Tài khoản `admin1` của XAMPP không tự chuyển lên database mới. Sau khi deploy, hãy tạo tài khoản mới bằng trang đăng ký.
+
+## Cấu trúc file
+
+- `index.php`: điểm vào, ghép các thành phần.
+- `includes/database.php`: mở kết nối MySQL và gọi phần khởi tạo.
+- `database/schema.php`: tự tạo bốn bảng khi ứng dụng chạy.
+- `database/seed.php`: nạp CSV vào các bảng chỉ khi bảng tương ứng đang trống.
+- `database/data/words.csv`, `database/data/structures.csv`: dữ liệu CSV UTF-8 riêng theo bảng.
+- `database/csv.php`: hàm đọc/ghi CSV.
+- `database/sync.php`: công cụ đồng bộ database ↔ CSV, chỉ chạy bằng PHP CLI.
+- `includes/auth.php`: đăng nhập, đăng ký, đăng xuất, chọn ngôn ngữ, đánh dấu từ đã học.
+- `includes/queries.php`: truy vấn dữ liệu theo trang/chủ đề/tìm kiếm.
+- `pages/login.php`, `pages/dashboard.php`, `pages/database-error.php`: giao diện từng trang.
+- `assets/style.css`, `assets/app.js`: giao diện và tương tác trình duyệt.
+- `database/setup.sql`: bản sao schema/data đầy đủ để import database trong phpMyAdmin.
+
+Đăng ký yêu cầu tên, email, số điện thoại và mật khẩu. Có thể đăng nhập bằng email hoặc số điện thoại. Mục **Tìm tài khoản** tra theo số đã đăng ký và chỉ hiển thị email đã che bớt. Vì chưa cấu hình SMS, đổi mật khẩu cần đăng nhập trước rồi nhập mật khẩu hiện tại ở mục **Tài khoản**.
+
+## Database hiện tại
+
+Database `lingua_young` đã tồn tại trên MySQL XAMPP. Có các bảng `users`, `words`, `learned_words`, `structures`; hiện có 1.010 từ ở 22 chủ đề, 4 cấu trúc câu. Tài khoản người học được tạo khi đăng ký.
+
+## Đồng bộ CSV
+
+Chạy trong thư mục dự án:
+
+```powershell
+C:\xampp\php\php.exe database\sync.php export
+C:\xampp\php\php.exe database\sync.php import
+C:\xampp\php\php.exe database\sync.php sync
+```
+
+`export` chép dữ liệu database ra CSV; `import` thêm/cập nhật dữ liệu CSV vào database; `sync` nhập CSV rồi xuất lại dữ liệu cuối cùng. Khi cùng một ID khác nội dung, CSV được ưu tiên. Dòng mới có thể để trống ID; sau đồng bộ, database cấp ID rồi `sync` ghi ID đó ngược về CSV. Dòng bị xóa khỏi CSV không tự xóa trong database. Chỉ danh mục `words` và `structures` được đồng bộ; tài khoản/mật khẩu và tiến độ học vẫn nằm trong database.

@@ -1,0 +1,9 @@
+# Local database credentials. Copy the example file and fill in local values.
+/includes/config.local.php
+/includes/config.local.*.php
+
+# Local/editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo

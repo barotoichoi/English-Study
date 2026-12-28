@@ -1,0 +1,1011 @@
+id,english,vietnamese,chinese,pinyin,topic,example_en,example_vi,example_zh
+1,curious,"tò mò",好奇,hàoqí,"Cảm xúc & tính cách","I am curious about new cultures.","Mình tò mò về những nền văn hoá mới.",我对新的文化很好奇。
+2,adventure,"cuộc phiêu lưu",冒险,màoxiǎn,"Du lịch & địa điểm","Every trip is a new adventure.","Mỗi chuyến đi là một cuộc phiêu lưu mới.",每次旅行都是一次新的冒险。
+3,delicious,"ngon tuyệt",美味,měiwèi,"Ẩm thực","This noodle soup is delicious.","Món mì này ngon tuyệt.",这碗面很好吃。
+4,confidence,"sự tự tin",自信,zìxìn,"Cảm xúc & tính cách","Practice gives you confidence.","Luyện tập giúp bạn tự tin hơn.",练习会让你更有自信。
+5,neighborhood,"khu phố",社区,shèqū,"Nhà cửa & đời sống","There is a café in my neighborhood.","Có một quán cà phê trong khu phố mình.",我家附近有一家咖啡馆。
+6,improve,"cải thiện",提高,tígāo,"Trường học & học tập","Small steps improve your English.","Những bước nhỏ giúp cải thiện tiếng Anh.",一点点进步可以提高你的英语。
+7,peaceful,"yên bình",宁静,níngjìng,"Cảm xúc & tính cách","The garden feels peaceful.","Khu vườn thật yên bình.",这个花园让人感觉很宁静。
+8,opportunity,"cơ hội",机会,jīhuì,"Trường học & học tập","This is a great opportunity to learn.","Đây là cơ hội tuyệt vời để học hỏi.",这是一个学习的好机会。
+9,creative,"sáng tạo",有创造力,"yǒu chuàngzàolì","Cảm xúc & tính cách","She has a creative idea.","Cô ấy có một ý tưởng sáng tạo.",她有一个很有创造力的想法。
+10,delighted,"vui mừng",高兴,gāoxìng,"Cảm xúc & tính cách","I am delighted to meet you.","Mình rất vui được gặp bạn.",很高兴认识你。
+11,actor,"diễn viên",演员,"yǎn yuán","Nghệ thuật & giải trí","I learned the word “actor”.","Mình vừa học từ “diễn viên”.",我刚学会了“演员”这个词。
+12,address,"địa chỉ",地址,"dì zhǐ","Quần áo & phong cách","I learned the word “address”.","Mình vừa học từ “địa chỉ”.",我刚学会了“地址”这个词。
+13,airport,"sân bay",机场,"jī chǎng","Du lịch & địa điểm","I learned the word “airport”.","Mình vừa học từ “sân bay”.",我刚学会了“机场”这个词。
+14,animal,"động vật",动物,"dòng wù","Thiên nhiên & môi trường","I learned the word “animal”.","Mình vừa học từ “động vật”.",我刚学会了“动物”这个词。
+15,answer,"câu trả lời",回答,"huí dá","Giao tiếp","I learned the word “answer”.","Mình vừa học từ “câu trả lời”.",我刚学会了“回答”这个词。
+16,apartment,"căn hộ",公寓,"gōng yù","Nhà cửa & đời sống","I learned the word “apartment”.","Mình vừa học từ “căn hộ”.",我刚学会了“公寓”这个词。
+17,apple,táo,苹果,"píng guǒ","Công nghệ","I learned the word “apple”.","Mình vừa học từ “táo”.",我刚学会了“苹果”这个词。
+18,art,"nghệ thuật",艺术,"yì shù","Nghệ thuật & giải trí","I learned the word “art”.","Mình vừa học từ “nghệ thuật”.",我刚学会了“艺术”这个词。
+19,article,"bài báo",文章,"wén zhāng","Nghệ thuật & giải trí","I learned the word “article”.","Mình vừa học từ “bài báo”.",我刚学会了“文章”这个词。
+20,artist,"nghệ sĩ",艺术家,"yì shù jiā","Nghệ thuật & giải trí","I learned the word “artist”.","Mình vừa học từ “nghệ sĩ”.",我刚学会了“艺术家”这个词。
+21,ask,hỏi,问,wèn,"Giao tiếp","I learned the word “ask”.","Mình vừa học từ “hỏi”.",我刚学会了“问”这个词。
+22,bag,túi,包,bāo,"Quần áo & phong cách","I learned the word “bag”.","Mình vừa học từ “túi”.",我刚学会了“包”这个词。
+23,ball,bóng,球,qiú,"Thể thao & vận động","I learned the word “ball”.","Mình vừa học từ “bóng”.",我刚学会了“球”这个词。
+24,bank,"ngân hàng",银行,"yín háng","Mua sắm & tiền bạc","I learned the word “bank”.","Mình vừa học từ “ngân hàng”.",我刚学会了“银行”这个词。
+25,bathroom,"phòng tắm",浴室,"yù shì","Nhà cửa & đời sống","I learned the word “bathroom”.","Mình vừa học từ “phòng tắm”.",我刚学会了“浴室”这个词。
+26,beach,"bãi biển",海滩,"hǎi tān","Du lịch & địa điểm","I learned the word “beach”.","Mình vừa học từ “bãi biển”.",我刚学会了“海滩”这个词。
+27,bedroom,"phòng ngủ",卧室,"wò shì","Nhà cửa & đời sống","I learned the word “bedroom”.","Mình vừa học từ “phòng ngủ”.",我刚学会了“卧室”这个词。
+28,bicycle,"xe đạp",自行车,"zì xíng chē","Giao thông","I learned the word “bicycle”.","Mình vừa học từ “xe đạp”.",我刚学会了“自行车”这个词。
+29,bill,"hóa đơn",账单,"zhàng dān","Mua sắm & tiền bạc","I learned the word “bill”.","Mình vừa học từ “hóa đơn”.",我刚学会了“账单”这个词。
+30,bird,chim,鸟,niǎo,"Động vật","I learned the word “bird”.","Mình vừa học từ “chim”.",我刚学会了“鸟”这个词。
+31,birthday,"sinh nhật",生日,"shēng rì","Thời gian & số lượng","I learned the word “birthday”.","Mình vừa học từ “sinh nhật”.",我刚学会了“生日”这个词。
+32,boat,thuyền,小船,"xiǎo chuán","Giao thông","I learned the word “boat”.","Mình vừa học từ “thuyền”.",我刚学会了“小船”这个词。
+33,body,"cơ thể",身体,"shēn tǐ","Sức khỏe & cơ thể","I learned the word “body”.","Mình vừa học từ “cơ thể”.",我刚学会了“身体”这个词。
+34,book,sách,书,shū,"Trường học & học tập","I learned the word “book”.","Mình vừa học từ “sách”.",我刚学会了“书”这个词。
+35,boyfriend,"bạn trai",男朋友,"nán péng yǒu","Gia đình & quan hệ","I learned the word “boyfriend”.","Mình vừa học từ “bạn trai”.",我刚学会了“男朋友”这个词。
+36,bread,"bánh mì",面包,"miàn bāo","Ẩm thực","I learned the word “bread”.","Mình vừa học từ “bánh mì”.",我刚学会了“面包”这个词。
+37,breakfast,"bữa sáng",早餐,"zǎo cān","Ẩm thực","I learned the word “breakfast”.","Mình vừa học từ “bữa sáng”.",我刚学会了“早餐”这个词。
+38,brother,"anh em trai",兄弟,"xiōng dì","Gia đình & quan hệ","I learned the word “brother”.","Mình vừa học từ “anh em trai”.",我刚学会了“兄弟”这个词。
+39,building,"tòa nhà",建筑,"jiàn zhù","Nhà cửa & đời sống","I learned the word “building”.","Mình vừa học từ “tòa nhà”.",我刚学会了“建筑”这个词。
+40,bus,"xe buýt",公交车,"gōng jiāo chē","Giao thông","I learned the word “bus”.","Mình vừa học từ “xe buýt”.",我刚学会了“公交车”这个词。
+41,business,"doanh nghiệp",商业,"shāng yè","Công việc & kinh doanh","I learned the word “business”.","Mình vừa học từ “doanh nghiệp”.",我刚学会了“商业”这个词。
+42,buy,mua,买,mǎi,"Mua sắm & tiền bạc","I learned the word “buy”.","Mình vừa học từ “mua”.",我刚学会了“买”这个词。
+43,cake,"bánh ngọt",蛋糕,"dàn gāo","Ẩm thực","I learned the word “cake”.","Mình vừa học từ “bánh ngọt”.",我刚学会了“蛋糕”这个词。
+44,call,gọi,呼叫,"hū jiào","Giao tiếp","I learned the word “call”.","Mình vừa học từ “gọi”.",我刚学会了“呼叫”这个词。
+45,car,"xe ô tô",汽车,"qì chē","Giao thông","I learned the word “car”.","Mình vừa học từ “xe ô tô”.",我刚学会了“汽车”这个词。
+46,card,thẻ,卡,kǎ,"Mua sắm & tiền bạc","I learned the word “card”.","Mình vừa học từ “thẻ”.",我刚学会了“卡”这个词。
+47,career,"sự nghiệp",职业,"zhí yè","Công việc & kinh doanh","I learned the word “career”.","Mình vừa học từ “sự nghiệp”.",我刚学会了“职业”这个词。
+48,carrot,"cà rốt",胡萝卜,"hú luó bo","Giao thông","I learned the word “carrot”.","Mình vừa học từ “cà rốt”.",我刚学会了“胡萝卜”这个词。
+49,carry,mang,搬运,"bān yùn","Giao thông","I learned the word “carry”.","Mình vừa học từ “mang”.",我刚学会了“搬运”这个词。
+50,cat,mèo,猫,māo,"Động vật","I learned the word “cat”.","Mình vừa học từ “mèo”.",我刚学会了“猫”这个词。
+51,chart,"biểu đồ",图表,"tú biǎo","Nghệ thuật & giải trí","I learned the word “chart”.","Mình vừa học từ “biểu đồ”.",我刚学会了“图表”这个词。
+52,cheese,"phô mai",奶酪,"nǎi lào","Ẩm thực","I learned the word “cheese”.","Mình vừa học từ “phô mai”.",我刚学会了“奶酪”这个词。
+53,child,"trẻ em",儿童,"ér tóng","Gia đình & quan hệ","I learned the word “child”.","Mình vừa học từ “trẻ em”.",我刚学会了“儿童”这个词。
+54,chocolate,sô-cô-la,巧克力,"qiǎo kè lì","Thời gian & số lượng","I learned the word “chocolate”.","Mình vừa học từ “sô-cô-la”.",我刚学会了“巧克力”这个词。
+55,city,"thành phố",城市,"chéng shì","Du lịch & địa điểm","I learned the word “city”.","Mình vừa học từ “thành phố”.",我刚学会了“城市”这个词。
+56,class,"lớp học",班,bān,"Trường học & học tập","I learned the word “class”.","Mình vừa học từ “lớp học”.",我刚学会了“班”这个词。
+57,classroom,"lớp học",教室,"jiào shì","Nhà cửa & đời sống","I learned the word “classroom”.","Mình vừa học từ “lớp học”.",我刚学会了“教室”这个词。
+58,clothes,"quần áo",衣服,"yī fu","Quần áo & phong cách","I learned the word “clothes”.","Mình vừa học từ “quần áo”.",我刚学会了“衣服”这个词。
+59,coat,"áo khoác",外套,"wài tào","Quần áo & phong cách","I learned the word “coat”.","Mình vừa học từ “áo khoác”.",我刚学会了“外套”这个词。
+60,coffee,"cà phê",咖啡,"kā fēi","Ẩm thực","I learned the word “coffee”.","Mình vừa học từ “cà phê”.",我刚学会了“咖啡”这个词。
+61,college,"trường đại học",大学,"dà xué","Trường học & học tập","I learned the word “college”.","Mình vừa học từ “trường đại học”.",我刚学会了“大学”这个词。
+62,company,"công ty",公司,"gōng sī","Công việc & kinh doanh","I learned the word “company”.","Mình vừa học từ “công ty”.",我刚学会了“公司”这个词。
+63,computer,"máy tính",计算机,"jì suàn jī","Công nghệ","I learned the word “computer”.","Mình vừa học từ “máy tính”.",我刚学会了“计算机”这个词。
+64,concert,"buổi hòa nhạc",音乐会,"yīn yuè huì","Nghệ thuật & giải trí","I learned the word “concert”.","Mình vừa học từ “buổi hòa nhạc”.",我刚学会了“音乐会”这个词。
+65,conversation,"cuộc trò chuyện",对话,"duì huà","Giao tiếp","I learned the word “conversation”.","Mình vừa học từ “cuộc trò chuyện”.",我刚学会了“对话”这个词。
+66,cooking,"nấu ăn",烹饪,"pēng rèn","Ẩm thực","I learned the word “cooking”.","Mình vừa học từ “nấu ăn”.",我刚学会了“烹饪”这个词。
+67,cost,"chi phí",成本,"chéng běn","Mua sắm & tiền bạc","I learned the word “cost”.","Mình vừa học từ “chi phí”.",我刚学会了“成本”这个词。
+68,country,"quốc gia",国家,"guó jiā","Du lịch & địa điểm","I learned the word “country”.","Mình vừa học từ “quốc gia”.",我刚学会了“国家”这个词。
+69,course,"khóa học",课程,"kè chéng","Trường học & học tập","I learned the word “course”.","Mình vừa học từ “khóa học”.",我刚学会了“课程”这个词。
+70,cow,bò,奶牛,"nǎi niú","Động vật","I learned the word “cow”.","Mình vừa học từ “bò”.",我刚学会了“奶牛”这个词。
+71,create,tạo,创造,"chuàng zào","Ẩm thực","I learned the word “create”.","Mình vừa học từ “tạo”.",我刚学会了“创造”这个词。
+72,culture,"văn hóa",文化,"wén huà","Nghệ thuật & giải trí","I learned the word “culture”.","Mình vừa học từ “văn hóa”.",我刚学会了“文化”这个词。
+73,customer,"khách hàng",顾客,"gù kè","Công việc & kinh doanh","I learned the word “customer”.","Mình vừa học từ “khách hàng”.",我刚学会了“顾客”这个词。
+74,dance,"điệu nhảy",舞蹈,"wǔ dǎo","Nghệ thuật & giải trí","I learned the word “dance”.","Mình vừa học từ “điệu nhảy”.",我刚学会了“舞蹈”这个词。
+75,dancer,"vũ công",舞者,"wǔ zhě","Nghệ thuật & giải trí","I learned the word “dancer”.","Mình vừa học từ “vũ công”.",我刚学会了“舞者”这个词。
+76,date,ngày,日期,"rì qī","Thời gian & số lượng","I learned the word “date”.","Mình vừa học từ “ngày”.",我刚学会了“日期”这个词。
+77,day,ngày,天,tiān,"Thời gian & số lượng","I learned the word “day”.","Mình vừa học từ “ngày”.",我刚学会了“天”这个词。
+78,design,"thiết kế",设计,"shè jì","Nghệ thuật & giải trí","I learned the word “design”.","Mình vừa học từ “thiết kế”.",我刚学会了“设计”这个词。
+79,dinner,"bữa tối",晚餐,"wǎn cān","Ẩm thực","I learned the word “dinner”.","Mình vừa học từ “bữa tối”.",我刚学会了“晚餐”这个词。
+80,discuss,"thảo luận",讨论,"tǎo lùn","Giao tiếp","I learned the word “discuss”.","Mình vừa học từ “thảo luận”.",我刚学会了“讨论”这个词。
+81,dish,đĩa,盘子,"pán zi","Ẩm thực","I learned the word “dish”.","Mình vừa học từ “đĩa”.",我刚学会了“盘子”这个词。
+82,doctor,"bác sĩ",医生,"yī shēng","Sức khỏe & cơ thể","I learned the word “doctor”.","Mình vừa học từ “bác sĩ”.",我刚学会了“医生”这个词。
+83,dog,chó,狗,gǒu,"Động vật","I learned the word “dog”.","Mình vừa học từ “chó”.",我刚学会了“狗”这个词。
+84,door,cửa,门,mén,"Nhà cửa & đời sống","I learned the word “door”.","Mình vừa học từ “cửa”.",我刚学会了“门”这个词。
+85,draw,vẽ,画,huà,"Nghệ thuật & giải trí","I learned the word “draw”.","Mình vừa học từ “vẽ”.",我刚学会了“画”这个词。
+86,dress,váy,连衣裙,"lián yī qún","Quần áo & phong cách","I learned the word “dress”.","Mình vừa học từ “váy”.",我刚学会了“连衣裙”这个词。
+87,drink,"đồ uống",饮料,"yǐn liào","Ẩm thực","I learned the word “drink”.","Mình vừa học từ “đồ uống”.",我刚学会了“饮料”这个词。
+88,driver,"tài xế",司机,"sī jī","Du lịch & địa điểm","I learned the word “driver”.","Mình vừa học từ “tài xế”.",我刚学会了“司机”这个词。
+89,ear,tai,耳朵,"ěr duo","Sức khỏe & cơ thể","I learned the word “ear”.","Mình vừa học từ “tai”.",我刚学会了“耳朵”这个词。
+90,eat,ăn,吃,chī,"Ẩm thực","I learned the word “eat”.","Mình vừa học từ “ăn”.",我刚学会了“吃”这个词。
+91,egg,trứng,蛋,dàn,"Ẩm thực","I learned the word “egg”.","Mình vừa học từ “trứng”.",我刚学会了“蛋”这个词。
+92,elephant,"con voi",大象,"dà xiàng","Động vật","I learned the word “elephant”.","Mình vừa học từ “con voi”.",我刚学会了“大象”这个词。
+93,email,email,电子邮件,"diàn zǐ yóu jiàn","Công nghệ","I learned the word “email”.","Mình vừa học từ “email”.",我刚学会了“电子邮件”这个词。
+94,exam,"kỳ thi",考试,"kǎo shì","Trường học & học tập","I learned the word “exam”.","Mình vừa học từ “kỳ thi”.",我刚学会了“考试”这个词。
+95,example,"ví dụ",例子,"lì zǐ","Trường học & học tập","I learned the word “example”.","Mình vừa học từ “ví dụ”.",我刚学会了“例子”这个词。
+96,exercise,"thể dục",运动,"yùn dòng","Sức khỏe & cơ thể","I learned the word “exercise”.","Mình vừa học từ “thể dục”.",我刚学会了“运动”这个词。
+97,explain,"giải thích",解释,"jiě shì","Giao tiếp","I learned the word “explain”.","Mình vừa học từ “giải thích”.",我刚学会了“解释”这个词。
+98,eye,mắt,眼睛,"yǎn jīng","Sức khỏe & cơ thể","I learned the word “eye”.","Mình vừa học từ “mắt”.",我刚学会了“眼睛”这个词。
+99,fact,thật,事实,"shì shí","Khoa học & ý tưởng","I learned the word “fact”.","Mình vừa học từ “thật”.",我刚学会了“事实”这个词。
+100,farm,"nông trại",农场,"nóng chǎng","Động vật","I learned the word “farm”.","Mình vừa học từ “nông trại”.",我刚学会了“农场”这个词。
+101,farmer,"nông dân",农民,"nóng mín","Động vật","I learned the word “farmer”.","Mình vừa học từ “nông dân”.",我刚学会了“农民”这个词。
+102,father,cha,父亲,"fù qīn","Gia đình & quan hệ","I learned the word “father”.","Mình vừa học từ “cha”.",我刚学会了“父亲”这个词。
+103,feeling,"cảm giác",感觉,"gǎn jué","Cảm xúc & tính cách","I learned the word “feeling”.","Mình vừa học từ “cảm giác”.",我刚学会了“感觉”这个词。
+104,film,phim,电影,"diàn yǐng","Nghệ thuật & giải trí","I learned the word “film”.","Mình vừa học từ “phim”.",我刚学会了“电影”这个词。
+105,fish,cá,鱼,yú,"Ẩm thực","I learned the word “fish”.","Mình vừa học từ “cá”.",我刚学会了“鱼”这个词。
+106,floor,"sàn nhà",地板,"dì bǎn","Nhà cửa & đời sống","I learned the word “floor”.","Mình vừa học từ “sàn nhà”.",我刚学会了“地板”这个词。
+107,flower,hoa,花,huā,"Thiên nhiên & môi trường","I learned the word “flower”.","Mình vừa học từ “hoa”.",我刚学会了“花”这个词。
+108,food,"thức ăn",食物,"shí wù","Ẩm thực","I learned the word “food”.","Mình vừa học từ “thức ăn”.",我刚学会了“食物”这个词。
+109,foot,"bàn chân",脚,jiǎo,"Sức khỏe & cơ thể","I learned the word “foot”.","Mình vừa học từ “bàn chân”.",我刚学会了“脚”这个词。
+110,football,"bóng đá",足球,"zú qiú","Sức khỏe & cơ thể","I learned the word “football”.","Mình vừa học từ “bóng đá”.",我刚学会了“足球”这个词。
+111,friend,bạn,朋友,"péng yǒu","Gia đình & quan hệ","I learned the word “friend”.","Mình vừa học từ “bạn”.",我刚学会了“朋友”这个词。
+112,fruit,"trái cây",水果,"shuǐ guǒ","Ẩm thực","I learned the word “fruit”.","Mình vừa học từ “trái cây”.",我刚学会了“水果”这个词。
+113,game,"trò chơi",游戏,"yóu xì","Thể thao & vận động","I learned the word “game”.","Mình vừa học từ “trò chơi”.",我刚学会了“游戏”这个词。
+114,garden,vườn,花园,"huā yuán","Nhà cửa & đời sống","I learned the word “garden”.","Mình vừa học từ “vườn”.",我刚学会了“花园”这个词。
+115,girlfriend,"bạn gái",女朋友,"nǚ péng yǒu","Gia đình & quan hệ","I learned the word “girlfriend”.","Mình vừa học từ “bạn gái”.",我刚学会了“女朋友”这个词。
+116,grandfather,ông,爷爷,"yé ye","Gia đình & quan hệ","I learned the word “grandfather”.","Mình vừa học từ “ông”.",我刚学会了“爷爷”这个词。
+117,grandmother,bà,奶奶,"nǎi nai","Gia đình & quan hệ","I learned the word “grandmother”.","Mình vừa học từ “bà”.",我刚学会了“奶奶”这个词。
+118,grandparent,"ông bà",祖父母,"zǔ fù mǔ","Gia đình & quan hệ","I learned the word “grandparent”.","Mình vừa học từ “ông bà”.",我刚学会了“祖父母”这个词。
+119,gym,"phòng tập thể dục",体育馆,"tǐ yù guǎn","Thể thao & vận động","I learned the word “gym”.","Mình vừa học từ “phòng tập thể dục”.",我刚学会了“体育馆”这个词。
+120,hand,"bàn tay",手,shǒu,"Sức khỏe & cơ thể","I learned the word “hand”.","Mình vừa học từ “bàn tay”.",我刚学会了“手”这个词。
+121,happen,"xảy ra",发生,"fā shēng","Công nghệ","I learned the word “happen”.","Mình vừa học từ “xảy ra”.",我刚学会了“发生”这个词。
+122,hat,mũ,帽子,"mào zi","Quần áo & phong cách","I learned the word “hat”.","Mình vừa học từ “mũ”.",我刚学会了“帽子”这个词。
+123,head,đầu,头,tóu,"Sức khỏe & cơ thể","I learned the word “head”.","Mình vừa học từ “đầu”.",我刚学会了“头”这个词。
+124,health,"sức khỏe",健康,"jiàn kāng","Sức khỏe & cơ thể","I learned the word “health”.","Mình vừa học từ “sức khỏe”.",我刚学会了“健康”这个词。
+125,hear,nghe,听见,"tīng jiàn","Sức khỏe & cơ thể","I learned the word “hear”.","Mình vừa học từ “nghe”.",我刚学会了“听见”这个词。
+126,history,"lịch sử",历史,"lì shǐ","Nghệ thuật & giải trí","I learned the word “history”.","Mình vừa học từ “lịch sử”.",我刚学会了“历史”这个词。
+127,holiday,"ngày lễ",假期,"jià qī","Du lịch & địa điểm","I learned the word “holiday”.","Mình vừa học từ “ngày lễ”.",我刚学会了“假期”这个词。
+128,homework,"bài tập về nhà",家庭作业,"jiā tíng zuò yè","Nhà cửa & đời sống","I learned the word “homework”.","Mình vừa học từ “bài tập về nhà”.",我刚学会了“家庭作业”这个词。
+129,horse,"con ngựa",马,mǎ,"Động vật","I learned the word “horse”.","Mình vừa học từ “con ngựa”.",我刚学会了“马”这个词。
+130,hospital,"bệnh viện",医院,"yī yuàn","Sức khỏe & cơ thể","I learned the word “hospital”.","Mình vừa học từ “bệnh viện”.",我刚学会了“医院”这个词。
+131,hotel,"khách sạn",酒店,"jiǔ diàn","Du lịch & địa điểm","I learned the word “hotel”.","Mình vừa học từ “khách sạn”.",我刚学会了“酒店”这个词。
+132,hour,giờ,小时,"xiǎo shí","Thời gian & số lượng","I learned the word “hour”.","Mình vừa học từ “giờ”.",我刚学会了“小时”这个词。
+133,house,nhà,房子,"fáng zi","Nhà cửa & đời sống","I learned the word “house”.","Mình vừa học từ “nhà”.",我刚学会了“房子”这个词。
+134,husband,chồng,丈夫,"zhàng fu","Gia đình & quan hệ","I learned the word “husband”.","Mình vừa học từ “chồng”.",我刚学会了“丈夫”这个词。
+135,idea,"ý tưởng",主意,"zhǔ yì","Khoa học & ý tưởng","I learned the word “idea”.","Mình vừa học từ “ý tưởng”.",我刚学会了“主意”这个词。
+136,internet,internet,互联网,"hù lián wǎng","Công nghệ","I learned the word “internet”.","Mình vừa học từ “internet”.",我刚学会了“互联网”这个词。
+137,island,"hòn đảo",岛,dǎo,"Du lịch & địa điểm","I learned the word “island”.","Mình vừa học từ “hòn đảo”.",我刚学会了“岛”这个词。
+138,jacket,"áo khoác",夹克,"jiā kè","Quần áo & phong cách","I learned the word “jacket”.","Mình vừa học từ “áo khoác”.",我刚学会了“夹克”这个词。
+139,jeans,"quần bò",牛仔裤,"niú zǎi kù","Quần áo & phong cách","I learned the word “jeans”.","Mình vừa học từ “quần bò”.",我刚学会了“牛仔裤”这个词。
+140,job,"công việc",工作,"gōng zuò","Công việc & kinh doanh","I learned the word “job”.","Mình vừa học từ “công việc”.",我刚学会了“工作”这个词。
+141,journey,"chuyến đi",旅行,"lǚ xíng","Du lịch & địa điểm","I learned the word “journey”.","Mình vừa học từ “chuyến đi”.",我刚学会了“旅行”这个词。
+142,juice,"nước ép",果汁,"guǒ zhī","Ẩm thực","I learned the word “juice”.","Mình vừa học từ “nước ép”.",我刚学会了“果汁”这个词。
+143,kitchen,"phòng bếp",厨房,"chú fáng","Ẩm thực","I learned the word “kitchen”.","Mình vừa học từ “phòng bếp”.",我刚学会了“厨房”这个词。
+144,language,"ngôn ngữ",语言,"yǔ yán","Trường học & học tập","I learned the word “language”.","Mình vừa học từ “ngôn ngữ”.",我刚学会了“语言”这个词。
+145,learn,học,学习,"xué xí","Trường học & học tập","I learned the word “learn”.","Mình vừa học từ “học”.",我刚学会了“学习”这个词。
+146,lesson,"bài học",课,kè,"Trường học & học tập","I learned the word “lesson”.","Mình vừa học từ “bài học”.",我刚学会了“课”这个词。
+147,lion,"sư tử",狮子,"shī zi","Động vật","I learned the word “lion”.","Mình vừa học từ “sư tử”.",我刚学会了“狮子”这个词。
+148,listen,nghe,听,tīng,"Giao tiếp","I learned the word “listen”.","Mình vừa học từ “nghe”.",我刚学会了“听”这个词。
+149,lose,mất,失去,"shī qù","Thể thao & vận động","I learned the word “lose”.","Mình vừa học từ “mất”.",我刚学会了“失去”这个词。
+150,love,"tình yêu",爱,ài,"Cảm xúc & tính cách","I learned the word “love”.","Mình vừa học từ “tình yêu”.",我刚学会了“爱”这个词。
+151,lunch,"bữa trưa",午餐,"wǔ cān","Ẩm thực","I learned the word “lunch”.","Mình vừa học từ “bữa trưa”.",我刚学会了“午餐”这个词。
+152,machine,máy,机器,"jī qì","Công nghệ","I learned the word “machine”.","Mình vừa học từ “máy”.",我刚学会了“机器”这个词。
+153,map,"bản đồ",地图,"dì tú","Du lịch & địa điểm","I learned the word “map”.","Mình vừa học từ “bản đồ”.",我刚学会了“地图”这个词。
+154,market,chợ,市场,"shì chǎng","Công việc & kinh doanh","I learned the word “market”.","Mình vừa học từ “chợ”.",我刚学会了“市场”这个词。
+155,match,diêm,火柴,"huǒ chái","Thể thao & vận động","I learned the word “match”.","Mình vừa học từ “diêm”.",我刚学会了“火柴”这个词。
+156,meal,"bữa ăn",饭,fàn,"Ẩm thực","I learned the word “meal”.","Mình vừa học từ “bữa ăn”.",我刚学会了“饭”这个词。
+157,mean,"có nghĩa là",意思是,"yì sī shì","Giao tiếp","I learned the word “mean”.","Mình vừa học từ “có nghĩa là”.",我刚学会了“意思是”这个词。
+158,meaning,"ý nghĩa",意思,"yì sī","Giao tiếp","I learned the word “meaning”.","Mình vừa học từ “ý nghĩa”.",我刚学会了“意思”这个词。
+159,meat,thịt,肉,ròu,"Ẩm thực","I learned the word “meat”.","Mình vừa học từ “thịt”.",我刚学会了“肉”这个词。
+160,meeting,"cuộc họp",会议,"huì yì","Công việc & kinh doanh","I learned the word “meeting”.","Mình vừa học từ “cuộc họp”.",我刚学会了“会议”这个词。
+161,menu,"thực đơn",菜单,"cài dān","Ẩm thực","I learned the word “menu”.","Mình vừa học từ “thực đơn”.",我刚学会了“菜单”这个词。
+162,message,"tin nhắn",消息,"xiāo xī","Giao tiếp","I learned the word “message”.","Mình vừa học từ “tin nhắn”.",我刚学会了“消息”这个词。
+163,money,tiền,钱,qián,"Mua sắm & tiền bạc","I learned the word “money”.","Mình vừa học từ “tiền”.",我刚学会了“钱”这个词。
+164,month,tháng,月,yuè,"Thời gian & số lượng","I learned the word “month”.","Mình vừa học từ “tháng”.",我刚学会了“月”这个词。
+165,mother,mẹ,母亲,"mǔ qīn","Gia đình & quan hệ","I learned the word “mother”.","Mình vừa học từ “mẹ”.",我刚学会了“母亲”这个词。
+166,mountain,núi,山,shān,"Du lịch & địa điểm","I learned the word “mountain”.","Mình vừa học từ “núi”.",我刚学会了“山”这个词。
+167,mouse,chuột,老鼠,"lǎo shǔ","Động vật","I learned the word “mouse”.","Mình vừa học từ “chuột”.",我刚学会了“老鼠”这个词。
+168,mouth,miệng,嘴,zuǐ,"Sức khỏe & cơ thể","I learned the word “mouth”.","Mình vừa học từ “miệng”.",我刚学会了“嘴”这个词。
+169,movie,phim,电影,"diàn yǐng","Nghệ thuật & giải trí","I learned the word “movie”.","Mình vừa học từ “phim”.",我刚学会了“电影”这个词。
+170,music,"âm nhạc",音乐,"yīn yuè","Nghệ thuật & giải trí","I learned the word “music”.","Mình vừa học từ “âm nhạc”.",我刚学会了“音乐”这个词。
+171,number,số,数字,"shù zì","Thời gian & số lượng","I learned the word “number”.","Mình vừa học từ “số”.",我刚学会了“数字”这个词。
+172,office,"văn phòng",办公室,"bàn gōng shì","Công việc & kinh doanh","I learned the word “office”.","Mình vừa học từ “văn phòng”.",我刚学会了“办公室”这个词。
+173,paint,sơn,颜料,"yán liào","Sức khỏe & cơ thể","I learned the word “paint”.","Mình vừa học từ “sơn”.",我刚学会了“颜料”这个词。
+174,painting,"bức tranh",画,huà,"Sức khỏe & cơ thể","I learned the word “painting”.","Mình vừa học từ “bức tranh”.",我刚学会了“画”这个词。
+175,parent,"cha mẹ",父母,"fù mǔ","Gia đình & quan hệ","I learned the word “parent”.","Mình vừa học từ “cha mẹ”.",我刚学会了“父母”这个词。
+176,park,"công viên",公园,"gōng yuán","Du lịch & địa điểm","I learned the word “park”.","Mình vừa học từ “công viên”.",我刚学会了“公园”这个词。
+177,part,phần,部分,"bù fen","Nghệ thuật & giải trí","I learned the word “part”.","Mình vừa học từ “phần”.",我刚学会了“部分”这个词。
+178,partner,"đối tác",伙伴,"huǒ bàn","Nghệ thuật & giải trí","I learned the word “partner”.","Mình vừa học từ “đối tác”.",我刚学会了“伙伴”这个词。
+179,party,"bữa tiệc",派对,"pài duì","Nghệ thuật & giải trí","I learned the word “party”.","Mình vừa học từ “bữa tiệc”.",我刚学会了“派对”这个词。
+180,passport,"hộ chiếu",护照,"hù zhào","Du lịch & địa điểm","I learned the word “passport”.","Mình vừa học từ “hộ chiếu”.",我刚学会了“护照”这个词。
+181,people,"mọi người",人们,"rén men","Gia đình & quan hệ","I learned the word “people”.","Mình vừa học từ “mọi người”.",我刚学会了“人们”这个词。
+182,person,người,人,rén,"Gia đình & quan hệ","I learned the word “person”.","Mình vừa học từ “người”.",我刚学会了“人”这个词。
+183,phone,"điện thoại",电话,"diàn huà","Công nghệ","I learned the word “phone”.","Mình vừa học từ “điện thoại”.",我刚学会了“电话”这个词。
+184,photo,ảnh,照片,"zhào piàn","Thời tiết & mùa","I learned the word “photo”.","Mình vừa học từ “ảnh”.",我刚学会了“照片”这个词。
+185,photograph,"bức ảnh",照片,"zhào piàn","Thời tiết & mùa","I learned the word “photograph”.","Mình vừa học từ “bức ảnh”.",我刚学会了“照片”这个词。
+186,picture,"bức ảnh",照片,"zhào piàn","Nghệ thuật & giải trí","I learned the word “picture”.","Mình vừa học từ “bức ảnh”.",我刚学会了“照片”这个词。
+187,pig,lợn,猪,zhū,"Động vật","I learned the word “pig”.","Mình vừa học từ “lợn”.",我刚学会了“猪”这个词。
+188,place,nơi,地方,"dì fāng","Du lịch & địa điểm","I learned the word “place”.","Mình vừa học từ “nơi”.",我刚学会了“地方”这个词。
+189,plane,"máy bay",飞机,"fēi jī","Giao thông","I learned the word “plane”.","Mình vừa học từ “máy bay”.",我刚学会了“飞机”这个词。
+190,plant,cây,植物,"zhí wù","Thiên nhiên & môi trường","I learned the word “plant”.","Mình vừa học từ “cây”.",我刚学会了“植物”这个词。
+191,player,"cầu thủ",运动员,"yùn dòng yuán","Thể thao & vận động","I learned the word “player”.","Mình vừa học từ “cầu thủ”.",我刚学会了“运动员”这个词。
+192,police,"cảnh sát",警察,"jǐng chá","Xã hội & pháp luật","I learned the word “police”.","Mình vừa học từ “cảnh sát”.",我刚学会了“警察”这个词。
+193,policeman,"cảnh sát",警察,"jǐng chá","Xã hội & pháp luật","I learned the word “policeman”.","Mình vừa học từ “cảnh sát”.",我刚学会了“警察”这个词。
+194,price,giá,价格,"jià gé","Ẩm thực","I learned the word “price”.","Mình vừa học từ “giá”.",我刚学会了“价格”这个词。
+195,product,"sản phẩm",产品,"chǎn pǐn","Mua sắm & tiền bạc","I learned the word “product”.","Mình vừa học từ “sản phẩm”.",我刚学会了“产品”这个词。
+196,programme,"chương trình",节目,"jié mù","Công nghệ","I learned the word “programme”.","Mình vừa học từ “chương trình”.",我刚学会了“节目”这个词。
+197,project,"dự án",项目,"xiàng mù","Công việc & kinh doanh","I learned the word “project”.","Mình vừa học từ “dự án”.",我刚学会了“项目”这个词。
+198,quarter,"một phần tư",四分之一,"sì fēn zhī yī","Nghệ thuật & giải trí","I learned the word “quarter”.","Mình vừa học từ “một phần tư”.",我刚学会了“四分之一”这个词。
+199,question,"câu hỏi",问题,"wèn tí","Giao tiếp","I learned the word “question”.","Mình vừa học từ “câu hỏi”.",我刚学会了“问题”这个词。
+200,rain,mưa,雨,yǔ,"Thời tiết & mùa","I learned the word “rain”.","Mình vừa học từ “mưa”.",我刚学会了“雨”这个词。
+201,read,đọc,阅读,"yuè dú","Trường học & học tập","I learned the word “read”.","Mình vừa học từ “đọc”.",我刚学会了“阅读”这个词。
+202,reader,"độc giả",读者,"dú zhě","Trường học & học tập","I learned the word “reader”.","Mình vừa học từ “độc giả”.",我刚学会了“读者”这个词。
+203,reading,"việc đọc",阅读,"yuè dú","Trường học & học tập","I learned the word “reading”.","Mình vừa học từ “việc đọc”.",我刚学会了“阅读”这个词。
+204,reason,"lý do",理由,"lǐ yóu","Khoa học & ý tưởng","I learned the word “reason”.","Mình vừa học từ “lý do”.",我刚学会了“理由”这个词。
+205,restaurant,"nhà hàng",餐厅,"cān tīng","Ẩm thực","I learned the word “restaurant”.","Mình vừa học từ “nhà hàng”.",我刚学会了“餐厅”这个词。
+206,result,"kết quả",结果,"jié guǒ","Khoa học & ý tưởng","I learned the word “result”.","Mình vừa học từ “kết quả”.",我刚学会了“结果”这个词。
+207,rice,gạo,米,mǐ,"Ẩm thực","I learned the word “rice”.","Mình vừa học từ “gạo”.",我刚学会了“米”这个词。
+208,river,sông,河流,"hé liú","Du lịch & địa điểm","I learned the word “river”.","Mình vừa học từ “sông”.",我刚学会了“河流”这个词。
+209,road,"con đường",道路,"dào lù","Giao thông","I learned the word “road”.","Mình vừa học từ “con đường”.",我刚学会了“道路”这个词。
+210,room,phòng,房间,"fáng jiān","Nhà cửa & đời sống","I learned the word “room”.","Mình vừa học từ “phòng”.",我刚学会了“房间”这个词。
+211,rule,"quy tắc",规则,"guī zé","Xã hội & pháp luật","I learned the word “rule”.","Mình vừa học từ “quy tắc”.",我刚学会了“规则”这个词。
+212,salt,muối,盐,yán,"Ẩm thực","I learned the word “salt”.","Mình vừa học từ “muối”.",我刚学会了“盐”这个词。
+213,school,"trường học",学校,"xué xiào","Trường học & học tập","I learned the word “school”.","Mình vừa học từ “trường học”.",我刚学会了“学校”这个词。
+214,science,"khoa học",科学,"kē xué","Khoa học & ý tưởng","I learned the word “science”.","Mình vừa học từ “khoa học”.",我刚学会了“科学”这个词。
+215,sea,biển,海,hǎi,"Thiên nhiên & môi trường","I learned the word “sea”.","Mình vừa học từ “biển”.",我刚学会了“海”这个词。
+216,sell,bán,卖,mài,"Mua sắm & tiền bạc","I learned the word “sell”.","Mình vừa học từ “bán”.",我刚学会了“卖”这个词。
+217,sheep,cừu,绵羊,"mián yáng","Động vật","I learned the word “sheep”.","Mình vừa học từ “cừu”.",我刚学会了“绵羊”这个词。
+218,shirt,"áo sơ mi",衬衫,"chèn shān","Quần áo & phong cách","I learned the word “shirt”.","Mình vừa học từ “áo sơ mi”.",我刚学会了“衬衫”这个词。
+219,shoe,giày,鞋,xié,"Quần áo & phong cách","I learned the word “shoe”.","Mình vừa học từ “giày”.",我刚学会了“鞋”这个词。
+220,shop,"cửa hàng",商店,"shāng diàn","Mua sắm & tiền bạc","I learned the word “shop”.","Mình vừa học từ “cửa hàng”.",我刚学会了“商店”这个词。
+221,shopping,"mua sắm",购物,"gòu wù","Mua sắm & tiền bạc","I learned the word “shopping”.","Mình vừa học từ “mua sắm”.",我刚学会了“购物”这个词。
+222,show,"chương trình",节目,"jié mù","Nghệ thuật & giải trí","I learned the word “show”.","Mình vừa học từ “chương trình”.",我刚学会了“节目”这个词。
+223,shower,"vòi sen",淋浴,"lín yù","Nghệ thuật & giải trí","I learned the word “shower”.","Mình vừa học từ “vòi sen”.",我刚学会了“淋浴”这个词。
+224,sing,hát,唱歌,"chàng gē","Nghệ thuật & giải trí","I learned the word “sing”.","Mình vừa học từ “hát”.",我刚学会了“唱歌”这个词。
+225,singer,"ca sĩ",歌手,"gē shǒu","Nghệ thuật & giải trí","I learned the word “singer”.","Mình vừa học từ “ca sĩ”.",我刚学会了“歌手”这个词。
+226,sister,"chị em gái",姐妹,"jiě mèi","Gia đình & quan hệ","I learned the word “sister”.","Mình vừa học từ “chị em gái”.",我刚学会了“姐妹”这个词。
+227,skirt,váy,短裙,"duǎn qún","Quần áo & phong cách","I learned the word “skirt”.","Mình vừa học từ “váy”.",我刚学会了“短裙”这个词。
+228,snow,tuyết,雪,xuě,"Thời tiết & mùa","I learned the word “snow”.","Mình vừa học từ “tuyết”.",我刚学会了“雪”这个词。
+229,song,"bài hát",歌曲,"gē qǔ","Nghệ thuật & giải trí","I learned the word “song”.","Mình vừa học từ “bài hát”.",我刚学会了“歌曲”这个词。
+230,soup,súp,汤,tāng,"Ẩm thực","I learned the word “soup”.","Mình vừa học từ “súp”.",我刚学会了“汤”这个词。
+231,speak,nói,说话,"shuō huà","Giao tiếp","I learned the word “speak”.","Mình vừa học từ “nói”.",我刚学会了“说话”这个词。
+232,spend,"tiêu tiền",花费,"huā fèi","Mua sắm & tiền bạc","I learned the word “spend”.","Mình vừa học từ “tiêu tiền”.",我刚学会了“花费”这个词。
+233,sport,"thể thao",运动,"yùn dòng","Thể thao & vận động","I learned the word “sport”.","Mình vừa học từ “thể thao”.",我刚学会了“运动”这个词。
+234,spring,"mùa xuân",春天,"chūn tiān","Thời tiết & mùa","I learned the word “spring”.","Mình vừa học từ “mùa xuân”.",我刚学会了“春天”这个词。
+235,station,ga,车站,"chē zhàn","Du lịch & địa điểm","I learned the word “station”.","Mình vừa học từ “ga”.",我刚学会了“车站”这个词。
+236,story,"câu chuyện",故事,"gù shì","Nghệ thuật & giải trí","I learned the word “story”.","Mình vừa học từ “câu chuyện”.",我刚学会了“故事”这个词。
+237,street,"đường phố",街道,"jiē dào","Thiên nhiên & môi trường","I learned the word “street”.","Mình vừa học từ “đường phố”.",我刚学会了“街道”这个词。
+238,student,"sinh viên",学生,"xué shēng","Trường học & học tập","I learned the word “student”.","Mình vừa học từ “sinh viên”.",我刚学会了“学生”这个词。
+239,study,"sự học tập",学习,"xué xí","Trường học & học tập","I learned the word “study”.","Mình vừa học từ “sự học tập”.",我刚学会了“学习”这个词。
+240,style,kiểu,风格,"fēng gé","Quần áo & phong cách","I learned the word “style”.","Mình vừa học từ “kiểu”.",我刚学会了“风格”这个词。
+241,sugar,đường,糖,táng,"Ẩm thực","I learned the word “sugar”.","Mình vừa học từ “đường”.",我刚学会了“糖”这个词。
+242,summer,"mùa hè",夏天,"xià tiān","Thời tiết & mùa","I learned the word “summer”.","Mình vừa học từ “mùa hè”.",我刚学会了“夏天”这个词。
+243,supermarket,"siêu thị",超市,"chāo shì","Công việc & kinh doanh","I learned the word “supermarket”.","Mình vừa học từ “siêu thị”.",我刚学会了“超市”这个词。
+244,sweater,"áo len",木表,"mù biǎo","Ẩm thực","I learned the word “sweater”.","Mình vừa học từ “áo len”.",我刚学会了“木表”这个词。
+245,swimming,"bơi lội",游泳,"yóu yǒng","Thể thao & vận động","I learned the word “swimming”.","Mình vừa học từ “bơi lội”.",我刚学会了“游泳”这个词。
+246,tea,trà,茶,chá,"Ẩm thực","I learned the word “tea”.","Mình vừa học từ “trà”.",我刚学会了“茶”这个词。
+247,teach,dạy,教,jiào,"Ẩm thực","I learned the word “teach”.","Mình vừa học từ “dạy”.",我刚学会了“教”这个词。
+248,teacher,"giáo viên",老师,"lǎo shī","Ẩm thực","I learned the word “teacher”.","Mình vừa học từ “giáo viên”.",我刚学会了“老师”这个词。
+249,team,đội,团队,"tuán duì","Ẩm thực","I learned the word “team”.","Mình vừa học từ “đội”.",我刚学会了“团队”这个词。
+250,telephone,"điện thoại",电话,"diàn huà","Công nghệ","I learned the word “telephone”.","Mình vừa học từ “điện thoại”.",我刚学会了“电话”这个词。
+251,tell,nói,告诉,"gào sù","Giao tiếp","I learned the word “tell”.","Mình vừa học từ “nói”.",我刚学会了“告诉”这个词。
+252,tennis,"quần vợt",网球,"wǎng qiú","Thể thao & vận động","I learned the word “tennis”.","Mình vừa học từ “quần vợt”.",我刚学会了“网球”这个词。
+253,test,"kiểm tra",测试,"cè shì","Trường học & học tập","I learned the word “test”.","Mình vừa học từ “kiểm tra”.",我刚学会了“测试”这个词。
+254,theatre,"rạp hát",剧院,"jù yuàn","Ẩm thực","I learned the word “theatre”.","Mình vừa học từ “rạp hát”.",我刚学会了“剧院”这个词。
+255,ticket,vé,票,piào,"Du lịch & địa điểm","I learned the word “ticket”.","Mình vừa học từ “vé”.",我刚学会了“票”这个词。
+256,time,"thời gian",时间,"shí jiān","Thời gian & số lượng","I learned the word “time”.","Mình vừa học từ “thời gian”.",我刚学会了“时间”这个词。
+257,tourist,"khách du lịch",游客,"yóu kè","Du lịch & địa điểm","I learned the word “tourist”.","Mình vừa học từ “khách du lịch”.",我刚学会了“游客”这个词。
+258,traffic,"giao thông",交通,"jiāo tōng","Giao thông","I learned the word “traffic”.","Mình vừa học từ “giao thông”.",我刚学会了“交通”这个词。
+259,train,"tàu hỏa",列车,"liè chē","Thời tiết & mùa","I learned the word “train”.","Mình vừa học từ “tàu hỏa”.",我刚学会了“列车”这个词。
+260,travel,"du lịch",旅行,"lǚ xíng","Du lịch & địa điểm","I learned the word “travel”.","Mình vừa học từ “du lịch”.",我刚学会了“旅行”这个词。
+261,tree,cây,树,shù,"Thiên nhiên & môi trường","I learned the word “tree”.","Mình vừa học từ “cây”.",我刚学会了“树”这个词。
+262,trip,"chuyến đi",旅行,"lǚ xíng","Du lịch & địa điểm","I learned the word “trip”.","Mình vừa học từ “chuyến đi”.",我刚学会了“旅行”这个词。
+263,trousers,quần,裤子,"kù zǐ","Quần áo & phong cách","I learned the word “trousers”.","Mình vừa học từ “quần”.",我刚学会了“裤子”这个词。
+264,university,"trường đại học",大学,"dà xué","Trường học & học tập","I learned the word “university”.","Mình vừa học từ “trường đại học”.",我刚学会了“大学”这个词。
+265,vacation,"kỳ nghỉ",假期,"jià qī","Du lịch & địa điểm","I learned the word “vacation”.","Mình vừa học từ “kỳ nghỉ”.",我刚学会了“假期”这个词。
+266,vegetable,rau,蔬菜,"shū cài","Ẩm thực","I learned the word “vegetable”.","Mình vừa học từ “rau”.",我刚学会了“蔬菜”这个词。
+267,village,làng,村庄,"cūn zhuāng","Du lịch & địa điểm","I learned the word “village”.","Mình vừa học từ “làng”.",我刚学会了“村庄”这个词。
+268,visit,"chuyến thăm",访问,"fǎng wèn","Du lịch & địa điểm","I learned the word “visit”.","Mình vừa học từ “chuyến thăm”.",我刚学会了“访问”这个词。
+269,visitor,khách,访客,"fǎng kè","Du lịch & địa điểm","I learned the word “visitor”.","Mình vừa học từ “khách”.",我刚学会了“访客”这个词。
+270,waiter,"bồi bàn",服务员,"fú wù yuán","Ẩm thực","I learned the word “waiter”.","Mình vừa học từ “bồi bàn”.",我刚学会了“服务员”这个词。
+271,wake,"thức dậy",醒,xǐng,"Nhà cửa & đời sống","I learned the word “wake”.","Mình vừa học từ “thức dậy”.",我刚学会了“醒”这个词。
+272,wall,tường,墙,qiáng,"Nhà cửa & đời sống","I learned the word “wall”.","Mình vừa học từ “tường”.",我刚学会了“墙”这个词。
+273,wear,mặc,穿,chuān,"Sức khỏe & cơ thể","I learned the word “wear”.","Mình vừa học từ “mặc”.",我刚学会了“穿”这个词。
+274,weather,"thời tiết",天气,"tiān qì","Ẩm thực","I learned the word “weather”.","Mình vừa học từ “thời tiết”.",我刚学会了“天气”这个词。
+275,website,"trang web",网站,"wǎng zhàn","Công nghệ","I learned the word “website”.","Mình vừa học từ “trang web”.",我刚学会了“网站”这个词。
+276,week,tuần,周,zhōu,"Thời gian & số lượng","I learned the word “week”.","Mình vừa học từ “tuần”.",我刚学会了“周”这个词。
+277,weekend,"cuối tuần",周末,"zhōu mò","Thời gian & số lượng","I learned the word “weekend”.","Mình vừa học từ “cuối tuần”.",我刚学会了“周末”这个词。
+278,wife,vợ,妻子,"qī zǐ","Gia đình & quan hệ","I learned the word “wife”.","Mình vừa học từ “vợ”.",我刚学会了“妻子”这个词。
+279,window,"cửa sổ",窗户,"chuāng hù","Nhà cửa & đời sống","I learned the word “window”.","Mình vừa học từ “cửa sổ”.",我刚学会了“窗户”这个词。
+280,wine,"rượu vang",葡萄酒,"pú táo jiǔ","Thể thao & vận động","I learned the word “wine”.","Mình vừa học từ “rượu vang”.",我刚学会了“葡萄酒”这个词。
+281,winter,"mùa đông",冬天,"dōng tiān","Thời tiết & mùa","I learned the word “winter”.","Mình vừa học từ “mùa đông”.",我刚学会了“冬天”这个词。
+282,word,từ,词,cí,"Giao tiếp","I learned the word “word”.","Mình vừa học từ “từ”.",我刚学会了“词”这个词。
+283,work,"công việc",工作,"gōng zuò","Công việc & kinh doanh","I learned the word “work”.","Mình vừa học từ “công việc”.",我刚学会了“工作”这个词。
+284,worker,"công nhân",工人,"gōng rén","Công việc & kinh doanh","I learned the word “worker”.","Mình vừa học từ “công nhân”.",我刚学会了“工人”这个词。
+285,world,"thế giới",世界,"shì jiè","Thiên nhiên & môi trường","I learned the word “world”.","Mình vừa học từ “thế giới”.",我刚学会了“世界”这个词。
+286,write,viết,写,xiě,"Trường học & học tập","I learned the word “write”.","Mình vừa học từ “viết”.",我刚学会了“写”这个词。
+287,writer,"nhà văn",作家,"zuò jiā","Trường học & học tập","I learned the word “writer”.","Mình vừa học từ “nhà văn”.",我刚学会了“作家”这个词。
+288,year,năm,年,nián,"Sức khỏe & cơ thể","I learned the word “year”.","Mình vừa học từ “năm”.",我刚学会了“年”这个词。
+289,advertising,"quảng cáo",广告业,"guǎng gào yè","Nghệ thuật & giải trí","I learned the word “advertising”.","Mình vừa học từ “quảng cáo”.",我刚学会了“广告业”这个词。
+290,amount,"số lượng",数量,"shù liàng","Thời gian & số lượng","I learned the word “amount”.","Mình vừa học từ “số lượng”.",我刚学会了“数量”这个词。
+291,app,"ứng dụng",应用程序,"yìng yòng chéng xù","Công nghệ","I learned the word “app”.","Mình vừa học từ “ứng dụng”.",我刚学会了“应用程序”这个词。
+292,appear,"xuất hiện",出现,"chū xiàn","Công nghệ","I learned the word “appear”.","Mình vừa học từ “xuất hiện”.",我刚学会了“出现”这个词。
+293,appearance,"vẻ ngoài",外表,"wài biǎo","Công nghệ","I learned the word “appearance”.","Mình vừa học từ “vẻ ngoài”.",我刚学会了“外表”这个词。
+294,apply,"nộp đơn",申请,"shēn qǐng","Công nghệ","I learned the word “apply”.","Mình vừa học từ “nộp đơn”.",我刚学会了“申请”这个词。
+295,blood,máu,血,xuè,"Sức khỏe & cơ thể","I learned the word “blood”.","Mình vừa học từ “máu”.",我刚学会了“血”这个词。
+296,boss,sếp,老板,"lǎo bǎn","Công việc & kinh doanh","I learned the word “boss”.","Mình vừa học từ “sếp”.",我刚学会了“老板”这个词。
+297,brain,não,大脑,"dà nǎo","Thời tiết & mùa","I learned the word “brain”.","Mình vừa học từ “não”.",我刚学会了“大脑”这个词。
+298,businessman,"doanh nhân",商人,"shāng rén","Công việc & kinh doanh","I learned the word “businessman”.","Mình vừa học từ “doanh nhân”.",我刚学会了“商人”这个词。
+299,care,"sự chăm sóc",照料,"zhào liào","Giao thông","I learned the word “care”.","Mình vừa học từ “sự chăm sóc”.",我刚学会了“照料”这个词。
+300,carpet,thảm,地毯,"dì tǎn","Giao thông","I learned the word “carpet”.","Mình vừa học từ “thảm”.",我刚学会了“地毯”这个词。
+301,cartoon,"phim hoạt hình",动画片,"dòng huà piàn","Nghệ thuật & giải trí","I learned the word “cartoon”.","Mình vừa học từ “phim hoạt hình”.",我刚学会了“动画片”这个词。
+302,cash,"tiền mặt",现金,"xiàn jīn","Mua sắm & tiền bạc","I learned the word “cash”.","Mình vừa học từ “tiền mặt”.",我刚学会了“现金”这个词。
+303,cause,"nguyên nhân",原因,"yuán yīn","Khoa học & ý tưởng","I learned the word “cause”.","Mình vừa học từ “nguyên nhân”.",我刚学会了“原因”这个词。
+304,chat,"trò chuyện",闲聊,"xián liáo","Quần áo & phong cách","I learned the word “chat”.","Mình vừa học từ “trò chuyện”.",我刚学会了“闲聊”这个词。
+305,climate,"khí hậu",气候,"qì hòu","Thiên nhiên & môi trường","I learned the word “climate”.","Mình vừa học từ “khí hậu”.",我刚学会了“气候”这个词。
+306,cloud,mây,云,yún,"Thời tiết & mùa","I learned the word “cloud”.","Mình vừa học từ “mây”.",我刚学会了“云”这个词。
+307,coast,"bờ biển",海岸,"hǎi àn","Du lịch & địa điểm","I learned the word “coast”.","Mình vừa học từ “bờ biển”.",我刚学会了“海岸”这个词。
+308,communicate,"giao tiếp",交流,"jiāo liú","Giao tiếp","I learned the word “communicate”.","Mình vừa học từ “giao tiếp”.",我刚学会了“交流”这个词。
+309,community,"cộng đồng",社区,"shè qū","Xã hội & pháp luật","I learned the word “community”.","Mình vừa học từ “cộng đồng”.",我刚学会了“社区”这个词。
+310,compete,"cạnh tranh",竞争,"jìng zhēng","Động vật","I learned the word “compete”.","Mình vừa học từ “cạnh tranh”.",我刚学会了“竞争”这个词。
+311,competition,"cuộc thi",竞争,"jìng zhēng","Động vật","I learned the word “competition”.","Mình vừa học từ “cuộc thi”.",我刚学会了“竞争”这个词。
+312,cook,"đầu bếp",厨师,"chú shī","Ẩm thực","I learned the word “cook”.","Mình vừa học từ “đầu bếp”.",我刚学会了“厨师”这个词。
+313,cooker,bếp,炉灶,"lú zào","Ẩm thực","I learned the word “cooker”.","Mình vừa học từ “bếp”.",我刚学会了“炉灶”这个词。
+314,couple,"cặp đôi",情侣,"qíng lǚ","Gia đình & quan hệ","I learned the word “couple”.","Mình vừa học từ “cặp đôi”.",我刚学会了“情侣”这个词。
+315,crime,"tội phạm",犯罪,"fàn zuì","Xã hội & pháp luật","I learned the word “crime”.","Mình vừa học từ “tội phạm”.",我刚学会了“犯罪”这个词。
+316,data,"dữ liệu",数据,"shù jù","Công nghệ","I learned the word “data”.","Mình vừa học từ “dữ liệu”.",我刚学会了“数据”这个词。
+317,death,"cái chết",死,sǐ,"Ẩm thực","I learned the word “death”.","Mình vừa học từ “cái chết”.",我刚学会了“死”这个词。
+318,department,"phòng ban",部门,"bù mén","Nghệ thuật & giải trí","I learned the word “department”.","Mình vừa học từ “phòng ban”.",我刚学会了“部门”这个词。
+319,designer,"nhà thiết kế",设计师,"shè jì shī","Nghệ thuật & giải trí","I learned the word “designer”.","Mình vừa học từ “nhà thiết kế”.",我刚学会了“设计师”这个词。
+320,device,"thiết bị",è£Ÿç½®,"è £ Ÿ ç ½ ®","Công nghệ","I learned the word “device”.","Mình vừa học từ “thiết bị”.",我刚学会了“è£Ÿç½®”这个词。
+321,disappear,"biến mất",消失,"xiāo shī","Công nghệ","I learned the word “disappear”.","Mình vừa học từ “biến mất”.",我刚学会了“消失”这个词。
+322,discover,"khám phá",发现,"fā xiàn","Khoa học & ý tưởng","I learned the word “discover”.","Mình vừa học từ “khám phá”.",我刚学会了“发现”这个词。
+323,discovery,"sự khám phá",发现,"fā xiàn","Khoa học & ý tưởng","I learned the word “discovery”.","Mình vừa học từ “sự khám phá”.",我刚学会了“发现”这个词。
+324,discussion,"cuộc thảo luận",讨论,"tǎo lùn","Giao tiếp","I learned the word “discussion”.","Mình vừa học từ “cuộc thảo luận”.",我刚学会了“讨论”这个词。
+325,disease,bệnh,疾病,"jí bìng","Sức khỏe & cơ thể","I learned the word “disease”.","Mình vừa học từ “bệnh”.",我刚学会了“疾病”这个词。
+326,drawing,"bản vẽ",图画,"tú huà","Thể thao & vận động","I learned the word “drawing”.","Mình vừa học từ “bản vẽ”.",我刚学会了“图画”这个词。
+327,drive,"lái xe",驾驶,"jià shǐ","Giao thông","I learned the word “drive”.","Mình vừa học từ “lái xe”.",我刚学会了“驾驶”这个词。
+328,earn,"kiếm tiền",赚,zhuàn,"Sức khỏe & cơ thể","I learned the word “earn”.","Mình vừa học từ “kiếm tiền”.",我刚学会了“赚”这个词。
+329,earth,"trái đất",地球,"dì qiú","Sức khỏe & cơ thể","I learned the word “earth”.","Mình vừa học từ “trái đất”.",我刚学会了“地球”这个词。
+330,education,"giáo dục",教育,"jiào yù","Trường học & học tập","I learned the word “education”.","Mình vừa học từ “giáo dục”.",我刚学会了“教育”这个词。
+331,effect,"hiệu ứng",影响,"yǐng xiǎng","Khoa học & ý tưởng","I learned the word “effect”.","Mình vừa học từ “hiệu ứng”.",我刚学会了“影响”这个词。
+332,electricity,điện,电,diàn,"Du lịch & địa điểm","I learned the word “electricity”.","Mình vừa học từ “điện”.",我刚学会了“电”这个词。
+333,employee,"nhân viên",雇员,"gù yuán","Công việc & kinh doanh","I learned the word “employee”.","Mình vừa học từ “nhân viên”.",我刚学会了“雇员”这个词。
+334,energy,"năng lượng",能量,"néng liàng","Thiên nhiên & môi trường","I learned the word “energy”.","Mình vừa học từ “năng lượng”.",我刚学会了“能量”这个词。
+335,engine,"động cơ",发动机,"fā dòng jī","Giao thông","I learned the word “engine”.","Mình vừa học từ “động cơ”.",我刚学会了“发动机”这个词。
+336,engineer,"kỹ sư",工程师,"gōng chéng shī","Giao thông","I learned the word “engineer”.","Mình vừa học từ “kỹ sư”.",我刚学会了“工程师”这个词。
+337,environment,"môi trường",环境,"huán jìng","Thiên nhiên & môi trường","I learned the word “environment”.","Mình vừa học từ “môi trường”.",我刚学会了“环境”这个词。
+338,essay,"bài tiểu luận",文章,"wén zhāng","Giao tiếp","I learned the word “essay”.","Mình vừa học từ “bài tiểu luận”.",我刚学会了“文章”这个词。
+339,experiment,"thí nghiệm",实验,"shí yàn","Khoa học & ý tưởng","I learned the word “experiment”.","Mình vừa học từ “thí nghiệm”.",我刚学会了“实验”这个词。
+340,explanation,"sự giải thích",解释,"jiě shì","Xã hội & pháp luật","I learned the word “explanation”.","Mình vừa học từ “sự giải thích”.",我刚学会了“解释”这个词。
+341,factor,"yếu tố",因素,"yīn sù","Nghệ thuật & giải trí","I learned the word “factor”.","Mình vừa học từ “yếu tố”.",我刚学会了“因素”这个词。
+342,factory,"nhà máy",工厂,"gōng chǎng","Công việc & kinh doanh","I learned the word “factory”.","Mình vừa học từ “nhà máy”.",我刚学会了“工厂”这个词。
+343,farming,"làm nông",农业,"nóng yè","Động vật","I learned the word “farming”.","Mình vừa học từ “làm nông”.",我刚学会了“农业”这个词。
+344,fashion,"thời trang",时尚,"shí shàng","Quần áo & phong cách","I learned the word “fashion”.","Mình vừa học từ “thời trang”.",我刚学会了“时尚”这个词。
+345,fear,"sợ hãi",恐惧,"kǒng jù","Sức khỏe & cơ thể","I learned the word “fear”.","Mình vừa học từ “sợ hãi”.",我刚学会了“恐惧”这个词。
+346,feature,"đặc điểm",特征,"tè zhēng","Ẩm thực","I learned the word “feature”.","Mình vừa học từ “đặc điểm”.",我刚学会了“特征”这个词。
+347,field,"lĩnh vực",领域,"lǐng yù","Thiên nhiên & môi trường","I learned the word “field”.","Mình vừa học từ “lĩnh vực”.",我刚学会了“领域”这个词。
+348,fishing,"câu cá",钓鱼,"diào yú","Ẩm thực","I learned the word “fishing”.","Mình vừa học từ “câu cá”.",我刚学会了“钓鱼”这个词。
+349,forest,rừng,森林,"sēn lín","Thiên nhiên & môi trường","I learned the word “forest”.","Mình vừa học từ “rừng”.",我刚学会了“森林”这个词。
+350,furniture,"đồ nội thất",家具,"jiā jù","Nhà cửa & đời sống","I learned the word “furniture”.","Mình vừa học từ “đồ nội thất”.",我刚学会了“家具”这个词。
+351,government,"chính phủ",政府,"zhèng fǔ","Xã hội & pháp luật","I learned the word “government”.","Mình vừa học từ “chính phủ”.",我刚学会了“政府”这个词。
+352,grass,cỏ,草,cǎo,"Thiên nhiên & môi trường","I learned the word “grass”.","Mình vừa học từ “cỏ”.",我刚学会了“草”这个词。
+353,headache,"đau đầu",头痛,"tóu tòng","Sức khỏe & cơ thể","I learned the word “headache”.","Mình vừa học từ “đau đầu”.",我刚学会了“头痛”这个词。
+354,heart,tim,心脏,"xīn zāng","Sức khỏe & cơ thể","I learned the word “heart”.","Mình vừa học từ “tim”.",我刚学会了“心脏”这个词。
+355,heat,"sức nóng",热,rè,"Ẩm thực","I learned the word “heat”.","Mình vừa học từ “sức nóng”.",我刚学会了“热”这个词。
+356,illness,"bệnh tật",甕甕,"wèng wèng","Sức khỏe & cơ thể","I learned the word “illness”.","Mình vừa học từ “bệnh tật”.",我刚学会了“甕甕”这个词。
+357,industry,"công nghiệp",工业,"gōng yè","Công việc & kinh doanh","I learned the word “industry”.","Mình vừa học từ “công nghiệp”.",我刚学会了“工业”这个词。
+358,insect,"côn trùng",昆虫,"kūn chóng","Động vật","I learned the word “insect”.","Mình vừa học từ “côn trùng”.",我刚学会了“昆虫”这个词。
+359,invent,"phát minh",发明,"fā míng","Khoa học & ý tưởng","I learned the word “invent”.","Mình vừa học từ “phát minh”.",我刚学会了“发明”这个词。
+360,invention,"phát minh",发明,"fā míng","Khoa học & ý tưởng","I learned the word “invention”.","Mình vừa học từ “phát minh”.",我刚学会了“发明”这个词。
+361,knowledge,"kiến thức",知识,"zhī shi","Trường học & học tập","I learned the word “knowledge”.","Mình vừa học từ “kiến thức”.",我刚学会了“知识”这个词。
+362,lake,hồ,湖,hú,"Thiên nhiên & môi trường","I learned the word “lake”.","Mình vừa học từ “hồ”.",我刚学会了“湖”这个词。
+363,law,luật,法律,"fǎ lǜ","Xã hội & pháp luật","I learned the word “law”.","Mình vừa học từ “luật”.",我刚学会了“法律”这个词。
+364,lawyer,"luật sư",律师,"lǜ shī","Xã hội & pháp luật","I learned the word “lawyer”.","Mình vừa học từ “luật sư”.",我刚学会了“律师”这个词。
+365,learning,"sự học tập",学习,"xué xí","Trường học & học tập","I learned the word “learning”.","Mình vừa học từ “sự học tập”.",我刚学会了“学习”这个词。
+366,lifestyle,"lối sống",生活方式,"shēng huó fāng shì","Quần áo & phong cách","I learned the word “lifestyle”.","Mình vừa học từ “lối sống”.",我刚学会了“生活方式”这个词。
+367,listener,"người nghe",听众,"tīng zhòng","Giao tiếp","I learned the word “listener”.","Mình vừa học từ “người nghe”.",我刚学会了“听众”这个词。
+368,manager,"giám đốc",经理,"jīng lǐ","Công việc & kinh doanh","I learned the word “manager”.","Mình vừa học từ “giám đốc”.",我刚学会了“经理”这个词。
+369,marry,"kết hôn",结婚,"jié hūn","Gia đình & quan hệ","I learned the word “marry”.","Mình vừa học từ “kết hôn”.",我刚学会了“结婚”这个词。
+370,matter,"vấn đề",事情,"shì qíng","Khoa học & ý tưởng","I learned the word “matter”.","Mình vừa học từ “vấn đề”.",我刚学会了“事情”这个词。
+371,medicine,thuốc,药,yào,"Sức khỏe & cơ thể","I learned the word “medicine”.","Mình vừa học từ “thuốc”.",我刚学会了“药”这个词。
+372,method,"phương pháp",方法,"fāng fǎ","Khoa học & ý tưởng","I learned the word “method”.","Mình vừa học từ “phương pháp”.",我刚学会了“方法”这个词。
+373,motorcycle,"xe máy",摩托车,"mó tuō chē","Giao thông","I learned the word “motorcycle”.","Mình vừa học từ “xe máy”.",我刚学会了“摩托车”这个词。
+374,musician,"nhạc sĩ",音乐家,"yīn yuè jiā","Nghệ thuật & giải trí","I learned the word “musician”.","Mình vừa học từ “nhạc sĩ”.",我刚学会了“音乐家”这个词。
+375,nature,"thiên nhiên",自然,"zì rán","Thiên nhiên & môi trường","I learned the word “nature”.","Mình vừa học từ “thiên nhiên”.",我刚学会了“自然”这个词。
+376,network,"mạng lưới",网络,"wǎng luò","Công việc & kinh doanh","I learned the word “network”.","Mình vừa học từ “mạng lưới”.",我刚学会了“网络”这个词。
+377,ocean,"đại dương",海洋,"hǎi yáng","Thiên nhiên & môi trường","I learned the word “ocean”.","Mình vừa học từ “đại dương”.",我刚学会了“海洋”这个词。
+378,officer,"cảnh sát",警官,"jǐng guān","Công việc & kinh doanh","I learned the word “officer”.","Mình vừa học từ “cảnh sát”.",我刚学会了“警官”这个词。
+379,pain,đau,疼痛,"téng tòng","Sức khỏe & cơ thể","I learned the word “pain”.","Mình vừa học từ “đau”.",我刚学会了“疼痛”这个词。
+380,painter,"họa sĩ",画家,"huà jiā","Sức khỏe & cơ thể","I learned the word “painter”.","Mình vừa học từ “họa sĩ”.",我刚学会了“画家”这个词。
+381,parking,"đỗ xe",停车,"tíng chē","Du lịch & địa điểm","I learned the word “parking”.","Mình vừa học từ “đỗ xe”.",我刚学会了“停车”这个词。
+382,passenger,"hành khách",乘客,"chéng kè","Giao thông","I learned the word “passenger”.","Mình vừa học từ “hành khách”.",我刚学会了“乘客”这个词。
+383,pay,"tiền lương",工资,"gōng zī","Mua sắm & tiền bạc","I learned the word “pay”.","Mình vừa học từ “tiền lương”.",我刚学会了“工资”这个词。
+384,personality,"tính cách",性格,"xìng gé","Gia đình & quan hệ","I learned the word “personality”.","Mình vừa học từ “tính cách”.",我刚学会了“性格”这个词。
+385,pet,"thú cưng",宠物,"chǒng wù","Động vật","I learned the word “pet”.","Mình vừa học từ “thú cưng”.",我刚学会了“宠物”这个词。
+386,petrol,xăng,汽油,"qì yóu","Động vật","I learned the word “petrol”.","Mình vừa học từ “xăng”.",我刚学会了“汽油”这个词。
+387,planet,"hành tinh",行星,"xíng xīng","Giao thông","I learned the word “planet”.","Mình vừa học từ “hành tinh”.",我刚学会了“行星”这个词。
+388,plate,đĩa,盘子,"pán zi","Thời gian & số lượng","I learned the word “plate”.","Mình vừa học từ “đĩa”.",我刚学会了“盘子”这个词。
+389,pollution,"sự ô nhiễm",污染,"wū rǎn","Thiên nhiên & môi trường","I learned the word “pollution”.","Mình vừa học từ “sự ô nhiễm”.",我刚学会了“污染”这个词。
+390,process,"quy trình",过程,"guò chéng","Khoa học & ý tưởng","I learned the word “process”.","Mình vừa học từ “quy trình”.",我刚学会了“过程”这个词。
+391,program,"chương trình",节目,"jié mù","Công nghệ","I learned the word “program”.","Mình vừa học từ “chương trình”.",我刚学会了“节目”这个词。
+392,quantity,"số lượng",数量,"shù liàng","Thời gian & số lượng","I learned the word “quantity”.","Mình vừa học từ “số lượng”.",我刚学会了“数量”这个词。
+393,race,"cuộc đua",比赛,"bǐ sài","Thể thao & vận động","I learned the word “race”.","Mình vừa học từ “cuộc đua”.",我刚学会了“比赛”这个词。
+394,recipe,"công thức nấu ăn",食谱,"shí pǔ","Ẩm thực","I learned the word “recipe”.","Mình vừa học từ “công thức nấu ăn”.",我刚学会了“食谱”这个词。
+395,recycle,"tái chế",回收利用,"huí shōu lì yòng","Thiên nhiên & môi trường","I learned the word “recycle”.","Mình vừa học từ “tái chế”.",我刚学会了“回收利用”这个词。
+396,relationship,"mối quan hệ",关系,"guān xì","Gia đình & quan hệ","I learned the word “relationship”.","Mình vừa học từ “mối quan hệ”.",我刚学会了“关系”这个词。
+397,replace,"thay thế",替换,"tì huàn","Du lịch & địa điểm","I learned the word “replace”.","Mình vừa học từ “thay thế”.",我刚学会了“替换”这个词。
+398,research,"nghiên cứu",研究,"yán jiū","Sức khỏe & cơ thể","I learned the word “research”.","Mình vừa học từ “nghiên cứu”.",我刚学会了“研究”这个词。
+399,researcher,"nhà nghiên cứu",研究员,"yán jiū yuán","Sức khỏe & cơ thể","I learned the word “researcher”.","Mình vừa học từ “nhà nghiên cứu”.",我刚学会了“研究员”这个词。
+400,ride,"chuyến đi",乘车,"chéng chē","Giao thông","I learned the word “ride”.","Mình vừa học từ “chuyến đi”.",我刚学会了“乘车”这个词。
+401,rock,đá,岩石,"yán shí","Thiên nhiên & môi trường","I learned the word “rock”.","Mình vừa học từ “đá”.",我刚学会了“岩石”这个词。
+402,roof,"mái nhà",屋顶,"wū dǐng","Nhà cửa & đời sống","I learned the word “roof”.","Mình vừa học từ “mái nhà”.",我刚学会了“屋顶”这个词。
+403,run,chạy,跑,pǎo,"Thể thao & vận động","I learned the word “run”.","Mình vừa học từ “chạy”.",我刚学会了“跑”这个词。
+404,runner,"người chạy",跑步者,"pǎo bù zhě","Thể thao & vận động","I learned the word “runner”.","Mình vừa học từ “người chạy”.",我刚学会了“跑步者”这个词。
+405,running,"chạy bộ",跑步,"pǎo bù","Thể thao & vận động","I learned the word “running”.","Mình vừa học từ “chạy bộ”.",我刚学会了“跑步”这个词。
+406,salary,lương,薪水,"xīn shuǐ","Công việc & kinh doanh","I learned the word “salary”.","Mình vừa học từ “lương”.",我刚学会了“薪水”这个词。
+407,save,"tiết kiệm",保存,"bǎo cún","Mua sắm & tiền bạc","I learned the word “save”.","Mình vừa học từ “tiết kiệm”.",我刚学会了“保存”这个词。
+408,score,"tỷ số",比分,"bǐ fēn","Thể thao & vận động","I learned the word “score”.","Mình vừa học từ “tỷ số”.",我刚学会了“比分”这个词。
+409,screen,"màn hình",屏幕,"píng mù","Công nghệ","I learned the word “screen”.","Mình vừa học từ “màn hình”.",我刚学会了“屏幕”这个词。
+410,search,"sự tìm kiếm",搜索,"sōu suǒ","Sức khỏe & cơ thể","I learned the word “search”.","Mình vừa học từ “sự tìm kiếm”.",我刚学会了“搜索”这个词。
+411,season,mùa,季节,"jì jié","Thiên nhiên & môi trường","I learned the word “season”.","Mình vừa học từ “mùa”.",我刚学会了“季节”这个词。
+412,seat,"chỗ ngồi",座位,"zuò wèi","Ẩm thực","I learned the word “seat”.","Mình vừa học từ “chỗ ngồi”.",我刚学会了“座位”这个词。
+413,service,"dịch vụ",服务,"fú wù","Công việc & kinh doanh","I learned the word “service”.","Mình vừa học từ “dịch vụ”.",我刚学会了“服务”这个词。
+414,ship,"tàu thủy",船,chuán,"Giao thông","I learned the word “ship”.","Mình vừa học từ “tàu thủy”.",我刚学会了“船”这个词。
+415,singing,"ca hát",歌唱,"gē chàng","Nghệ thuật & giải trí","I learned the word “singing”.","Mình vừa học từ “ca hát”.",我刚学会了“歌唱”这个词。
+416,skin,da,皮肤,"pí fū","Sức khỏe & cơ thể","I learned the word “skin”.","Mình vừa học từ “da”.",我刚学会了“皮肤”这个词。
+417,sleep,"giấc ngủ",睡眠,"shuì mián","Nhà cửa & đời sống","I learned the word “sleep”.","Mình vừa học từ “giấc ngủ”.",我刚学会了“睡眠”这个词。
+418,smartphone,"điện thoại thông minh",智能手机,"zhì néng shǒu jī","Công nghệ","I learned the word “smartphone”.","Mình vừa học từ “điện thoại thông minh”.",我刚学会了“智能手机”这个词。
+419,soccer,"bóng đá",足球,"zú qiú","Thể thao & vận động","I learned the word “soccer”.","Mình vừa học từ “bóng đá”.",我刚学会了“足球”这个词。
+420,society,"xã hội",社会,"shè huì","Xã hội & pháp luật","I learned the word “society”.","Mình vừa học từ “xã hội”.",我刚学会了“社会”这个词。
+421,sock,tất,袜子,"wà zi","Quần áo & phong cách","I learned the word “sock”.","Mình vừa học từ “tất”.",我刚学会了“袜子”这个词。
+422,speaker,loa,扬声器,"yáng shēng qì","Giao tiếp","I learned the word “speaker”.","Mình vừa học từ “loa”.",我刚学会了“扬声器”这个词。
+423,start,"bắt đầu",开始,"kāi shǐ","Nghệ thuật & giải trí","I learned the word “start”.","Mình vừa học từ “bắt đầu”.",我刚学会了“开始”这个词。
+424,steal,trộm,偷,tōu,"Ẩm thực","I learned the word “steal”.","Mình vừa học từ “trộm”.",我刚学会了“偷”这个词。
+425,stone,đá,石头,"shí tou","Thiên nhiên & môi trường","I learned the word “stone”.","Mình vừa học từ “đá”.",我刚学会了“石头”这个词。
+426,store,"cửa hàng",商店,"shāng diàn","Mua sắm & tiền bạc","I learned the word “store”.","Mình vừa học từ “cửa hàng”.",我刚学会了“商店”这个词。
+427,storm,"cơn bão",暴风雨,"bào fēng yǔ","Thời tiết & mùa","I learned the word “storm”.","Mình vừa học từ “cơn bão”.",我刚学会了“暴风雨”这个词。
+428,surprise,"sự bất ngờ",惊喜,"jīng xǐ","Cảm xúc & tính cách","I learned the word “surprise”.","Mình vừa học từ “sự bất ngờ”.",我刚学会了“惊喜”这个词。
+429,system,"hệ thống",系统,"xì tǒng","Khoa học & ý tưởng","I learned the word “system”.","Mình vừa học từ “hệ thống”.",我刚学会了“系统”这个词。
+430,talk,"cuộc nói chuyện",谈话,"tán huà","Giao tiếp","I learned the word “talk”.","Mình vừa học từ “cuộc nói chuyện”.",我刚学会了“谈话”这个词。
+431,task,"nhiệm vụ",任务,"rèn wu","Giao tiếp","I learned the word “task”.","Mình vừa học từ “nhiệm vụ”.",我刚学会了“任务”这个词。
+432,taste,vị,味道,"wèi dào","Ẩm thực","I learned the word “taste”.","Mình vừa học từ “vị”.",我刚学会了“味道”这个词。
+433,teaching,"việc giảng dạy",教学,"jiào xué","Ẩm thực","I learned the word “teaching”.","Mình vừa học từ “việc giảng dạy”.",我刚学会了“教学”这个词。
+434,technology,"công nghệ",技术,"jì shù","Công nghệ","I learned the word “technology”.","Mình vừa học từ “công nghệ”.",我刚学会了“技术”这个词。
+435,temperature,"nhiệt độ",温度,"wēn dù","Thời tiết & mùa","I learned the word “temperature”.","Mình vừa học từ “nhiệt độ”.",我刚学会了“温度”这个词。
+436,tour,"chuyến tham quan",旅游,"lǚ yóu","Du lịch & địa điểm","I learned the word “tour”.","Mình vừa học từ “chuyến tham quan”.",我刚学会了“旅游”这个词。
+437,tourism,"du lịch",旅游,"lǚ yóu","Du lịch & địa điểm","I learned the word “tourism”.","Mình vừa học từ “du lịch”.",我刚学会了“旅游”这个词。
+438,trainer,"huấn luyện viên",教练,"jiào liàn","Thời tiết & mùa","I learned the word “trainer”.","Mình vừa học từ “huấn luyện viên”.",我刚学会了“教练”这个词。
+439,training,"đào tạo",培训,"péi xùn","Thời tiết & mùa","I learned the word “training”.","Mình vừa học từ “đào tạo”.",我刚学会了“培训”这个词。
+440,transport,"giao thông",交通,"jiāo tōng","Thể thao & vận động","I learned the word “transport”.","Mình vừa học từ “giao thông”.",我刚学会了“交通”这个词。
+441,traveller,"lữ khách",旅行者,"lǚ xíng zhě","Du lịch & địa điểm","I learned the word “traveller”.","Mình vừa học từ “lữ khách”.",我刚学会了“旅行者”这个词。
+442,uniform,"đồng phục",制服,"zhì fú","Quần áo & phong cách","I learned the word “uniform”.","Mình vừa học từ “đồng phục”.",我刚学会了“制服”这个词。
+443,vehicle,"phương tiện",车辆,"chē liàng","Giao thông","I learned the word “vehicle”.","Mình vừa học từ “phương tiện”.",我刚学会了“车辆”这个词。
+444,voice,giọng,声音,"shēng yīn","Giao tiếp","I learned the word “voice”.","Mình vừa học từ “giọng”.",我刚学会了“声音”这个词。
+445,wash,"lần giặt",清洗,"qīng xǐ","Nhà cửa & đời sống","I learned the word “wash”.","Mình vừa học từ “lần giặt”.",我刚学会了“清洗”这个词。
+446,washing,"giặt giũ",洗涤,"xǐ dí","Nhà cửa & đời sống","I learned the word “washing”.","Mình vừa học từ “giặt giũ”.",我刚学会了“洗涤”这个词。
+447,wind,gió,风,fēng,"Thời tiết & mùa","I learned the word “wind”.","Mình vừa học từ “gió”.",我刚学会了“风”这个词。
+448,winner,"người chiến thắng",赢家,"yíng jiā","Thể thao & vận động","I learned the word “winner”.","Mình vừa học từ “người chiến thắng”.",我刚学会了“赢家”这个词。
+449,application,"đơn xin",申请,"shēn qǐng","Công nghệ","I learned the word “application”.","Mình vừa học từ “đơn xin”.",我刚学会了“申请”这个词。
+450,appointment,"cuộc hẹn",预约,"yù yuē","Công nghệ","I learned the word “appointment”.","Mình vừa học từ “cuộc hẹn”.",我刚学会了“预约”这个词。
+451,appreciate,"trân trọng",感激,"gǎn jī","Công nghệ","I learned the word “appreciate”.","Mình vừa học từ “trân trọng”.",我刚学会了“感激”这个词。
+452,breath,"hơi thở",呼吸,"hū xī","Ẩm thực","I learned the word “breath”.","Mình vừa học từ “hơi thở”.",我刚学会了“呼吸”这个词。
+453,breathe,thở,呼吸,"hū xī","Ẩm thực","I learned the word “breathe”.","Mình vừa học từ “thở”.",我刚学会了“呼吸”这个词。
+454,breathing,thở,呼吸,"hū xī","Ẩm thực","I learned the word “breathing”.","Mình vừa học từ “thở”.",我刚学会了“呼吸”这个词。
+455,bride,"cô dâu",新娘,"xīn niáng","Giao thông","I learned the word “bride”.","Mình vừa học từ “cô dâu”.",我刚学会了“新娘”这个词。
+456,candidate,"ứng viên",候选人,"hòu xuǎn rén","Thời gian & số lượng","I learned the word “candidate”.","Mình vừa học từ “ứng viên”.",我刚学会了“候选人”这个词。
+457,category,loại,类别,"lèi bié","Động vật","I learned the word “category”.","Mình vừa học từ “loại”.",我刚学会了“类别”这个词。
+458,cheat,"kẻ gian lận",作弊者,"zuò bì zhě","Ẩm thực","I learned the word “cheat”.","Mình vừa học từ “kẻ gian lận”.",我刚学会了“作弊者”这个词。
+459,childhood,"tuổi thơ",童年,"tóng nián","Gia đình & quan hệ","I learned the word “childhood”.","Mình vừa học từ “tuổi thơ”.",我刚学会了“童年”这个词。
+460,coin,"đồng xu",硬币,"yìng bì","Mua sắm & tiền bạc","I learned the word “coin”.","Mình vừa học từ “đồng xu”.",我刚学会了“硬币”这个词。
+461,communication,"giao tiếp",交流,"jiāo liú","Động vật","I learned the word “communication”.","Mình vừa học từ “giao tiếp”.",我刚学会了“交流”这个词。
+462,competitor,"đối thủ",竞争对手,"jìng zhēng duì shǒu","Động vật","I learned the word “competitor”.","Mình vừa học từ “đối thủ”.",我刚学会了“竞争对手”这个词。
+463,costume,"trang phục",月,yuè,"Mua sắm & tiền bạc","I learned the word “costume”.","Mình vừa học từ “trang phục”.",我刚学会了“月”这个词。
+464,count,"số lượng",总数,"zǒng shù","Thời gian & số lượng","I learned the word “count”.","Mình vừa học từ “số lượng”.",我刚学会了“总数”这个词。
+465,countryside,"vùng quê",乡村,"xiāng cūn","Du lịch & địa điểm","I learned the word “countryside”.","Mình vừa học từ “vùng quê”.",我刚学会了“乡村”这个词。
+466,court,"tòa án",法院,"fǎ yuàn","Xã hội & pháp luật","I learned the word “court”.","Mình vừa học từ “tòa án”.",我刚学会了“法院”这个词。
+467,departure,"sự khởi hành",出发,"chū fā","Nghệ thuật & giải trí","I learned the word “departure”.","Mình vừa học từ “sự khởi hành”.",我刚学会了“出发”这个词。
+468,destination,"đích đến",目的地,"mù dì dì","Xã hội & pháp luật","I learned the word “destination”.","Mình vừa học từ “đích đến”.",我刚学会了“目的地”这个词。
+469,disadvantage,"bất lợi",劣势,"liè shì","Cảm xúc & tính cách","I learned the word “disadvantage”.","Mình vừa học từ “bất lợi”.",我刚学会了“劣势”这个词。
+470,discount,"giảm giá",折扣,"zhé kòu","Thời gian & số lượng","I learned the word “discount”.","Mình vừa học từ “giảm giá”.",我刚学会了“折扣”这个词。
+471,earthquake,"động đất",地震,"dì zhèn","Sức khỏe & cơ thể","I learned the word “earthquake”.","Mình vừa học từ “động đất”.",我刚学会了“地震”这个词。
+472,educate,"giáo dục",教育,"jiào yù","Động vật","I learned the word “educate”.","Mình vừa học từ “giáo dục”.",我刚学会了“教育”这个词。
+473,election,"cuộc bầu cử",选举,"xuǎn jǔ","Xã hội & pháp luật","I learned the word “election”.","Mình vừa học từ “cuộc bầu cử”.",我刚学会了“选举”这个词。
+474,emotion,"cảm xúc",情感,"qíng gǎn","Cảm xúc & tính cách","I learned the word “emotion”.","Mình vừa học từ “cảm xúc”.",我刚学会了“情感”这个词。
+475,engineering,"kỹ thuật",工程学,"gōng chéng xué","Giao thông","I learned the word “engineering”.","Mình vừa học từ “kỹ thuật”.",我刚学会了“工程学”这个词。
+476,examine,"kiểm tra",检查,"jiǎn chá","Trường học & học tập","I learned the word “examine”.","Mình vừa học từ “kiểm tra”.",我刚学会了“检查”这个词。
+477,fitness,"thể lực",身体健康,"shēn tǐ jiàn kāng","Thể thao & vận động","I learned the word “fitness”.","Mình vừa học từ “thể lực”.",我刚学会了“身体健康”这个词。
+478,force,lực,力,lì,"Khoa học & ý tưởng","I learned the word “force”.","Mình vừa học từ “lực”.",我刚学会了“力”这个词。
+479,friendship,"tình bạn",友谊,"yǒu yì","Gia đình & quan hệ","I learned the word “friendship”.","Mình vừa học từ “tình bạn”.",我刚学会了“友谊”这个词。
+480,frighten,"làm sợ",吓唬,"xià hu","Xã hội & pháp luật","I learned the word “frighten”.","Mình vừa học từ “làm sợ”.",我刚学会了“吓唬”这个词。
+481,glove,"găng tay",手套,"shǒu tào","Cảm xúc & tính cách","I learned the word “glove”.","Mình vừa học từ “găng tay”.",我刚学会了“手套”这个词。
+482,grain,"ngũ cốc",谷物,"gǔ wù","Thời tiết & mùa","I learned the word “grain”.","Mình vừa học từ “ngũ cốc”.",我刚学会了“谷物”这个词。
+483,happiness,"hạnh phúc",幸福,"xìng fú","Công nghệ","I learned the word “happiness”.","Mình vừa học từ “hạnh phúc”.",我刚学会了“幸福”这个词。
+484,hate,"sự că ghét",仇恨,"chóu hèn","Cảm xúc & tính cách","I learned the word “hate”.","Mình vừa học từ “sự că ghét”.",我刚学会了“仇恨”这个词。
+485,headline,"tiêu đề",标题,"biāo tí","Sức khỏe & cơ thể","I learned the word “headline”.","Mình vừa học từ “tiêu đề”.",我刚学会了“标题”这个词。
+486,heating,"sưởi ấm",暖气,"nuǎn qì","Ẩm thực","I learned the word “heating”.","Mình vừa học từ “sưởi ấm”.",我刚学会了“暖气”这个词。
+487,improvement,"sự cải thiện",改进,"gǎi jìn","Khoa học & ý tưởng","I learned the word “improvement”.","Mình vừa học từ “sự cải thiện”.",我刚学会了“改进”这个词。
+488,indicate,"chỉ ra",表明,"biǎo míng","Động vật","I learned the word “indicate”.","Mình vừa học từ “chỉ ra”.",我刚学会了“表明”这个词。
+489,intelligence,"trí thông minh",智能,"zhì néng","Giao tiếp","I learned the word “intelligence”.","Mình vừa học từ “trí thông minh”.",我刚学会了“智能”这个词。
+490,leather,da,皮革,"pí gé","Ẩm thực","I learned the word “leather”.","Mình vừa học từ “da”.",我刚学会了“皮革”这个词。
+491,locate,"xác định vị trí",定位,"dìng wèi","Động vật","I learned the word “locate”.","Mình vừa học từ “xác định vị trí”.",我刚学会了“定位”这个词。
+492,location,"vị trí",位置,"wèi zhì","Động vật","I learned the word “location”.","Mình vừa học từ “vị trí”.",我刚学会了“位置”这个词。
+493,marketing,"tiếp thị",市场营销,"shì chǎng yíng xiāo","Công việc & kinh doanh","I learned the word “marketing”.","Mình vừa học từ “tiếp thị”.",我刚学会了“市场营销”这个词。
+494,nation,"quốc gia",国家,"guó jiā","Xã hội & pháp luật","I learned the word “nation”.","Mình vừa học từ “quốc gia”.",我刚学会了“国家”这个词。
+495,participate,"tham gia",参与,"cān yù","Nghệ thuật & giải trí","I learned the word “participate”.","Mình vừa học từ “tham gia”.",我刚学会了“参与”这个词。
+496,payment,"thanh toán",支付,"zhī fù","Mua sắm & tiền bạc","I learned the word “payment”.","Mình vừa học từ “thanh toán”.",我刚学会了“支付”这个词。
+497,photographer,"nhiếp ảnh gia",摄影师,"shè yǐng shī","Thời tiết & mùa","I learned the word “photographer”.","Mình vừa học từ “nhiếp ảnh gia”.",我刚学会了“摄影师”这个词。
+498,photography,"nhiếp ảnh",摄影,"shè yǐng","Thời tiết & mùa","I learned the word “photography”.","Mình vừa học từ “nhiếp ảnh”.",我刚学会了“摄影”这个词。
+499,politician,"chính trị gia",政治家,"zhèng zhì jiā","Xã hội & pháp luật","I learned the word “politician”.","Mình vừa học từ “chính trị gia”.",我刚学会了“政治家”这个词。
+500,politics,"chính trị",政治,"zhèng zhì","Xã hội & pháp luật","I learned the word “politics”.","Mình vừa học từ “chính trị”.",我刚学会了“政治”这个词。
+501,production,"sản xuất",生产,"shēng chǎn","Mua sắm & tiền bạc","I learned the word “production”.","Mình vừa học từ “sản xuất”.",我刚学会了“生产”这个词。
+502,profession,"nghề nghiệp",职业,"zhí yè","Công việc & kinh doanh","I learned the word “profession”.","Mình vừa học từ “nghề nghiệp”.",我刚学会了“职业”这个词。
+503,protest,"sự phản đối",抗议,"kàng yì","Trường học & học tập","I learned the word “protest”.","Mình vừa học từ “sự phản đối”.",我刚学会了“抗议”这个词。
+504,prove,"chứng minh",证明,"zhèng míng","Khoa học & ý tưởng","I learned the word “prove”.","Mình vừa học từ “chứng minh”.",我刚学会了“证明”这个词。
+505,qualification,"bằng cấp",资格,"zī gé","Động vật","I learned the word “qualification”.","Mình vừa học từ “bằng cấp”.",我刚学会了“资格”这个词。
+506,relate,"liên hệ",关联,"guān lián","Thời gian & số lượng","I learned the word “relate”.","Mình vừa học từ “liên hệ”.",我刚学会了“关联”这个词。
+507,repeat,"lần lặp lại",重复,"chóng fù","Ẩm thực","I learned the word “repeat”.","Mình vừa học từ “lần lặp lại”.",我刚学会了“重复”这个词。
+508,robot,robot,机器人,"jī qì rén","Công nghệ","I learned the word “robot”.","Mình vừa học từ “robot”.",我刚学会了“机器人”这个词。
+509,software,"phần mềm",软件,"ruǎn jiàn","Công nghệ","I learned the word “software”.","Mình vừa học từ “phần mềm”.",我刚学会了“软件”这个词。
+510,spending,"chi tiêu",支出,"zhī chū","Mua sắm & tiền bạc","I learned the word “spending”.","Mình vừa học từ “chi tiêu”.",我刚学会了“支出”这个词。
+511,staff,"nhân viên",员工,"yuán gōng","Công việc & kinh doanh","I learned the word “staff”.","Mình vừa học từ “nhân viên”.",我刚学会了“员工”这个词。
+512,swim,bơi,游泳,"yóu yǒng","Thể thao & vận động","I learned the word “swim”.","Mình vừa học từ “bơi”.",我刚学会了“游泳”这个词。
+513,theory,"lý thuyết",理论,"lǐ lùn","Khoa học & ý tưởng","I learned the word “theory”.","Mình vừa học từ “lý thuyết”.",我刚学会了“理论”这个词。
+514,translate,dịch,翻译,"fān yì","Thời gian & số lượng","I learned the word “translate”.","Mình vừa học từ “dịch”.",我刚学会了“翻译”这个词。
+515,treat,"đối xử",对待,"duì dài","Ẩm thực","I learned the word “treat”.","Mình vừa học từ “đối xử”.",我刚学会了“对待”这个词。
+516,treatment,"sự điều trị",治疗,"zhì liáo","Ẩm thực","I learned the word “treatment”.","Mình vừa học từ “sự điều trị”.",我刚学会了“治疗”这个词。
+517,underwear,"đồ lót",内衣,"nèi yī","Sức khỏe & cơ thể","I learned the word “underwear”.","Mình vừa học từ “đồ lót”.",我刚学会了“内衣”这个词。
+518,update,"bản cập nhật",更新,"gēng xīn","Thời gian & số lượng","I learned the word “update”.","Mình vừa học từ “bản cập nhật”.",我刚学会了“更新”这个词。
+519,vote,"lá phiếu",投票,"tóu piào","Xã hội & pháp luật","I learned the word “vote”.","Mình vừa học từ “lá phiếu”.",我刚学会了“投票”这个词。
+520,win,"chiến thắng",胜利,"shèng lì","Thể thao & vận động","I learned the word “win”.","Mình vừa học từ “chiến thắng”.",我刚学会了“胜利”这个词。
+521,wing,cánh,翅膀,"chì bǎng","Thể thao & vận động","I learned the word “wing”.","Mình vừa học từ “cánh”.",我刚学会了“翅膀”这个词。
+522,worry,"lo lắng",担心,"dān xīn","Cảm xúc & tính cách","I learned the word “worry”.","Mình vừa học từ “lo lắng”.",我刚学会了“担心”这个词。
+523,accommodate,chứa,容纳,"róng nà","Thời gian & số lượng","I learned the word “accommodate”.","Mình vừa học từ “chứa”.",我刚学会了“容纳”这个词。
+524,accompany,"đi cùng",陪同,"péi tóng","Công việc & kinh doanh","I learned the word “accompany”.","Mình vừa học từ “đi cùng”.",我刚学会了“陪同”这个词。
+525,accountant,"kế toán viên",会计,"kuài jì","Thời gian & số lượng","I learned the word “accountant”.","Mình vừa học từ “kế toán viên”.",我刚学会了“会计”这个词。
+526,acknowledge,"thừa nhận",承认,"chéng rèn","Trường học & học tập","I learned the word “acknowledge”.","Mình vừa học từ “thừa nhận”.",我刚学会了“承认”这个词。
+527,agriculture,"nông nghiệp",农业,"nóng yè","Nghệ thuật & giải trí","I learned the word “agriculture”.","Mình vừa học từ “nông nghiệp”.",我刚学会了“农业”这个词。
+528,appeal,"sức hút",魅力,"mèi lì","Công nghệ","I learned the word “appeal”.","Mình vừa học từ “sức hút”.",我刚学会了“魅力”这个词。
+529,approach,"phương pháp",方法,"fāng fǎ","Công nghệ","I learned the word “approach”.","Mình vừa học từ “phương pháp”.",我刚学会了“方法”这个词。
+530,approval,"sự phê duyệt",批准,"pī zhǔn","Công nghệ","I learned the word “approval”.","Mình vừa học từ “sự phê duyệt”.",我刚学会了“批准”这个词。
+531,approve,"phê duyệt",批准,"pī zhǔn","Công nghệ","I learned the word “approve”.","Mình vừa học từ “phê duyệt”.",我刚学会了“批准”这个词。
+532,artwork,"tác phẩm nghệ thuật",艺术品,"yì shù pǐn","Công việc & kinh doanh","I learned the word “artwork”.","Mình vừa học từ “tác phẩm nghệ thuật”.",我刚学会了“艺术品”这个词。
+533,balloon,"bóng bay",气球,"qì qiú","Thể thao & vận động","I learned the word “balloon”.","Mình vừa học từ “bóng bay”.",我刚学会了“气球”这个词。
+534,beat,nhịp,拍子,"pāi zi","Ẩm thực","I learned the word “beat”.","Mình vừa học từ “nhịp”.",我刚学会了“拍子”这个词。
+535,booking,"đặt chỗ",预订,"yù dìng","Trường học & học tập","I learned the word “booking”.","Mình vừa học từ “đặt chỗ”.",我刚学会了“预订”这个词。
+536,broadcast,"chương trình phát sóng",广播,"guǎng bō","Giao thông","I learned the word “broadcast”.","Mình vừa học từ “chương trình phát sóng”.",我刚学会了“广播”这个词。
+537,bush,"cây bụi",灌木,"guàn mù","Giao thông","I learned the word “bush”.","Mình vừa học từ “cây bụi”.",我刚学会了“灌木”这个词。
+538,calculate,"tính toán",计算,"jì suàn","Thời gian & số lượng","I learned the word “calculate”.","Mình vừa học từ “tính toán”.",我刚学会了“计算”这个词。
+539,capacity,"dung tích",容量,"róng liàng","Du lịch & địa điểm","I learned the word “capacity”.","Mình vừa học từ “dung tích”.",我刚学会了“容量”这个词。
+540,catch,"cú bắt bóng",接,jiē,"Động vật","I learned the word “catch”.","Mình vừa học từ “cú bắt bóng”.",我刚学会了“接”这个词。
+541,certificate,"chứng chỉ",证书,"zhèng shū","Động vật","I learned the word “certificate”.","Mình vừa học từ “chứng chỉ”.",我刚学会了“证书”这个词。
+542,citizen,"công dân",公民,"gōng mín","Xã hội & pháp luật","I learned the word “citizen”.","Mình vừa học từ “công dân”.",我刚学会了“公民”这个词。
+543,classify,"phân loại",分类,"fēn lèi","Trường học & học tập","I learned the word “classify”.","Mình vừa học từ “phân loại”.",我刚学会了“分类”这个词。
+544,coincidence,"sự trùng hợp",巧合,"qiǎo hé","Mua sắm & tiền bạc","I learned the word “coincidence”.","Mình vừa học từ “sự trùng hợp”.",我刚学会了“巧合”这个词。
+545,combination,"sự kết hợp",结合,"jié hé","Xã hội & pháp luật","I learned the word “combination”.","Mình vừa học từ “sự kết hợp”.",我刚学会了“结合”这个词。
+546,contest,"cuộc thi",比赛,"bǐ sài","Trường học & học tập","I learned the word “contest”.","Mình vừa học từ “cuộc thi”.",我刚学会了“比赛”这个词。
+547,counter,quầy,柜台,"guì tái","Thời gian & số lượng","I learned the word “counter”.","Mình vừa học từ “quầy”.",我刚学会了“柜台”这个词。
+548,county,quận,县,xiàn,"Thời gian & số lượng","I learned the word “county”.","Mình vừa học từ “quận”.",我刚学会了“县”这个词。
+549,creation,"sự sáng tạo",创造,"chuàng zào","Ẩm thực","I learned the word “creation”.","Mình vừa học từ “sự sáng tạo”.",我刚学会了“创造”这个词。
+550,creativity,"sự sáng tạo",创造力,"chuàng zào lì","Ẩm thực","I learned the word “creativity”.","Mình vừa học từ “sự sáng tạo”.",我刚学会了“创造力”这个词。
+551,creature,"sinh vật",生物,"shēng wù","Ẩm thực","I learned the word “creature”.","Mình vừa học từ “sinh vật”.",我刚学会了“生物”这个词。
+552,database,"cơ sở dữ liệu",数据库,"shù jù kù","Công nghệ","I learned the word “database”.","Mình vừa học từ “cơ sở dữ liệu”.",我刚学会了“数据库”这个词。
+553,defeat,"thất bại",失败,"shī bài","Ẩm thực","I learned the word “defeat”.","Mình vừa học từ “thất bại”.",我刚学会了“失败”这个词。
+554,depart,"khởi hành",出发,"chū fā","Nghệ thuật & giải trí","I learned the word “depart”.","Mình vừa học từ “khởi hành”.",我刚学会了“出发”这个词。
+555,determination,"sự quyết tâm",决心,"jué xīn","Xã hội & pháp luật","I learned the word “determination”.","Mình vừa học từ “sự quyết tâm”.",我刚学会了“决心”这个词。
+556,devote,"cống hiến",奉献,"fèng xiàn","Xã hội & pháp luật","I learned the word “devote”.","Mình vừa học từ “cống hiến”.",我刚学会了“奉献”这个词。
+557,disappoint,"làm thất vọng",使失望,"shǐ shī wàng","Công nghệ","I learned the word “disappoint”.","Mình vừa học từ “làm thất vọng”.",我刚学会了“使失望”这个词。
+558,disappointment,"sự thất vọng",失望,"shī wàng","Công nghệ","I learned the word “disappointment”.","Mình vừa học từ “sự thất vọng”.",我刚学会了“失望”这个词。
+559,donation,"khoản quyên góp",捐赠,"juān zèng","Xã hội & pháp luật","I learned the word “donation”.","Mình vừa học từ “khoản quyên góp”.",我刚学会了“捐赠”这个词。
+560,embrace,ôm,拥抱,"yōng bào","Thể thao & vận động","I learned the word “embrace”.","Mình vừa học từ “ôm”.",我刚学会了“拥抱”这个词。
+561,encounter,"cuộc chạm trán",相遇,"xiāng yù","Thời gian & số lượng","I learned the word “encounter”.","Mình vừa học từ “cuộc chạm trán”.",我刚学会了“相遇”这个词。
+562,examination,"kỳ thi",考试,"kǎo shì","Trường học & học tập","I learned the word “examination”.","Mình vừa học từ “kỳ thi”.",我刚学会了“考试”这个词。
+563,feather,"lông vũ",羽毛,"yǔ máo","Ẩm thực","I learned the word “feather”.","Mình vừa học từ “lông vũ”.",我刚学会了“羽毛”这个词。
+564,feel,"cảm thấy",感觉,"gǎn jué","Cảm xúc & tính cách","I learned the word “feel”.","Mình vừa học từ “cảm thấy”.",我刚学会了“感觉”这个词。
+565,firework,"pháo hoa",煙花,"yān huā","Công việc & kinh doanh","I learned the word “firework”.","Mình vừa học từ “pháo hoa”.",我刚学会了“煙花”这个词。
+566,framework,khung,框架,"kuàng jià","Công việc & kinh doanh","I learned the word “framework”.","Mình vừa học từ “khung”.",我刚学会了“框架”这个词。
+567,greenhouse,"nhà kính",温室,"wēn shì","Nhà cửa & đời sống","I learned the word “greenhouse”.","Mình vừa học từ “nhà kính”.",我刚学会了“温室”这个词。
+568,handle,"tay cầm",把手,"bǎ shǒu","Sức khỏe & cơ thể","I learned the word “handle”.","Mình vừa học từ “tay cầm”.",我刚学会了“把手”这个词。
+569,headquarters,"trụ sở chính",总部,"zǒng bù","Sức khỏe & cơ thể","I learned the word “headquarters”.","Mình vừa học từ “trụ sở chính”.",我刚学会了“总部”这个词。
+570,healthcare,"chăm sóc sức khỏe",医疗保健,"yī liáo bǎo jiàn","Sức khỏe & cơ thể","I learned the word “healthcare”.","Mình vừa học từ “chăm sóc sức khỏe”.",我刚学会了“医疗保健”这个词。
+571,hearing,"thính giác",听觉,"tīng jué","Sức khỏe & cơ thể","I learned the word “hearing”.","Mình vừa học từ “thính giác”.",我刚学会了“听觉”这个词。
+572,household,"hộ gia đình",家庭,"jiā tíng","Nhà cửa & đời sống","I learned the word “household”.","Mình vừa học từ “hộ gia đình”.",我刚学会了“家庭”这个词。
+573,housing,"nhà ở",住房,"zhù fáng","Nghệ thuật & giải trí","I learned the word “housing”.","Mình vừa học từ “nhà ở”.",我刚学会了“住房”这个词。
+574,imagination,"trí tưởng tượng",想象力,"xiǎng xiàng lì","Xã hội & pháp luật","I learned the word “imagination”.","Mình vừa học từ “trí tưởng tượng”.",我刚学会了“想象力”这个词。
+575,implication,"hậu quả",影响,"yǐng xiǎng","Động vật","I learned the word “implication”.","Mình vừa học từ “hậu quả”.",我刚学会了“影响”这个词。
+576,indication,"dấu hiệu",迹象,"jì xiàng","Động vật","I learned the word “indication”.","Mình vừa học từ “dấu hiệu”.",我刚学会了“迹象”这个词。
+577,isolate,"cô lập",隔离,"gé lí","Thời gian & số lượng","I learned the word “isolate”.","Mình vừa học từ “cô lập”.",我刚学会了“隔离”这个词。
+578,justice,"công lý",公正,"gōng zhèng","Xã hội & pháp luật","I learned the word “justice”.","Mình vừa học từ “công lý”.",我刚学会了“公正”这个词。
+579,leadership,"lãnh đạo",领导力,"lǐng dǎo lì","Giao thông","I learned the word “leadership”.","Mình vừa học từ “lãnh đạo”.",我刚学会了“领导力”这个词。
+580,lifetime,"cả đời",一生,"yì shēng","Thời gian & số lượng","I learned the word “lifetime”.","Mình vừa học từ “cả đời”.",我刚学会了“一生”这个词。
+581,manufacture,"sản xuất",制造,"zhì zào","Khoa học & ý tưởng","I learned the word “manufacture”.","Mình vừa học từ “sản xuất”.",我刚学会了“制造”这个词。
+582,manufacturing,"sản xuất",制造业,"zhì zào yè","Khoa học & ý tưởng","I learned the word “manufacturing”.","Mình vừa học từ “sản xuất”.",我刚学会了“制造业”这个词。
+583,means,"phương tiện",手段,"shǒu duàn","Giao tiếp","I learned the word “means”.","Mình vừa học từ “phương tiện”.",我刚学会了“手段”这个词。
+584,medication,thuốc,药物,"yào wù","Động vật","I learned the word “medication”.","Mình vừa học từ “thuốc”.",我刚学会了“药物”这个词。
+585,membership,"tư cách thành viên",会员资格,"huì yuán zī gé","Giao thông","I learned the word “membership”.","Mình vừa học từ “tư cách thành viên”.",我刚学会了“会员资格”这个词。
+586,notebook,"quyển vở",笔记本,"bǐ jì běn","Trường học & học tập","I learned the word “notebook”.","Mình vừa học từ “quyển vở”.",我刚学会了“笔记本”这个词。
+587,novelist,"tiểu thuyết gia",小说家,"xiǎo shuō jiā","Nghệ thuật & giải trí","I learned the word “novelist”.","Mình vừa học từ “tiểu thuyết gia”.",我刚学会了“小说家”这个词。
+588,ownership,"sở hữu",所有权,"suǒ yǒu quán","Giao thông","I learned the word “ownership”.","Mình vừa học từ “sở hữu”.",我刚学会了“所有权”这个词。
+589,participant,"người tham gia",参与者,"cān yù zhě","Nghệ thuật & giải trí","I learned the word “participant”.","Mình vừa học từ “người tham gia”.",我刚学会了“参与者”这个词。
+590,participation,"sự tham gia",参与,"cān yù","Nghệ thuật & giải trí","I learned the word “participation”.","Mình vừa học từ “sự tham gia”.",我刚学会了“参与”这个词。
+591,partnership,"quan hệ đối tác",合伙,"hé huǒ","Nghệ thuật & giải trí","I learned the word “partnership”.","Mình vừa học từ “quan hệ đối tác”.",我刚学会了“合伙”这个词。
+592,password,"mật khẩu",密码,"mì mǎ","Giao tiếp","I learned the word “password”.","Mình vừa học từ “mật khẩu”.",我刚学会了“密码”这个词。
+593,placement,"sự sắp xếp",安置,"ān zhì","Du lịch & địa điểm","I learned the word “placement”.","Mình vừa học từ “sự sắp xếp”.",我刚学会了“安置”这个词。
+594,pride,"niềm tự hào",骄傲,"jiāo ào","Giao thông","I learned the word “pride”.","Mình vừa học từ “niềm tự hào”.",我刚学会了“骄傲”这个词。
+595,programming,"lập trình",编程,"biān chéng","Công nghệ","I learned the word “programming”.","Mình vừa học từ “lập trình”.",我刚学会了“编程”这个词。
+596,proof,"bằng chứng",证据,"zhèng jù","Nhà cửa & đời sống","I learned the word “proof”.","Mình vừa học từ “bằng chứng”.",我刚学会了“证据”这个词。
+597,protester,"người biểu tình",示威者,"shì wēi zhě","Trường học & học tập","I learned the word “protester”.","Mình vừa học từ “người biểu tình”.",我刚学会了“示威者”这个词。
+598,publication,"sự xuất bản",出版,"chū bǎn","Xã hội & pháp luật","I learned the word “publication”.","Mình vừa học từ “sự xuất bản”.",我刚学会了“出版”这个词。
+599,publicity,"sự quảng bá",宣传,"xuān chuán","Du lịch & địa điểm","I learned the word “publicity”.","Mình vừa học từ “sự quảng bá”.",我刚学会了“宣传”这个词。
+600,questionnaire,"bảng câu hỏi",问卷,"wèn juàn","Giao tiếp","I learned the word “questionnaire”.","Mình vừa học từ “bảng câu hỏi”.",我刚学会了“问卷”这个词。
+601,recall,"nhớ lại",回忆,"huí yì","Giao tiếp","I learned the word “recall”.","Mình vừa học từ “nhớ lại”.",我刚学会了“回忆”这个词。
+602,regulate,"điều tiết",规制,"guī zhì","Thời gian & số lượng","I learned the word “regulate”.","Mình vừa học từ “điều tiết”.",我刚学会了“规制”这个词。
+603,reinforce,"củng cố",加强,"jiā qiáng","Khoa học & ý tưởng","I learned the word “reinforce”.","Mình vừa học từ “củng cố”.",我刚学会了“加强”这个词。
+604,restore,"khôi phục",恢复,"huī fù","Mua sắm & tiền bạc","I learned the word “restore”.","Mình vừa học từ “khôi phục”.",我刚学会了“恢复”这个词。
+605,rocket,"tên lửa",火箭,"huǒ jiàn","Thiên nhiên & môi trường","I learned the word “rocket”.","Mình vừa học từ “tên lửa”.",我刚学会了“火箭”这个词。
+606,satellite,"vệ tinh",卫星,"wèi xīng","Giao tiếp","I learned the word “satellite”.","Mình vừa học từ “vệ tinh”.",我刚学会了“卫星”这个词。
+607,satisfaction,"sự hài lòng",满足,"mǎn zú","Khoa học & ý tưởng","I learned the word “satisfaction”.","Mình vừa học từ “sự hài lòng”.",我刚学会了“满足”这个词。
+608,scare,"sự sợ hãi",惊吓,"jīng xià","Giao thông","I learned the word “scare”.","Mình vừa học từ “sự sợ hãi”.",我刚学会了“惊吓”这个词。
+609,scholarship,"học bổng",奖学金,"jiǎng xué jīn","Giao thông","I learned the word “scholarship”.","Mình vừa học từ “học bổng”.",我刚学会了“奖学金”这个词。
+610,screening,"sàng lọc",筛查,"shāi chá","Công nghệ","I learned the word “screening”.","Mình vừa học từ “sàng lọc”.",我刚学会了“筛查”这个词。
+611,selection,"sự lựa chọn",选择,"xuǎn zé","Xã hội & pháp luật","I learned the word “selection”.","Mình vừa học từ “sự lựa chọn”.",我刚学会了“选择”这个词。
+612,shot,"phát súng",射击,"shè jī","Thời tiết & mùa","I learned the word “shot”.","Mình vừa học từ “phát súng”.",我刚学会了“射击”这个词。
+613,signature,"chữ ký",签名,"qiān míng","Thiên nhiên & môi trường","I learned the word “signature”.","Mình vừa học từ “chữ ký”.",我刚学会了“签名”这个词。
+614,speculate,"phỏng đoán",推测,"tuī cè","Thời gian & số lượng","I learned the word “speculate”.","Mình vừa học từ “phỏng đoán”.",我刚学会了“推测”这个词。
+615,spokesperson,"người phát ngôn",发言人,"fā yán rén","Gia đình & quan hệ","I learned the word “spokesperson”.","Mình vừa học từ “người phát ngôn”.",我刚学会了“发言人”这个词。
+616,sponsorship,"sự tài trợ",赞助,"zàn zhù","Giao thông","I learned the word “sponsorship”.","Mình vừa học từ “sự tài trợ”.",我刚学会了“赞助”这个词。
+617,spread,"sự lan rộng",蔓延,"màn yán","Trường học & học tập","I learned the word “spread”.","Mình vừa học từ “sự lan rộng”.",我刚学会了“蔓延”这个词。
+618,steam,"hơi nước",蒸汽,"zhēng qì","Ẩm thực","I learned the word “steam”.","Mình vừa học từ “hơi nước”.",我刚学会了“蒸汽”这个词。
+619,stimulate,"kích thích",刺激,"cì jī","Thời gian & số lượng","I learned the word “stimulate”.","Mình vừa học từ “kích thích”.",我刚学会了“刺激”这个词。
+620,suspend,"đình chỉ",暂停,"zàn tíng","Mua sắm & tiền bạc","I learned the word “suspend”.","Mình vừa học từ “đình chỉ”.",我刚学会了“暂停”这个词。
+621,swallow,nuốt,吞咽,"tūn yàn","Nhà cửa & đời sống","I learned the word “swallow”.","Mình vừa học từ “nuốt”.",我刚学会了“吞咽”这个词。
+622,swear,thề,发誓,"fā shì","Sức khỏe & cơ thể","I learned the word “swear”.","Mình vừa học từ “thề”.",我刚学会了“发誓”这个词。
+623,tear,"nước mắt",眼泪,"yǎn lèi","Ẩm thực","I learned the word “tear”.","Mình vừa học từ “nước mắt”.",我刚学会了“眼泪”这个词。
+624,testing,"kiểm tra",测试,"cè shì","Trường học & học tập","I learned the word “testing”.","Mình vừa học từ “kiểm tra”.",我刚学会了“测试”这个词。
+625,textbook,"sách giáo khoa",教科书,"jiào kē shū","Trường học & học tập","I learned the word “textbook”.","Mình vừa học từ “sách giáo khoa”.",我刚学会了“教科书”这个词。
+626,threat,"mối đe dọa",威胁,"wēi xié","Ẩm thực","I learned the word “threat”.","Mình vừa học từ “mối đe dọa”.",我刚学会了“威胁”这个词。
+627,threaten,"đe dọa",威胁,"wēi xié","Ẩm thực","I learned the word “threaten”.","Mình vừa học từ “đe dọa”.",我刚学会了“威胁”这个词。
+628,tournament,"giải đấu",锦标赛,"jǐn biāo sài","Du lịch & địa điểm","I learned the word “tournament”.","Mình vừa học từ “giải đấu”.",我刚学会了“锦标赛”这个词。
+629,transportation,"giao thông",交通运输,"jiāo tōng yùn shū","Thể thao & vận động","I learned the word “transportation”.","Mình vừa học từ “giao thông”.",我刚学会了“交通运输”这个词。
+630,warming,"sự ấm lên",变暖,"biàn nuǎn","Thời tiết & mùa","I learned the word “warming”.","Mình vừa học từ “sự ấm lên”.",我刚学会了“变暖”这个词。
+631,wheat,"lúa mì",小麦,"xiǎo mài","Ẩm thực","I learned the word “wheat”.","Mình vừa học từ “lúa mì”.",我刚学会了“小麦”这个词。
+632,wildlife,"hoang dã",野生动植物,"yě shēng dòng zhí wù","Động vật","I learned the word “wildlife”.","Mình vừa học từ “hoang dã”.",我刚学会了“野生动植物”这个词。
+633,withdraw,"rút lui",撤回,"chè huí","Nghệ thuật & giải trí","I learned the word “withdraw”.","Mình vừa học từ “rút lui”.",我刚学会了“撤回”这个词。
+634,workforce,"lực lượng lao động",劳动力,"láo dòng lì","Công việc & kinh doanh","I learned the word “workforce”.","Mình vừa học từ “lực lượng lao động”.",我刚学会了“劳动力”这个词。
+635,workplace,"nơi làm việc",工作场所,"gōng zuò chǎng suǒ","Du lịch & địa điểm","I learned the word “workplace”.","Mình vừa học từ “nơi làm việc”.",我刚学会了“工作场所”这个词。
+636,workshop,xưởng,车间,"chē jiān","Công việc & kinh doanh","I learned the word “workshop”.","Mình vừa học từ “xưởng”.",我刚学会了“车间”这个词。
+637,abundance,"sự phong phú",丰富,"fēng fù","Nghệ thuật & giải trí","I learned the word “abundance”.","Mình vừa học từ “sự phong phú”.",我刚学会了“丰富”这个词。
+638,accordance,"sự hòa hợp",一致,"yí zhì","Nghệ thuật & giải trí","I learned the word “accordance”.","Mình vừa học từ “sự hòa hợp”.",我刚学会了“一致”这个词。
+639,accountability,"trách nhiệm giải trình",问责制,"wèn zé zhì","Thời gian & số lượng","I learned the word “accountability”.","Mình vừa học từ “trách nhiệm giải trình”.",我刚学会了“问责制”这个词。
+640,accumulate,"tích lũy",积累,"jī lěi","Thời gian & số lượng","I learned the word “accumulate”.","Mình vừa học từ “tích lũy”.",我刚学会了“积累”这个词。
+641,advocate,"người ủng hộ",倡导者,"chàng dǎo zhě","Động vật","I learned the word “advocate”.","Mình vừa học từ “người ủng hộ”.",我刚学会了“倡导者”这个词。
+642,allocate,"phân bổ",分配,"fēn pèi","Động vật","I learned the word “allocate”.","Mình vừa học từ “phân bổ”.",我刚学会了“分配”这个词。
+643,allocation,"sự phân bổ",分配,"fēn pèi","Động vật","I learned the word “allocation”.","Mình vừa học từ “sự phân bổ”.",我刚学会了“分配”这个词。
+644,ambassador,"đại sứ",大使,"dà shǐ","Cảm xúc & tính cách","I learned the word “ambassador”.","Mình vừa học từ “đại sứ”.",我刚学会了“大使”这个词。
+645,apparatus,"dụng cụ",仪器,"yí qì","Công nghệ","I learned the word “apparatus”.","Mình vừa học từ “dụng cụ”.",我刚学会了“仪器”这个词。
+646,appetite,"sự thèm ăn",食欲,"shí yù","Công nghệ","I learned the word “appetite”.","Mình vừa học từ “sự thèm ăn”.",我刚学会了“食欲”这个词。
+647,applaud,"vỗ tay",鼓掌,"gǔ zhǎng","Công nghệ","I learned the word “applaud”.","Mình vừa học từ “vỗ tay”.",我刚学会了“鼓掌”这个词。
+648,appoint,"bổ nhiệm",任命,"rèn mìng","Công nghệ","I learned the word “appoint”.","Mình vừa học từ “bổ nhiệm”.",我刚学会了“任命”这个词。
+649,appreciation,"sự đánh giá cao",欣赏,"xīn shǎng","Công nghệ","I learned the word “appreciation”.","Mình vừa học từ “sự đánh giá cao”.",我刚学会了“欣赏”这个词。
+650,articulate,"diễn đạt",表达,"biǎo dá","Nghệ thuật & giải trí","I learned the word “articulate”.","Mình vừa học từ “diễn đạt”.",我刚学会了“表达”这个词。
+651,assassination,"ám sát",暗杀,"àn shā","Xã hội & pháp luật","I learned the word “assassination”.","Mình vừa học từ “ám sát”.",我刚学会了“暗杀”这个词。
+652,atrocity,"tội ác man rợ",暴行,"bào xíng","Du lịch & địa điểm","I learned the word “atrocity”.","Mình vừa học từ “tội ác man rợ”.",我刚学会了“暴行”这个词。
+653,attendance,"sự tham dự",出席,"chū xí","Nghệ thuật & giải trí","I learned the word “attendance”.","Mình vừa học từ “sự tham dự”.",我刚学会了“出席”这个词。
+654,ballot,"lá phiếu",选票,"xuǎn piào","Thể thao & vận động","I learned the word “ballot”.","Mình vừa học từ “lá phiếu”.",我刚学会了“选票”这个词。
+655,battlefield,"chiến trường",战场,"zhàn chǎng","Thiên nhiên & môi trường","I learned the word “battlefield”.","Mình vừa học từ “chiến trường”.",我刚学会了“战场”这个词。
+656,bishop,"giám mục",主教,"zhǔ jiào","Mua sắm & tiền bạc","I learned the word “bishop”.","Mình vừa học từ “giám mục”.",我刚学会了“主教”这个词。
+657,blessing,"phúc lành",福分,"fú fēn","Nghệ thuật & giải trí","I learned the word “blessing”.","Mình vừa học từ “phúc lành”.",我刚学会了“福分”这个词。
+658,broadband,"băng thông rộng",宽带,"kuān dài","Giao thông","I learned the word “broadband”.","Mình vừa học từ “băng thông rộng”.",我刚学会了“宽带”这个词。
+659,cargo,"hàng hóa",货物,"huò wù","Giao thông","I learned the word “cargo”.","Mình vừa học từ “hàng hóa”.",我刚学会了“货物”这个词。
+660,carriage,"xe ngựa",马车,"mǎ chē","Giao thông","I learned the word “carriage”.","Mình vừa học từ “xe ngựa”.",我刚学会了“马车”这个词。
+661,carve,"chạm khắc",雕刻,"diāo kè","Giao thông","I learned the word “carve”.","Mình vừa học từ “chạm khắc”.",我刚学会了“雕刻”这个词。
+662,catalogue,catalogue,目录,"mù lù","Động vật","I learned the word “catalogue”.","Mình vừa học từ “catalogue”.",我刚学会了“目录”这个词。
+663,cater,"phục vụ ăn uống",承办酒席,"chéng bàn jiǔ xí","Động vật","I learned the word “cater”.","Mình vừa học từ “phục vụ ăn uống”.",我刚学会了“承办酒席”这个词。
+664,cattle,"gia súc",牛,niú,"Động vật","I learned the word “cattle”.","Mình vừa học từ “gia súc”.",我刚学会了“牛”这个词。
+665,charter,"hiến chương",宪章,"xiàn zhāng","Nghệ thuật & giải trí","I learned the word “charter”.","Mình vừa học từ “hiến chương”.",我刚学会了“宪章”这个词。
+666,circulate,"lưu thông",循环,"xún huán","Thời gian & số lượng","I learned the word “circulate”.","Mình vừa học từ “lưu thông”.",我刚学会了“循环”这个词。
+667,citizenship,"quốc tịch",国籍,"guó jí","Giao thông","I learned the word “citizenship”.","Mình vừa học từ “quốc tịch”.",我刚学会了“国籍”这个词。
+668,classification,"phân loại",分类,"fēn lèi","Trường học & học tập","I learned the word “classification”.","Mình vừa học từ “phân loại”.",我刚学会了“分类”这个词。
+669,coincide,"trùng khớp",巧合,"qiǎo hé","Mua sắm & tiền bạc","I learned the word “coincide”.","Mình vừa học từ “trùng khớp”.",我刚学会了“巧合”这个词。
+670,competence,"năng lực",能力,"néng lì","Động vật","I learned the word “competence”.","Mình vừa học từ “năng lực”.",我刚学会了“能力”这个词。
+671,complication,"biến chứng",并发症,"bìng fā zhèng","Động vật","I learned the word “complication”.","Mình vừa học từ “biến chứng”.",我刚学会了“并发症”这个词。
+672,congratulate,"chúc mừng",祝贺,"zhù hè","Thời gian & số lượng","I learned the word “congratulate”.","Mình vừa học từ “chúc mừng”.",我刚学会了“祝贺”这个词。
+673,conscience,"lương tâm",良心,"liáng xīn","Khoa học & ý tưởng","I learned the word “conscience”.","Mình vừa học từ “lương tâm”.",我刚学会了“良心”这个词。
+674,consolidate,"củng cố",巩固,"gǒng gù","Thời gian & số lượng","I learned the word “consolidate”.","Mình vừa học từ “củng cố”.",我刚学会了“巩固”这个词。
+675,constraint,"sự hạn chế",约束,"yuē shù","Thời tiết & mùa","I learned the word “constraint”.","Mình vừa học từ “sự hạn chế”.",我刚学会了“约束”这个词。
+676,contemplate,"cân nhắc",沉思,"chén sī","Thời gian & số lượng","I learned the word “contemplate”.","Mình vừa học từ “cân nhắc”.",我刚学会了“沉思”这个词。
+677,contractor,"nhà thầu",承包商,"chéng bāo shāng","Nghệ thuật & giải trí","I learned the word “contractor”.","Mình vừa học từ “nhà thầu”.",我刚学会了“承包商”这个词。
+678,coordination,"sự phối hợp",协调,"xié tiáo","Xã hội & pháp luật","I learned the word “coordination”.","Mình vừa học từ “sự phối hợp”.",我刚学会了“协调”这个词。
+679,copyright,"bản quyền",版权,"bǎn quán","Xã hội & pháp luật","I learned the word “copyright”.","Mình vừa học từ “bản quyền”.",我刚学会了“版权”这个词。
+680,correlate,"tương quan",关联,"guān lián","Thời gian & số lượng","I learned the word “correlate”.","Mình vừa học từ “tương quan”.",我刚学会了“关联”这个词。
+681,counselling,"tư vấn",心理咨询,"xīn lǐ zī xún","Mua sắm & tiền bạc","I learned the word “counselling”.","Mình vừa học từ “tư vấn”.",我刚学会了“心理咨询”这个词。
+682,counsellor,"cố vấn",顾问,"gù wèn","Mua sắm & tiền bạc","I learned the word “counsellor”.","Mình vừa học từ “cố vấn”.",我刚学会了“顾问”这个词。
+684,counterpart,"đối tác",对应物,"duì yìng wù","Nghệ thuật & giải trí","I learned the word “counterpart”.","Mình vừa học từ “đối tác”.",我刚学会了“对应物”这个词。
+685,courtesy,"sự lịch sự",礼貌,"lǐ mào","Xã hội & pháp luật","I learned the word “courtesy”.","Mình vừa học từ “sự lịch sự”.",我刚学会了“礼貌”这个词。
+686,creator,"người sáng tạo",创作者,"chuàng zuò zhě","Ẩm thực","I learned the word “creator”.","Mình vừa học từ “người sáng tạo”.",我刚学会了“创作者”这个词。
+687,dedication,"sự cống hiến",奉献,"fèng xiàn","Động vật","I learned the word “dedication”.","Mình vừa học từ “sự cống hiến”.",我刚学会了“奉献”这个词。
+688,designate,"chỉ định",指定,"zhǐ dìng","Nghệ thuật & giải trí","I learned the word “designate”.","Mình vừa học từ “chỉ định”.",我刚学会了“指定”这个词。
+689,discard,"vứt bỏ",丢弃,"diū qì","Mua sắm & tiền bạc","I learned the word “discard”.","Mình vừa học từ “vứt bỏ”.",我刚学会了“丢弃”这个词。
+690,disclose,"tiết lộ",透露,"tòu lù","Thể thao & vận động","I learned the word “disclose”.","Mình vừa học từ “tiết lộ”.",我刚学会了“透露”这个词。
+691,discourse,"diễn ngôn",话语,"huà yǔ","Trường học & học tập","I learned the word “discourse”.","Mình vừa học từ “diễn ngôn”.",我刚学会了“话语”这个词。
+692,discrimination,"sự phân biệt đối xử",歧视,"qí shì","Xã hội & pháp luật","I learned the word “discrimination”.","Mình vừa học từ “sự phân biệt đối xử”.",我刚学会了“歧视”这个词。
+693,displace,"soán ngôi",取代,"qǔ dài","Du lịch & địa điểm","I learned the word “displace”.","Mình vừa học từ “soán ngôi”.",我刚学会了“取代”这个词。
+694,drain,"tháo nước",排干,"pái gān","Thời tiết & mùa","I learned the word “drain”.","Mình vừa học từ “tháo nước”.",我刚学会了“排干”这个词。
+695,earnings,"thu nhập",收入,"shōu rù","Sức khỏe & cơ thể","I learned the word “earnings”.","Mình vừa học từ “thu nhập”.",我刚学会了“收入”这个词。
+696,educator,"nhà giáo dục",教育工作者,"jiào yù gōng zuò zhě","Động vật","I learned the word “educator”.","Mình vừa học từ “nhà giáo dục”.",我刚学会了“教育工作者”这个词。
+697,effectiveness,"tính hiệu quả",有效性,"yǒu xiào xìng","Khoa học & ý tưởng","I learned the word “effectiveness”.","Mình vừa học từ “tính hiệu quả”.",我刚学会了“有效性”这个词。
+698,embody,"hiện thân",体现,"tǐ xiàn","Sức khỏe & cơ thể","I learned the word “embody”.","Mình vừa học từ “hiện thân”.",我刚学会了“体现”这个词。
+699,enforce,"thực thi",执行,"zhí xíng","Khoa học & ý tưởng","I learned the word “enforce”.","Mình vừa học từ “thực thi”.",我刚学会了“执行”这个词。
+700,enforcement,"sự thi hành",执行,"zhí xíng","Khoa học & ý tưởng","I learned the word “enforcement”.","Mình vừa học từ “sự thi hành”.",我刚学会了“执行”这个词。
+701,escalate,"leo thang",升级,"shēng jí","Thời gian & số lượng","I learned the word “escalate”.","Mình vừa học từ “leo thang”.",我刚学会了“升级”这个词。
+702,faction,"phe phái",派别,"pài bié","Khoa học & ý tưởng","I learned the word “faction”.","Mình vừa học từ “phe phái”.",我刚学会了“派别”这个词。
+703,feat,"chiến tích",壮举,"zhuàng jǔ","Ẩm thực","I learned the word “feat”.","Mình vừa học từ “chiến tích”.",我刚学会了“壮举”这个词。
+704,film-maker,"nhà làm phim",电影制片人,"diàn yǐng zhì piàn rén","Nghệ thuật & giải trí","I learned the word “film-maker”.","Mình vừa học từ “nhà làm phim”.",我刚学会了“电影制片人”这个词。
+705,firearm,"vũ khí nóng",枪支,"qiāng zhī","Sức khỏe & cơ thể","I learned the word “firearm”.","Mình vừa học từ “vũ khí nóng”.",我刚学会了“枪支”这个词。
+706,flaw,lỗi,瑕疵,"xiá cī","Xã hội & pháp luật","I learned the word “flaw”.","Mình vừa học từ “lỗi”.",我刚学会了“瑕疵”这个词。
+707,footage,"đoạn phim",镜头,"jìng tóu","Sức khỏe & cơ thể","I learned the word “footage”.","Mình vừa học từ “đoạn phim”.",我刚学会了“镜头”这个词。
+708,fundraising,"gây quỹ",筹款,"chóu kuǎn","Nghệ thuật & giải trí","I learned the word “fundraising”.","Mình vừa học từ “gây quỹ”.",我刚学会了“筹款”这个词。
+709,gear,"dụng cụ",装备,"zhuāng bèi","Sức khỏe & cơ thể","I learned the word “gear”.","Mình vừa học từ “dụng cụ”.",我刚学会了“装备”这个词。
+710,grace,"ân điển",优雅,"yōu yǎ","Thể thao & vận động","I learned the word “grace”.","Mình vừa học từ “ân điển”.",我刚学会了“优雅”这个词。
+711,guidance,"sự hướng dẫn",指导,"zhǐ dǎo","Nghệ thuật & giải trí","I learned the word “guidance”.","Mình vừa học từ “sự hướng dẫn”.",我刚学会了“指导”这个词。
+712,handful,"một nắm",少数,"shǎo shù","Sức khỏe & cơ thể","I learned the word “handful”.","Mình vừa học từ “một nắm”.",我刚学会了“少数”这个词。
+713,handling,"khả năng điều khiển",操纵性,"cāo zòng xìng","Sức khỏe & cơ thể","I learned the word “handling”.","Mình vừa học từ “khả năng điều khiển”.",我刚学会了“操纵性”这个词。
+714,hatred,"sự căm ghét",仇恨,"chóu hèn","Quần áo & phong cách","I learned the word “hatred”.","Mình vừa học từ “sự căm ghét”.",我刚学会了“仇恨”这个词。
+715,homeland,"quê hương",祖国,"zǔ guó","Nhà cửa & đời sống","I learned the word “homeland”.","Mình vừa học từ “quê hương”.",我刚学会了“祖国”这个词。
+716,identification,"sự nhận diện",身份证明,"shēn fèn zhèng míng","Động vật","I learned the word “identification”.","Mình vừa học từ “sự nhận diện”.",我刚学会了“身份证明”这个词。
+717,indicator,"chỉ báo",指标,"zhǐ biāo","Động vật","I learned the word “indicator”.","Mình vừa học từ “chỉ báo”.",我刚学会了“指标”这个词。
+718,injustice,"sự bất công",不公,"bù gōng","Xã hội & pháp luật","I learned the word “injustice”.","Mình vừa học từ “sự bất công”.",我刚学会了“不公”这个词。
+719,intellectual,"trí thức",知识分子,"zhī shi fēn zǐ","Giao tiếp","I learned the word “intellectual”.","Mình vừa học từ “trí thức”.",我刚学会了“知识分子”这个词。
+720,justification,"sự biện minh",正当理由,"zhèng dāng lǐ yóu","Động vật","I learned the word “justification”.","Mình vừa học từ “sự biện minh”.",我刚学会了“正当理由”这个词。
+721,lawn,"bãi cỏ",草坪,"cǎo píng","Xã hội & pháp luật","I learned the word “lawn”.","Mình vừa học từ “bãi cỏ”.",我刚学会了“草坪”这个词。
+722,lawsuit,"vụ kiện",诉讼,"sù sòng","Xã hội & pháp luật","I learned the word “lawsuit”.","Mình vừa học từ “vụ kiện”.",我刚学会了“诉讼”这个词。
+723,machinery,"máy móc",机械,"jī xiè","Công nghệ","I learned the word “machinery”.","Mình vừa học từ “máy móc”.",我刚学会了“机械”这个词。
+724,mandate,"ủy nhiệm",授权,"shòu quán","Thời gian & số lượng","I learned the word “mandate”.","Mình vừa học từ “ủy nhiệm”.",我刚学会了“授权”这个词。
+725,manipulate,"thao túng",操纵,"cāo zòng","Thời gian & số lượng","I learned the word “manipulate”.","Mình vừa học từ “thao túng”.",我刚学会了“操纵”这个词。
+726,marketplace,"thị trường",市场,"shì chǎng","Du lịch & địa điểm","I learned the word “marketplace”.","Mình vừa học từ “thị trường”.",我刚学会了“市场”这个词。
+727,mask,"mặt nạ",面具,"miàn jù","Giao tiếp","I learned the word “mask”.","Mình vừa học từ “mặt nạ”.",我刚学会了“面具”这个词。
+728,meantime,"thời gian giữa",期间,"qī jiān","Giao tiếp","I learned the word “meantime”.","Mình vừa học từ “thời gian giữa”.",我刚学会了“期间”这个词。
+729,methodology,"phương pháp luận",方法论,"fāng fǎ lùn","Khoa học & ý tưởng","I learned the word “methodology”.","Mình vừa học từ “phương pháp luận”.",我刚学会了“方法论”这个词。
+730,modification,"sự sửa đổi",修改,"xiū gǎi","Động vật","I learned the word “modification”.","Mình vừa học từ “sự sửa đổi”.",我刚学会了“修改”这个词。
+731,nomination,"sự đề cử",提名,"tí míng","Xã hội & pháp luật","I learned the word “nomination”.","Mình vừa học từ “sự đề cử”.",我刚学会了“提名”这个词。
+732,offspring,"con cháu",后代,"hòu dài","Thời tiết & mùa","I learned the word “offspring”.","Mình vừa học từ “con cháu”.",我刚学会了“后代”这个词。
+733,passing,"sự trôi qua",流逝,"liú shì","Nghệ thuật & giải trí","I learned the word “passing”.","Mình vừa học từ “sự trôi qua”.",我刚学会了“流逝”这个词。
+734,personnel,"nhân sự",人员,"rén yuán","Gia đình & quan hệ","I learned the word “personnel”.","Mình vừa học từ “nhân sự”.",我刚学会了“人员”这个词。
+735,petition,"đơn thỉnh nguyện",请愿书,"qǐng yuàn shū","Động vật","I learned the word “petition”.","Mình vừa học từ “đơn thỉnh nguyện”.",我刚学会了“请愿书”这个词。
+736,processing,"xử lý",处理,"chǔ lǐ","Nghệ thuật & giải trí","I learned the word “processing”.","Mình vừa học từ “xử lý”.",我刚学会了“处理”这个词。
+737,processor,"vi xử lý",处理器,"chǔ lǐ qì","Khoa học & ý tưởng","I learned the word “processor”.","Mình vừa học từ “vi xử lý”.",我刚学会了“处理器”这个词。
+738,productivity,"năng suất",生产力,"shēng chǎn lì","Mua sắm & tiền bạc","I learned the word “productivity”.","Mình vừa học từ “năng suất”.",我刚学会了“生产力”这个词。
+739,projection,"sự dự báo",预测,"yù cè","Công việc & kinh doanh","I learned the word “projection”.","Mình vừa học từ “sự dự báo”.",我刚学会了“预测”这个词。
+740,rear,"phía sau",后部,"hòu bù","Sức khỏe & cơ thể","I learned the word “rear”.","Mình vừa học từ “phía sau”.",我刚学会了“后部”这个词。
+741,reasoning,"lập luận",推理,"tuī lǐ","Khoa học & ý tưởng","I learned the word “reasoning”.","Mình vừa học từ “lập luận”.",我刚学会了“推理”这个词。
+742,rebellion,"cuộc nổi loạn",叛乱,"pàn luàn","Động vật","I learned the word “rebellion”.","Mình vừa học từ “cuộc nổi loạn”.",我刚学会了“叛乱”这个词。
+743,recount,"kể lại",详述,"xiáng shù","Thời gian & số lượng","I learned the word “recount”.","Mình vừa học từ “kể lại”.",我刚学会了“详述”这个词。
+744,replacement,"sự thay thế",更换,"gēng huàn","Du lịch & địa điểm","I learned the word “replacement”.","Mình vừa học từ “sự thay thế”.",我刚学会了“更换”这个词。
+745,reproduction,"sự sinh sản",生殖,"shēng zhí","Mua sắm & tiền bạc","I learned the word “reproduction”.","Mình vừa học từ “sự sinh sản”.",我刚学会了“生殖”这个词。
+746,republic,"cộng hòa",共和国,"gòng hé guó","Xã hội & pháp luật","I learned the word “republic”.","Mình vừa học từ “cộng hòa”.",我刚学会了“共和国”这个词。
+747,resignation,"sự từ chức",辞职,"cí zhí","Xã hội & pháp luật","I learned the word “resignation”.","Mình vừa học từ “sự từ chức”.",我刚学会了“辞职”这个词。
+748,restraint,"sự kìm chế",克制,"kè zhì","Thời tiết & mùa","I learned the word “restraint”.","Mình vừa học từ “sự kìm chế”.",我刚学会了“克制”这个词。
+749,retreat,"rút lui",撤退,"chè tuì","Ẩm thực","I learned the word “retreat”.","Mình vừa học từ “rút lui”.",我刚学会了“撤退”这个词。
+751,say,"tiếng nói",发言权,"fā yán quán","Giao tiếp","I learned the word “say”.","Mình vừa học từ “tiếng nói”.",我刚学会了“发言权”这个词。
+752,seal,"hải cẩu",海豹,"hǎi bào","Thiên nhiên & môi trường","I learned the word “seal”.","Mình vừa học từ “hải cẩu”.",我刚学会了“海豹”这个词。
+753,sentiment,"tâm tư",情绪,"qíng xù","Thời gian & số lượng","I learned the word “sentiment”.","Mình vừa học từ “tâm tư”.",我刚学会了“情绪”这个词。
+754,shatter,"làm vỡ vụn",粉碎,"fěn suì","Quần áo & phong cách","I learned the word “shatter”.","Mình vừa học từ “làm vỡ vụn”.",我刚学会了“粉碎”这个词。
+755,shipping,"vận chuyển",运输,"yùn shū","Giao thông","I learned the word “shipping”.","Mình vừa học từ “vận chuyển”.",我刚学会了“运输”这个词。
+756,simulate,"mô phỏng",模拟,"mó nǐ","Thời gian & số lượng","I learned the word “simulate”.","Mình vừa học từ “mô phỏng”.",我刚学会了“模拟”这个词。
+757,spark,"châm ngòi",触发,"chù fā","Du lịch & địa điểm","I learned the word “spark”.","Mình vừa học từ “châm ngòi”.",我刚学会了“触发”这个词。
+758,specification,"bản kỹ thuật",规范,"guī fàn","Động vật","I learned the word “specification”.","Mình vừa học từ “bản kỹ thuật”.",我刚学会了“规范”这个词。
+759,strain,"sự căng thẳng",压力,"yā lì","Thời tiết & mùa","I learned the word “strain”.","Mình vừa học từ “sự căng thẳng”.",我刚学会了“压力”这个词。
+760,strip,dải,条,tiáo,"Du lịch & địa điểm","I learned the word “strip”.","Mình vừa học từ “dải”.",我刚学会了“条”这个词。
+761,swing,"đu đưa",摇摆,"yáo bǎi","Thể thao & vận động","I learned the word “swing”.","Mình vừa học từ “đu đưa”.",我刚学会了“摇摆”这个词。
+762,sword,kiếm,剑,jiàn,"Giao tiếp","I learned the word “sword”.","Mình vừa học từ “kiếm”.",我刚学会了“剑”这个词。
+763,taxpayer,"người nộp thuế",纳税人,"nà shuì rén","Mua sắm & tiền bạc","I learned the word “taxpayer”.","Mình vừa học từ “người nộp thuế”.",我刚学会了“纳税人”这个词。
+764,terrain,"địa hình",地形,"dì xíng","Thời tiết & mùa","I learned the word “terrain”.","Mình vừa học từ “địa hình”.",我刚学会了“地形”这个词。
+765,testify,"làm chứng",作证,"zuò zhèng","Trường học & học tập","I learned the word “testify”.","Mình vừa học từ “làm chứng”.",我刚学会了“作证”这个词。
+766,testimony,"lời khai",证词,"zhèng cí","Trường học & học tập","I learned the word “testimony”.","Mình vừa học từ “lời khai”.",我刚学会了“证词”这个词。
+767,thread,chỉ,线,xiàn,"Trường học & học tập","I learned the word “thread”.","Mình vừa học từ “chỉ”.",我刚学会了“线”这个词。
+768,trace,"dấu vết",痕迹,"hén jì","Thể thao & vận động","I learned the word “trace”.","Mình vừa học từ “dấu vết”.",我刚学会了“痕迹”这个词。
+769,treaty,"hiệp ước",条约,"tiáo yuē","Ẩm thực","I learned the word “treaty”.","Mình vừa học từ “hiệp ước”.",我刚学会了“条约”这个词。
+770,villager,"dân làng",村民,"cūn mín","Du lịch & địa điểm","I learned the word “villager”.","Mình vừa học từ “dân làng”.",我刚学会了“村民”这个词。
+771,violate,"vi phạm",违反,"wéi fǎn","Thời gian & số lượng","I learned the word “violate”.","Mình vừa học từ “vi phạm”.",我刚学会了“违反”这个词。
+772,warehouse,"kho hàng",仓库,"cāng kù","Nhà cửa & đời sống","I learned the word “warehouse”.","Mình vừa học từ “kho hàng”.",我刚学会了“仓库”这个词。
+773,withdrawal,"sự rút tiền",取款,"qǔ kuǎn","Nghệ thuật & giải trí","I learned the word “withdrawal”.","Mình vừa học từ “sự rút tiền”.",我刚学会了“取款”这个词。
+774,workout,"tập luyện",锻炼,"duàn liàn","Công việc & kinh doanh","I learned the word “workout”.","Mình vừa học từ “tập luyện”.",我刚学会了“锻炼”这个词。
+775,worship,"sự thờ phụng",崇拜,"chóng bài","Giao thông","I learned the word “worship”.","Mình vừa học từ “sự thờ phụng”.",我刚学会了“崇拜”这个词。
+776,action,"hành động",行动,"xíng dòng","Từ vựng tổng hợp","I learned the word “action”.","Mình vừa học từ “hành động”.",我刚学会了“行动”这个词。
+777,activity,"hoạt động",活动,"huó dòng","Từ vựng tổng hợp","I learned the word “activity”.","Mình vừa học từ “hoạt động”.",我刚学会了“活动”这个词。
+778,actress,"nữ diễn viên",女演员,"nǚ yǎn yuán","Từ vựng tổng hợp","I learned the word “actress”.","Mình vừa học từ “nữ diễn viên”.",我刚学会了“女演员”这个词。
+779,add,thêm,添加,"tiān jiā","Từ vựng tổng hợp","I learned the word “add”.","Mình vừa học từ “thêm”.",我刚学会了“添加”这个词。
+780,advice,"lời khuyên",建议,"jiàn yì","Từ vựng tổng hợp","I learned the word “advice”.","Mình vừa học từ “lời khuyên”.",我刚学会了“建议”这个词。
+781,afternoon,"buổi chiều",下午,"xià wǔ","Từ vựng tổng hợp","I learned the word “afternoon”.","Mình vừa học từ “buổi chiều”.",我刚学会了“下午”这个词。
+782,age,tuổi,年龄,"nián líng","Từ vựng tổng hợp","I learned the word “age”.","Mình vừa học từ “tuổi”.",我刚学会了“年龄”这个词。
+783,agree,"đồng ý",同意,"tóng yì","Từ vựng tổng hợp","I learned the word “agree”.","Mình vừa học từ “đồng ý”.",我刚学会了“同意”这个词。
+784,air,"không khí",空气,"kōng qì","Từ vựng tổng hợp","I learned the word “air”.","Mình vừa học từ “không khí”.",我刚学会了“空气”这个词。
+785,area,"khu vực",地区,"dì qū","Từ vựng tổng hợp","I learned the word “area”.","Mình vừa học từ “khu vực”.",我刚学会了“地区”这个词。
+786,arm,"cánh tay",腕,wàn,"Từ vựng tổng hợp","I learned the word “arm”.","Mình vừa học từ “cánh tay”.",我刚学会了“腕”这个词。
+787,arrive,đến,到达,"dào dá","Từ vựng tổng hợp","I learned the word “arrive”.","Mình vừa học từ “đến”.",我刚学会了“到达”这个词。
+788,aunt,dì,姑姑,"gū gu","Từ vựng tổng hợp","I learned the word “aunt”.","Mình vừa học từ “dì”.",我刚学会了“姑姑”这个词。
+789,author,"tác giả",作者,"zuò zhě","Từ vựng tổng hợp","I learned the word “author”.","Mình vừa học từ “tác giả”.",我刚学会了“作者”这个词。
+790,authority,"thẩm quyền",权威,"quán wēi","Từ vựng tổng hợp","I learned the word “authority”.","Mình vừa học từ “thẩm quyền”.",我刚学会了“权威”这个词。
+791,band,"ban nhạc",乐队,"yuè duì","Từ vựng tổng hợp","I learned the word “band”.","Mình vừa học từ “ban nhạc”.",我刚学会了“乐队”这个词。
+792,bath,tắm,洗澡,"xǐ zǎo","Từ vựng tổng hợp","I learned the word “bath”.","Mình vừa học từ “tắm”.",我刚学会了“洗澡”这个词。
+793,bed,giường,床,chuáng,"Từ vựng tổng hợp","I learned the word “bed”.","Mình vừa học từ “giường”.",我刚学会了“床”这个词。
+794,begin,"bắt đầu",开始,"kāi shǐ","Từ vựng tổng hợp","I learned the word “begin”.","Mình vừa học từ “bắt đầu”.",我刚学会了“开始”这个词。
+795,believe,tin,相信,"xiāng xìn","Từ vựng tổng hợp","I learned the word “believe”.","Mình vừa học từ “tin”.",我刚学会了“相信”这个词。
+796,boot,"giày bốt",靴子,"xuē zǐ","Từ vựng tổng hợp","I learned the word “boot”.","Mình vừa học từ “giày bốt”.",我刚学会了“靴子”这个词。
+797,born,"sinh ra",出生,"chū shēng","Từ vựng tổng hợp","I learned the word “born”.","Mình vừa học từ “sinh ra”.",我刚学会了“出生”这个词。
+798,bottle,chai,瓶子,"píng zi","Từ vựng tổng hợp","I learned the word “bottle”.","Mình vừa học từ “chai”.",我刚学会了“瓶子”这个词。
+799,box,hộp,盒子,"hé zi","Từ vựng tổng hợp","I learned the word “box”.","Mình vừa học từ “hộp”.",我刚学会了“盒子”这个词。
+800,boy,"cậu bé",男孩,"nán hái","Từ vựng tổng hợp","I learned the word “boy”.","Mình vừa học từ “cậu bé”.",我刚学会了“男孩”这个词。
+801,break,"giờ giải lao",休息,"xiū xi","Từ vựng tổng hợp","I learned the word “break”.","Mình vừa học từ “giờ giải lao”.",我刚学会了“休息”这个词。
+802,bring,mang,带来,"dài lái","Từ vựng tổng hợp","I learned the word “bring”.","Mình vừa học từ “mang”.",我刚学会了“带来”这个词。
+803,build,"xây dựng",建造,"jiàn zào","Từ vựng tổng hợp","I learned the word “build”.","Mình vừa học từ “xây dựng”.",我刚学会了“建造”这个词。
+804,butter,bơ,黄油,"huáng yóu","Từ vựng tổng hợp","I learned the word “butter”.","Mình vừa học từ “bơ”.",我刚学会了“黄油”这个词。
+805,cafe,"cà phê",咖啡馆,"kā fēi guǎn","Từ vựng tổng hợp","I learned the word “cafe”.","Mình vừa học từ “cà phê”.",我刚学会了“咖啡馆”这个词。
+806,camera,"máy ảnh",照相机,"zhào xiàng jī","Từ vựng tổng hợp","I learned the word “camera”.","Mình vừa học từ “máy ảnh”.",我刚学会了“照相机”这个词。
+807,centre,"trung tâm",中心,"zhōng xīn","Từ vựng tổng hợp","I learned the word “centre”.","Mình vừa học từ “trung tâm”.",我刚学会了“中心”这个词。
+808,century,"thế kỷ",世纪,"shì jì","Từ vựng tổng hợp","I learned the word “century”.","Mình vừa học từ “thế kỷ”.",我刚学会了“世纪”这个词。
+809,chair,ghế,椅子,"yǐ zi","Từ vựng tổng hợp","I learned the word “chair”.","Mình vừa học từ “ghế”.",我刚学会了“椅子”这个词。
+810,change,"sự thay đổi",变化,"biàn huà","Từ vựng tổng hợp","I learned the word “change”.","Mình vừa học từ “sự thay đổi”.",我刚学会了“变化”这个词。
+811,chicken,"thịt gà",鸡肉,"jī ròu","Từ vựng tổng hợp","I learned the word “chicken”.","Mình vừa học từ “thịt gà”.",我刚学会了“鸡肉”这个词。
+812,choose,chọn,选择,"xuǎn zé","Từ vựng tổng hợp","I learned the word “choose”.","Mình vừa học từ “chọn”.",我刚学会了“选择”这个词。
+813,cinema,"rạp chiếu phim",电影院,"diàn yǐng yuàn","Từ vựng tổng hợp","I learned the word “cinema”.","Mình vừa học từ “rạp chiếu phim”.",我刚学会了“电影院”这个词。
+814,clock,"đồng hồ",时钟,"shí zhōng","Từ vựng tổng hợp","I learned the word “clock”.","Mình vừa học từ “đồng hồ”.",我刚学会了“时钟”这个词。
+815,club,"câu lạc bộ",俱乐部,"jù lè bù","Từ vựng tổng hợp","I learned the word “club”.","Mình vừa học từ “câu lạc bộ”.",我刚学会了“俱乐部”这个词。
+816,colour,"màu sắc",颜色,"yán sè","Từ vựng tổng hợp","I learned the word “colour”.","Mình vừa học từ “màu sắc”.",我刚学会了“颜色”这个词。
+817,come,đến,来,lái,"Từ vựng tổng hợp","I learned the word “come”.","Mình vừa học từ “đến”.",我刚学会了“来”这个词。
+818,compare,"so sánh",比较,"bǐ jiào","Từ vựng tổng hợp","I learned the word “compare”.","Mình vừa học từ “so sánh”.",我刚学会了“比较”这个词。
+819,cousin,"anh em họ",表亲,"biǎo qīn","Từ vựng tổng hợp","I learned the word “cousin”.","Mình vừa học từ “anh em họ”.",我刚学会了“表亲”这个词。
+820,cup,"cái tách",杯子,"bēi zi","Từ vựng tổng hợp","I learned the word “cup”.","Mình vừa học từ “cái tách”.",我刚学会了“杯子”这个词。
+821,dad,bố,爸爸,"bà ba","Từ vựng tổng hợp","I learned the word “dad”.","Mình vừa học từ “bố”.",我刚学会了“爸爸”这个词。
+822,dancing,"khiêu vũ",舞蹈,"wǔ dǎo","Từ vựng tổng hợp","I learned the word “dancing”.","Mình vừa học từ “khiêu vũ”.",我刚学会了“舞蹈”这个词。
+823,daughter,"con gái",女儿,"nǚ ér","Từ vựng tổng hợp","I learned the word “daughter”.","Mình vừa học từ “con gái”.",我刚学会了“女儿”这个词。
+824,decide,"quyết định",决定,"jué dìng","Từ vựng tổng hợp","I learned the word “decide”.","Mình vừa học từ “quyết định”.",我刚学会了“决定”这个词。
+825,describe,"miêu tả",描述,"miáo shù","Từ vựng tổng hợp","I learned the word “describe”.","Mình vừa học từ “miêu tả”.",我刚学会了“描述”这个词。
+826,description,"mô tả",描述,"miáo shù","Từ vựng tổng hợp","I learned the word “description”.","Mình vừa học từ “mô tả”.",我刚学会了“描述”这个词。
+827,desk,"bàn làm việc",书桌,"shū zhuō","Từ vựng tổng hợp","I learned the word “desk”.","Mình vừa học từ “bàn làm việc”.",我刚学会了“书桌”这个词。
+828,detail,"chi tiết",细节,"xì jié","Từ vựng tổng hợp","I learned the word “detail”.","Mình vừa học từ “chi tiết”.",我刚学会了“细节”这个词。
+829,dialogue,"đối thoại",对话,"duì huà","Từ vựng tổng hợp","I learned the word “dialogue”.","Mình vừa học từ “đối thoại”.",我刚学会了“对话”这个词。
+830,dictionary,"từ điển",词典,"cí diǎn","Từ vựng tổng hợp","I learned the word “dictionary”.","Mình vừa học từ “từ điển”.",我刚学会了“词典”这个词。
+831,die,chết,死,sǐ,"Từ vựng tổng hợp","I learned the word “die”.","Mình vừa học từ “chết”.",我刚学会了“死”这个词。
+832,diet,"chế độ ăn",饮食,"yǐn shí","Từ vựng tổng hợp","I learned the word “diet”.","Mình vừa học từ “chế độ ăn”.",我刚学会了“饮食”这个词。
+833,difference,"sự khác biệt",区别,"qū bié","Từ vựng tổng hợp","I learned the word “difference”.","Mình vừa học từ “sự khác biệt”.",我刚学会了“区别”这个词。
+834,do,làm,做,zuò,"Từ vựng tổng hợp","I learned the word “do”.","Mình vừa học từ “làm”.",我刚学会了“做”这个词。
+835,dollar,"đô la",美元,"měi yuán","Từ vựng tổng hợp","I learned the word “dollar”.","Mình vừa học từ “đô la”.",我刚学会了“美元”这个词。
+836,end,"kết thúc",结束,"jié shù","Từ vựng tổng hợp","I learned the word “end”.","Mình vừa học từ “kết thúc”.",我刚学会了“结束”这个词。
+837,enjoy,"tận hưởng",享受,"xiǎng shòu","Từ vựng tổng hợp","I learned the word “enjoy”.","Mình vừa học từ “tận hưởng”.",我刚学会了“享受”这个词。
+838,euro,euro,欧元,"ōu yuán","Từ vựng tổng hợp","I learned the word “euro”.","Mình vừa học từ “euro”.",我刚学会了“欧元”这个词。
+839,evening,"buổi tối",晚上,"wǎn shàng","Từ vựng tổng hợp","I learned the word “evening”.","Mình vừa học từ “buổi tối”.",我刚学会了“晚上”这个词。
+840,event,"sự kiện",活动,"huó dòng","Từ vựng tổng hợp","I learned the word “event”.","Mình vừa học từ “sự kiện”.",我刚学会了“活动”这个词。
+841,face,mặt,脸,liǎn,"Từ vựng tổng hợp","I learned the word “face”.","Mình vừa học từ “mặt”.",我刚学会了“脸”这个词。
+842,festival,"lễ hội",节日,"jié rì","Từ vựng tổng hợp","I learned the word “festival”.","Mình vừa học từ “lễ hội”.",我刚学会了“节日”这个词。
+843,fill,"làm đầy",装满,"zhuāng mǎn","Từ vựng tổng hợp","I learned the word “fill”.","Mình vừa học từ “làm đầy”.",我刚学会了“装满”这个词。
+844,find,tìm,找到,"zhǎo dào","Từ vựng tổng hợp","I learned the word “find”.","Mình vừa học từ “tìm”.",我刚学会了“找到”这个词。
+845,fire,lửa,火,huǒ,"Từ vựng tổng hợp","I learned the word “fire”.","Mình vừa học từ “lửa”.",我刚学会了“火”这个词。
+846,flight,"chuyến bay",飞行,"fēi xíng","Từ vựng tổng hợp","I learned the word “flight”.","Mình vừa học từ “chuyến bay”.",我刚学会了“飞行”这个词。
+847,follow,"tuân theo",遵循,"zūn xún","Từ vựng tổng hợp","I learned the word “follow”.","Mình vừa học từ “tuân theo”.",我刚学会了“遵循”这个词。
+848,forget,quên,忘记,"wàng jì","Từ vựng tổng hợp","I learned the word “forget”.","Mình vừa học từ “quên”.",我刚学会了“忘记”这个词。
+849,form,"hình dạng",形状,"xíng zhuàng","Từ vựng tổng hợp","I learned the word “form”.","Mình vừa học từ “hình dạng”.",我刚学会了“形状”这个词。
+850,geography,"địa lý",地理,"dì lǐ","Từ vựng tổng hợp","I learned the word “geography”.","Mình vừa học từ “địa lý”.",我刚学会了“地理”这个词。
+851,get,nhận,得到,"dé dào","Từ vựng tổng hợp","I learned the word “get”.","Mình vừa học từ “nhận”.",我刚学会了“得到”这个词。
+852,girl,"con gái",女孩,"nǚ hái","Từ vựng tổng hợp","I learned the word “girl”.","Mình vừa học từ “con gái”.",我刚学会了“女孩”这个词。
+853,give,tặng,给,gěi,"Từ vựng tổng hợp","I learned the word “give”.","Mình vừa học từ “tặng”.",我刚学会了“给”这个词。
+854,glass,"thủy tinh",玻璃,"bō lí","Từ vựng tổng hợp","I learned the word “glass”.","Mình vừa học từ “thủy tinh”.",我刚学会了“玻璃”这个词。
+855,group,nhóm,组,zǔ,"Từ vựng tổng hợp","I learned the word “group”.","Mình vừa học từ “nhóm”.",我刚学会了“组”这个词。
+856,grow,"lớn lên",生长,"shēng zhǎng","Từ vựng tổng hợp","I learned the word “grow”.","Mình vừa học từ “lớn lên”.",我刚学会了“生长”这个词。
+857,guess,"phỏng đoán",猜测,"cāi cè","Từ vựng tổng hợp","I learned the word “guess”.","Mình vừa học từ “phỏng đoán”.",我刚学会了“猜测”这个词。
+858,guitar,"đàn ghi-ta",吉他,"jí tā","Từ vựng tổng hợp","I learned the word “guitar”.","Mình vừa học từ “đàn ghi-ta”.",我刚学会了“吉他”这个词。
+859,hair,tóc,头发,"tóu fa","Từ vựng tổng hợp","I learned the word “hair”.","Mình vừa học từ “tóc”.",我刚学会了“头发”这个词。
+860,have,có,有,yǒu,"Từ vựng tổng hợp","I learned the word “have”.","Mình vừa học từ “có”.",我刚学会了“有”这个词。
+861,help,"sự giúp đỡ",帮助,"bāng zhù","Từ vựng tổng hợp","I learned the word “help”.","Mình vừa học từ “sự giúp đỡ”.",我刚学会了“帮助”这个词。
+862,hobby,"sở thích",爱好,"ài hào","Từ vựng tổng hợp","I learned the word “hobby”.","Mình vừa học từ “sở thích”.",我刚学会了“爱好”这个词。
+863,ice,băng,冰,bīng,"Từ vựng tổng hợp","I learned the word “ice”.","Mình vừa học từ “băng”.",我刚学会了“冰”这个词。
+864,"ice cream",kem,冰淇淋,"bīng qí lín","Từ vựng tổng hợp","I learned the word “ice cream”.","Mình vừa học từ “kem”.",我刚学会了“冰淇淋”这个词。
+865,imagine,"tưởng tượng",想象,"xiǎng xiàng","Từ vựng tổng hợp","I learned the word “imagine”.","Mình vừa học từ “tưởng tượng”.",我刚学会了“想象”这个词。
+866,include,"bao gồm",包含,"bāo hán","Từ vựng tổng hợp","I learned the word “include”.","Mình vừa học từ “bao gồm”.",我刚学会了“包含”这个词。
+867,information,"thông tin",信息,"xìn xī","Từ vựng tổng hợp","I learned the word “information”.","Mình vừa học từ “thông tin”.",我刚学会了“信息”这个词。
+868,interest,"sự quan tâm",兴趣,"xìng qù","Từ vựng tổng hợp","I learned the word “interest”.","Mình vừa học từ “sự quan tâm”.",我刚学会了“兴趣”这个词。
+869,interview,"phỏng vấn",面试,"miàn shì","Từ vựng tổng hợp","I learned the word “interview”.","Mình vừa học từ “phỏng vấn”.",我刚学会了“面试”这个词。
+870,introduce,"giới thiệu",介绍,"jiè shào","Từ vựng tổng hợp","I learned the word “introduce”.","Mình vừa học từ “giới thiệu”.",我刚学会了“介绍”这个词。
+871,join,"gia nhập",加入,"jiā rù","Từ vựng tổng hợp","I learned the word “join”.","Mình vừa học từ “gia nhập”.",我刚学会了“加入”这个词。
+872,keep,giữ,保持,"bǎo chí","Từ vựng tổng hợp","I learned the word “keep”.","Mình vừa học từ “giữ”.",我刚学会了“保持”这个词。
+873,kilometre,ki-lô-mét,千米,"qiān mǐ","Từ vựng tổng hợp","I learned the word “kilometre”.","Mình vừa học từ “ki-lô-mét”.",我刚学会了“千米”这个词。
+874,know,biết,知道,"zhī dào","Từ vựng tổng hợp","I learned the word “know”.","Mình vừa học từ “biết”.",我刚学会了“知道”这个词。
+875,land,"đất liền",陆地,"lù dì","Từ vựng tổng hợp","I learned the word “land”.","Mình vừa học từ “đất liền”.",我刚学会了“陆地”这个词。
+876,laugh,"tiếng cười",笑声,"xiào shēng","Từ vựng tổng hợp","I learned the word “laugh”.","Mình vừa học từ “tiếng cười”.",我刚学会了“笑声”这个词。
+877,leg,chân,腿,tuǐ,"Từ vựng tổng hợp","I learned the word “leg”.","Mình vừa học từ “chân”.",我刚学会了“腿”这个词。
+878,let,"cho phép",允许,"yǔn xǔ","Từ vựng tổng hợp","I learned the word “let”.","Mình vừa học từ “cho phép”.",我刚学会了“允许”这个词。
+879,letter,thư,信,xìn,"Từ vựng tổng hợp","I learned the word “letter”.","Mình vừa học từ “thư”.",我刚学会了“信”这个词。
+880,library,"thư viện",图书馆,"tú shū guǎn","Từ vựng tổng hợp","I learned the word “library”.","Mình vừa học từ “thư viện”.",我刚学会了“图书馆”这个词。
+881,life,"cuộc sống",生命,"shēng mìng","Từ vựng tổng hợp","I learned the word “life”.","Mình vừa học từ “cuộc sống”.",我刚学会了“生命”这个词。
+882,line,đường,线,xiàn,"Từ vựng tổng hợp","I learned the word “line”.","Mình vừa học từ “đường”.",我刚学会了“线”这个词。
+883,list,"danh sách",清单,"qīng dān","Từ vựng tổng hợp","I learned the word “list”.","Mình vừa học từ “danh sách”.",我刚学会了“清单”这个词。
+884,magazine,"tạp chí",杂志,"zá zhì","Từ vựng tổng hợp","I learned the word “magazine”.","Mình vừa học từ “tạp chí”.",我刚学会了“杂志”这个词。
+885,man,"đàn ông",男人,"nán rén","Từ vựng tổng hợp","I learned the word “man”.","Mình vừa học từ “đàn ông”.",我刚学会了“男人”这个词。
+886,meet,gặp,见面,"jiàn miàn","Từ vựng tổng hợp","I learned the word “meet”.","Mình vừa học từ “gặp”.",我刚学会了“见面”这个词。
+887,member,"thành viên",成员,"chéng yuán","Từ vựng tổng hợp","I learned the word “member”.","Mình vừa học từ “thành viên”.",我刚学会了“成员”这个词。
+888,metre,mét,米,mǐ,"Từ vựng tổng hợp","I learned the word “metre”.","Mình vừa học từ “mét”.",我刚学会了“米”这个词。
+889,midnight,"nửa đêm",午夜,"wǔ yè","Từ vựng tổng hợp","I learned the word “midnight”.","Mình vừa học từ “nửa đêm”.",我刚学会了“午夜”这个词。
+890,mile,dặm,英里,"yīng lǐ","Từ vựng tổng hợp","I learned the word “mile”.","Mình vừa học từ “dặm”.",我刚学会了“英里”这个词。
+891,milk,sữa,牛奶,"niú nǎi","Từ vựng tổng hợp","I learned the word “milk”.","Mình vừa học từ “sữa”.",我刚学会了“牛奶”这个词。
+892,miss,"bỏ lỡ",错过,"cuò guò","Từ vựng tổng hợp","I learned the word “miss”.","Mình vừa học từ “bỏ lỡ”.",我刚学会了“错过”这个词。
+893,mistake,lỗi,错误,"cuò wù","Từ vựng tổng hợp","I learned the word “mistake”.","Mình vừa học từ “lỗi”.",我刚学会了“错误”这个词。
+894,model,mẫu,模型,"mó xíng","Từ vựng tổng hợp","I learned the word “model”.","Mình vừa học từ “mẫu”.",我刚学会了“模型”这个词。
+895,moment,"khoảnh khắc",瞬间,"shùn jiān","Từ vựng tổng hợp","I learned the word “moment”.","Mình vừa học từ “khoảnh khắc”.",我刚学会了“瞬间”这个词。
+896,morning,"buổi sáng",早晨,"zǎo chén","Từ vựng tổng hợp","I learned the word “morning”.","Mình vừa học từ “buổi sáng”.",我刚学会了“早晨”这个词。
+897,mum,mẹ,妈妈,"mā ma","Từ vựng tổng hợp","I learned the word “mum”.","Mình vừa học từ “mẹ”.",我刚学会了“妈妈”这个词。
+898,museum,"viện bảo tàng",博物馆,"bó wù guǎn","Từ vựng tổng hợp","I learned the word “museum”.","Mình vừa học từ “viện bảo tàng”.",我刚学会了“博物馆”这个词。
+899,name,tên,名字,"míng zì","Từ vựng tổng hợp","I learned the word “name”.","Mình vừa học từ “tên”.",我刚学会了“名字”这个词。
+900,neighbour,"láng giềng",邻居,"lín jū","Từ vựng tổng hợp","I learned the word “neighbour”.","Mình vừa học từ “láng giềng”.",我刚学会了“邻居”这个词。
+901,news,"tin tức",新闻,"xīn wén","Từ vựng tổng hợp","I learned the word “news”.","Mình vừa học từ “tin tức”.",我刚学会了“新闻”这个词。
+902,newspaper,báo,报纸,"bào zhǐ","Từ vựng tổng hợp","I learned the word “newspaper”.","Mình vừa học từ “báo”.",我刚学会了“报纸”这个词。
+903,night,đêm,夜晚,"yè wǎn","Từ vựng tổng hợp","I learned the word “night”.","Mình vừa học từ “đêm”.",我刚学会了“夜晚”这个词。
+904,nose,mũi,鼻子,"bí zi","Từ vựng tổng hợp","I learned the word “nose”.","Mình vừa học từ “mũi”.",我刚学会了“鼻子”这个词。
+905,note,"ghi chú",便条,"biàn tiáo","Từ vựng tổng hợp","I learned the word “note”.","Mình vừa học từ “ghi chú”.",我刚学会了“便条”这个词。
+906,nurse,"y tá",护士,"hù shì","Từ vựng tổng hợp","I learned the word “nurse”.","Mình vừa học từ “y tá”.",我刚学会了“护士”这个词。
+907,object,vật,物体,"wù tǐ","Từ vựng tổng hợp","I learned the word “object”.","Mình vừa học từ “vật”.",我刚学会了“物体”这个词。
+908,onion,"hành tây",洋葱,"yáng cōng","Từ vựng tổng hợp","I learned the word “onion”.","Mình vừa học từ “hành tây”.",我刚学会了“洋葱”这个词。
+909,opinion,"ý kiến",意见,"yì jiàn","Từ vựng tổng hợp","I learned the word “opinion”.","Mình vừa học từ “ý kiến”.",我刚学会了“意见”这个词。
+910,order,"đơn hàng",订单,"dìng dān","Từ vựng tổng hợp","I learned the word “order”.","Mình vừa học từ “đơn hàng”.",我刚学会了“订单”这个词。
+911,page,trang,页,yè,"Từ vựng tổng hợp","I learned the word “page”.","Mình vừa học từ “trang”.",我刚学会了“页”这个词。
+912,pair,cặp,对,duì,"Từ vựng tổng hợp","I learned the word “pair”.","Mình vừa học từ “cặp”.",我刚学会了“对”这个词。
+913,paper,giấy,纸,zhǐ,"Từ vựng tổng hợp","I learned the word “paper”.","Mình vừa học từ “giấy”.",我刚学会了“纸”这个词。
+914,paragraph,"đoạn văn",段落,"duàn luò","Từ vựng tổng hợp","I learned the word “paragraph”.","Mình vừa học từ “đoạn văn”.",我刚学会了“段落”这个词。
+915,pen,"bút mực",钢笔,"gāng bǐ","Từ vựng tổng hợp","I learned the word “pen”.","Mình vừa học từ “bút mực”.",我刚学会了“钢笔”这个词。
+916,pencil,"bút chì",铅笔,"qiān bǐ","Từ vựng tổng hợp","I learned the word “pencil”.","Mình vừa học từ “bút chì”.",我刚学会了“铅笔”这个词。
+917,pepper,"hạt tiêu",胡椒,"hú jiāo","Từ vựng tổng hợp","I learned the word “pepper”.","Mình vừa học từ “hạt tiêu”.",我刚学会了“胡椒”这个词。
+918,period,"giai đoạn",时期,"shí qī","Từ vựng tổng hợp","I learned the word “period”.","Mình vừa học từ “giai đoạn”.",我刚学会了“时期”这个词。
+919,phrase,"cụm từ",短语,"duǎn yǔ","Từ vựng tổng hợp","I learned the word “phrase”.","Mình vừa học từ “cụm từ”.",我刚学会了“短语”这个词。
+920,piano,"đàn piano",钢琴,"gāng qín","Từ vựng tổng hợp","I learned the word “piano”.","Mình vừa học từ “đàn piano”.",我刚学会了“钢琴”这个词。
+921,piece,mảnh,块,kuài,"Từ vựng tổng hợp","I learned the word “piece”.","Mình vừa học từ “mảnh”.",我刚学会了“块”这个词。
+922,plan,"kế hoạch",计划,"jì huà","Từ vựng tổng hợp","I learned the word “plan”.","Mình vừa học từ “kế hoạch”.",我刚学会了“计划”这个词。
+923,play,"trò chơi",玩耍,"wán shuǎ","Từ vựng tổng hợp","I learned the word “play”.","Mình vừa học từ “trò chơi”.",我刚学会了“玩耍”这个词。
+924,point,điểm,点,diǎn,"Từ vựng tổng hợp","I learned the word “point”.","Mình vừa học từ “điểm”.",我刚学会了“点”这个词。
+925,pool,"hồ bơi",游泳池,"yóu yǒng chí","Từ vựng tổng hợp","I learned the word “pool”.","Mình vừa học từ “hồ bơi”.",我刚学会了“游泳池”这个词。
+926,post,"bưu chính",邮政,"yóu zhèng","Từ vựng tổng hợp","I learned the word “post”.","Mình vừa học từ “bưu chính”.",我刚学会了“邮政”这个词。
+927,potato,"khoai tây",土豆,"tǔ dòu","Từ vựng tổng hợp","I learned the word “potato”.","Mình vừa học từ “khoai tây”.",我刚学会了“土豆”这个词。
+928,pound,bảng,磅,bàng,"Từ vựng tổng hợp","I learned the word “pound”.","Mình vừa học từ “bảng”.",我刚学会了“磅”这个词。
+929,practice,"luyện tập",练习,"liàn xí","Từ vựng tổng hợp","I learned the word “practice”.","Mình vừa học từ “luyện tập”.",我刚学会了“练习”这个词。
+930,practise,"luyện tập",练习,"liàn xí","Từ vựng tổng hợp","I learned the word “practise”.","Mình vừa học từ “luyện tập”.",我刚学会了“练习”这个词。
+931,prefer,"thích hơn",更喜欢,"gèng xǐ huan","Từ vựng tổng hợp","I learned the word “prefer”.","Mình vừa học từ “thích hơn”.",我刚学会了“更喜欢”这个词。
+932,prepare,"chuẩn bị",准备,"zhǔn bèi","Từ vựng tổng hợp","I learned the word “prepare”.","Mình vừa học từ “chuẩn bị”.",我刚学会了“准备”这个词。
+933,problem,"vấn đề",问题,"wèn tí","Từ vựng tổng hợp","I learned the word “problem”.","Mình vừa học từ “vấn đề”.",我刚学会了“问题”这个词。
+934,put,đặt,放,fàng,"Từ vựng tổng hợp","I learned the word “put”.","Mình vừa học từ “đặt”.",我刚学会了“放”这个词。
+935,radio,radio,收音机,"shōu yīn jī","Từ vựng tổng hợp","I learned the word “radio”.","Mình vừa học từ “radio”.",我刚学会了“收音机”这个词。
+936,relax,"thư giãn",放松,"fàng sōng","Từ vựng tổng hợp","I learned the word “relax”.","Mình vừa học từ “thư giãn”.",我刚学会了“放松”这个词。
+937,remember,nhớ,记起,"jì qǐ","Từ vựng tổng hợp","I learned the word “remember”.","Mình vừa học từ “nhớ”.",我刚学会了“记起”这个词。
+938,report,"báo cáo",报告,"bào gào","Từ vựng tổng hợp","I learned the word “report”.","Mình vừa học từ “báo cáo”.",我刚学会了“报告”这个词。
+939,return,"sự trở lại",返回,"fǎn huí","Từ vựng tổng hợp","I learned the word “return”.","Mình vừa học từ “sự trở lại”.",我刚学会了“返回”这个词。
+940,salad,"món salad",沙拉,"shā lā","Từ vựng tổng hợp","I learned the word “salad”.","Mình vừa học từ “món salad”.",我刚学会了“沙拉”这个词。
+941,sandwich,"bánh mì kẹp",三明治,"sān míng zhì","Từ vựng tổng hợp","I learned the word “sandwich”.","Mình vừa học từ “bánh mì kẹp”.",我刚学会了“三明治”这个词。
+942,scientist,"nhà khoa học",科学家,"kē xué jiā","Từ vựng tổng hợp","I learned the word “scientist”.","Mình vừa học từ “nhà khoa học”.",我刚学会了“科学家”这个词。
+943,section,phần,部分,"bù fen","Từ vựng tổng hợp","I learned the word “section”.","Mình vừa học từ “phần”.",我刚学会了“部分”这个词。
+944,see,nhìn,看,kàn,"Từ vựng tổng hợp","I learned the word “see”.","Mình vừa học từ “nhìn”.",我刚学会了“看”这个词。
+945,send,gửi,发送,"fā sòng","Từ vựng tổng hợp","I learned the word “send”.","Mình vừa học từ “gửi”.",我刚学会了“发送”这个词。
+946,sentence,câu,句子,"jù zi","Từ vựng tổng hợp","I learned the word “sentence”.","Mình vừa học từ “câu”.",我刚学会了“句子”这个词。
+947,sit,ngồi,坐,zuò,"Từ vựng tổng hợp","I learned the word “sit”.","Mình vừa học từ “ngồi”.",我刚学会了“坐”这个词。
+948,situation,"tình hình",情况,"qíng kuàng","Từ vựng tổng hợp","I learned the word “situation”.","Mình vừa học từ “tình hình”.",我刚学会了“情况”这个词。
+949,skill,"kỹ năng",技能,"jì néng","Từ vựng tổng hợp","I learned the word “skill”.","Mình vừa học từ “kỹ năng”.",我刚学会了“技能”这个词。
+950,snake,rắn,蛇,shé,"Từ vựng tổng hợp","I learned the word “snake”.","Mình vừa học từ “rắn”.",我刚学会了“蛇”这个词。
+951,son,"con trai",儿子,"ér zi","Từ vựng tổng hợp","I learned the word “son”.","Mình vừa học từ “con trai”.",我刚学会了“儿子”这个词。
+952,space,"không gian",空间,"kōng jiān","Từ vựng tổng hợp","I learned the word “space”.","Mình vừa học từ “không gian”.",我刚学会了“空间”这个词。
+953,spelling,"cách đánh vần",拼写,"pīn xiě","Từ vựng tổng hợp","I learned the word “spelling”.","Mình vừa học từ “cách đánh vần”.",我刚学会了“拼写”这个词。
+954,star,"ngôi sao",星星,"xīng xīng","Từ vựng tổng hợp","I learned the word “star”.","Mình vừa học từ “ngôi sao”.",我刚学会了“星星”这个词。
+955,statement,"tuyên bố",声明,"shēng míng","Từ vựng tổng hợp","I learned the word “statement”.","Mình vừa học từ “tuyên bố”.",我刚学会了“声明”这个词。
+956,stop,trạm,车站,"chē zhàn","Từ vựng tổng hợp","I learned the word “stop”.","Mình vừa học từ “trạm”.",我刚学会了“车站”这个词。
+957,success,"thành công",成功,"chéng gōng","Từ vựng tổng hợp","I learned the word “success”.","Mình vừa học từ “thành công”.",我刚学会了“成功”这个词。
+958,sun,"mặt trời",太阳,"tài yáng","Từ vựng tổng hợp","I learned the word “sun”.","Mình vừa học từ “mặt trời”.",我刚学会了“太阳”这个词。
+959,table,bàn,桌子,"zhuō zi","Từ vựng tổng hợp","I learned the word “table”.","Mình vừa học từ “bàn”.",我刚学会了“桌子”这个词。
+960,take,lấy,拿,ná,"Từ vựng tổng hợp","I learned the word “take”.","Mình vừa học từ “lấy”.",我刚学会了“拿”这个词。
+961,taxi,"xe tắc-xi",出租车,"chū zū chē","Từ vựng tổng hợp","I learned the word “taxi”.","Mình vừa học từ “xe tắc-xi”.",我刚学会了“出租车”这个词。
+962,teenager,"thiếu niên",青少年,"qīng shào nián","Từ vựng tổng hợp","I learned the word “teenager”.","Mình vừa học từ “thiếu niên”.",我刚学会了“青少年”这个词。
+963,television,tivi,电视,"diàn shì","Từ vựng tổng hợp","I learned the word “television”.","Mình vừa học từ “tivi”.",我刚学会了“电视”这个词。
+964,text,"văn bản",文朩,"wén 朩","Từ vựng tổng hợp","I learned the word “text”.","Mình vừa học từ “văn bản”.",我刚学会了“文朩”这个词。
+965,thank,"cảm ơn",感谢,"gǎn xiè","Từ vựng tổng hợp","I learned the word “thank”.","Mình vừa học từ “cảm ơn”.",我刚学会了“感谢”这个词。
+966,thing,thứ,东西,"dōng xī","Từ vựng tổng hợp","I learned the word “thing”.","Mình vừa học từ “thứ”.",我刚学会了“东西”这个词。
+967,think,nghĩ,想,xiǎng,"Từ vựng tổng hợp","I learned the word “think”.","Mình vừa học từ “nghĩ”.",我刚学会了“想”这个词。
+968,title,"tiêu đề",标题,"biāo tí","Từ vựng tổng hợp","I learned the word “title”.","Mình vừa học từ “tiêu đề”.",我刚学会了“标题”这个词。
+969,toilet,"bồn cầu",马桶,"mǎ tǒng","Từ vựng tổng hợp","I learned the word “toilet”.","Mình vừa học từ “bồn cầu”.",我刚学会了“马桶”这个词。
+970,tomato,"cà chua",番茄,"fān qié","Từ vựng tổng hợp","I learned the word “tomato”.","Mình vừa học từ “cà chua”.",我刚学会了“番茄”这个词。
+971,tooth,răng,牙齿,"yá chǐ","Từ vựng tổng hợp","I learned the word “tooth”.","Mình vừa học từ “răng”.",我刚学会了“牙齿”这个词。
+972,topic,"chủ đề",话题,"huà tí","Từ vựng tổng hợp","I learned the word “topic”.","Mình vừa học từ “chủ đề”.",我刚学会了“话题”这个词。
+973,town,"thị trấn",城镇,"chéng zhèn","Từ vựng tổng hợp","I learned the word “town”.","Mình vừa học từ “thị trấn”.",我刚学会了“城镇”这个词。
+974,turn,lượt,转弯,"zhuǎn wān","Từ vựng tổng hợp","I learned the word “turn”.","Mình vừa học từ “lượt”.",我刚学会了“转弯”这个词。
+975,type,loại,类型,"lèi xíng","Từ vựng tổng hợp","I learned the word “type”.","Mình vừa học từ “loại”.",我刚学会了“类型”这个词。
+976,umbrella,"cái ô",雨伞,"yǔ sǎn","Từ vựng tổng hợp","I learned the word “umbrella”.","Mình vừa học từ “cái ô”.",我刚学会了“雨伞”这个词。
+977,uncle,chú,叔叔,"shū shu","Từ vựng tổng hợp","I learned the word “uncle”.","Mình vừa học từ “chú”.",我刚学会了“叔叔”这个词。
+978,understand,hiểu,理解,"lǐ jiě","Từ vựng tổng hợp","I learned the word “understand”.","Mình vừa học từ “hiểu”.",我刚学会了“理解”这个词。
+979,video,video,视频,"shì pín","Từ vựng tổng hợp","I learned the word “video”.","Mình vừa học từ “video”.",我刚学会了“视频”这个词。
+980,walk,"đi bộ",散步,"sàn bù","Từ vựng tổng hợp","I learned the word “walk”.","Mình vừa học từ “đi bộ”.",我刚学会了“散步”这个词。
+981,want,muốn,想要,"xiǎng yào","Từ vựng tổng hợp","I learned the word “want”.","Mình vừa học từ “muốn”.",我刚学会了“想要”这个词。
+982,watch,"đồng hồ đeo tay",手表,"shǒu biǎo","Từ vựng tổng hợp","I learned the word “watch”.","Mình vừa học từ “đồng hồ đeo tay”.",我刚学会了“手表”这个词。
+983,water,nước,水,shuǐ,"Từ vựng tổng hợp","I learned the word “water”.","Mình vừa học từ “nước”.",我刚学会了“水”这个词。
+984,woman,"phụ nữ",女人,"nǚ rén","Từ vựng tổng hợp","I learned the word “woman”.","Mình vừa học từ “phụ nữ”.",我刚学会了“女人”这个词。
+985,writing,"viết lách",写作,"xiě zuò","Từ vựng tổng hợp","I learned the word “writing”.","Mình vừa học từ “viết lách”.",我刚学会了“写作”这个词。
+986,ability,"khả năng",能力,"néng lì","Từ vựng tổng hợp","I learned the word “ability”.","Mình vừa học từ “khả năng”.",我刚学会了“能力”这个词。
+987,accept,"chấp nhận",接受,"jiē shòu","Từ vựng tổng hợp","I learned the word “accept”.","Mình vừa học từ “chấp nhận”.",我刚学会了“接受”这个词。
+988,accident,"tai nạn",事故,"shì gù","Từ vựng tổng hợp","I learned the word “accident”.","Mình vừa học từ “tai nạn”.",我刚学会了“事故”这个词。
+989,achieve,"đạt được",实现,"shí xiàn","Từ vựng tổng hợp","I learned the word “achieve”.","Mình vừa học từ “đạt được”.",我刚学会了“实现”这个词。
+990,advantage,"lợi thế",优势,"yōu shì","Từ vựng tổng hợp","I learned the word “advantage”.","Mình vừa học từ “lợi thế”.",我刚学会了“优势”这个词。
+991,advertise,"quảng cáo",广告,"guǎng gào","Từ vựng tổng hợp","I learned the word “advertise”.","Mình vừa học từ “quảng cáo”.",我刚学会了“广告”这个词。
+992,advertisement,"quảng cáo",广告,"guǎng gào","Từ vựng tổng hợp","I learned the word “advertisement”.","Mình vừa học từ “quảng cáo”.",我刚学会了“广告”这个词。
+993,affect,"ảnh hưởng",影响,"yǐng xiǎng","Từ vựng tổng hợp","I learned the word “affect”.","Mình vừa học từ “ảnh hưởng”.",我刚学会了“影响”这个词。
+994,airline,"hãng hàng không",航空公司,"háng kōng gōng sī","Từ vựng tổng hợp","I learned the word “airline”.","Mình vừa học từ “hãng hàng không”.",我刚学会了“航空公司”这个词。
+995,allow,"cho phép",允许,"yǔn xǔ","Từ vựng tổng hợp","I learned the word “allow”.","Mình vừa học từ “cho phép”.",我刚学会了“允许”这个词。
+996,ankle,"mắt cá chân",脚踝,"jiǎo huái","Từ vựng tổng hợp","I learned the word “ankle”.","Mình vừa học từ “mắt cá chân”.",我刚学会了“脚踝”这个词。
+997,architect,"kiến trúc sư",建筑师,"jiàn zhù shī","Từ vựng tổng hợp","I learned the word “architect”.","Mình vừa học từ “kiến trúc sư”.",我刚学会了“建筑师”这个词。
+998,argue,"tranh cãi",争论,"zhēng lùn","Từ vựng tổng hợp","I learned the word “argue”.","Mình vừa học từ “tranh cãi”.",我刚学会了“争论”这个词。
+999,argument,"cuộc tranh cãi",争论,"zhēng lùn","Từ vựng tổng hợp","I learned the word “argument”.","Mình vừa học từ “cuộc tranh cãi”.",我刚学会了“争论”这个词。
+1000,army,"lục quân",军队,"jūn duì","Từ vựng tổng hợp","I learned the word “army”.","Mình vừa học từ “lục quân”.",我刚学会了“军队”这个词。
+1001,athlete,"vận động viên",运动员,"yùn dòng yuán","Từ vựng tổng hợp","I learned the word “athlete”.","Mình vừa học từ “vận động viên”.",我刚学会了“运动员”这个词。
+1002,attack,"cuộc tấn công",攻击,"gōng jī","Từ vựng tổng hợp","I learned the word “attack”.","Mình vừa học từ “cuộc tấn công”.",我刚学会了“攻击”这个词。
+1003,attend,"tham dự",参加,"cān jiā","Từ vựng tổng hợp","I learned the word “attend”.","Mình vừa học từ “tham dự”.",我刚学会了“参加”这个词。
+1004,audience,"khán giả",观众,"guān zhòng","Từ vựng tổng hợp","I learned the word “audience”.","Mình vừa học từ “khán giả”.",我刚学会了“观众”这个词。
+1005,avoid,tránh,避免,"bì miǎn","Từ vựng tổng hợp","I learned the word “avoid”.","Mình vừa học từ “tránh”.",我刚学会了“避免”这个词。
+1006,award,"giải thưởng",奖,jiǎng,"Từ vựng tổng hợp","I learned the word “award”.","Mình vừa học từ “giải thưởng”.",我刚学会了“奖”这个词。
+1007,background,"hậu cảnh",背景,"bèi jǐng","Từ vựng tổng hợp","I learned the word “background”.","Mình vừa học từ “hậu cảnh”.",我刚学会了“背景”这个词。
+1008,bean,đậu,豆,dòu,"Từ vựng tổng hợp","I learned the word “bean”.","Mình vừa học từ “đậu”.",我刚学会了“豆”这个词。
+1009,behaviour,"hành vi",行为,"xíng wéi","Từ vựng tổng hợp","I learned the word “behaviour”.","Mình vừa học từ “hành vi”.",我刚学会了“行为”这个词。
+1010,belong,"thuộc về",属于,"shǔ yú","Từ vựng tổng hợp","I learned the word “belong”.","Mình vừa học từ “thuộc về”.",我刚学会了“属于”这个词。
+1011,belt,"thắt lưng",腰带,"yāo dài","Từ vựng tổng hợp","I learned the word “belt”.","Mình vừa học từ “thắt lưng”.",我刚学会了“腰带”这个词。
+1012,benefit,"lợi ích",益处,"yì chù","Từ vựng tổng hợp","I learned the word “benefit”.","Mình vừa học từ “lợi ích”.",我刚学会了“益处”这个词。
