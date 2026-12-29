@@ -15,16 +15,19 @@ jobs:
 
       - name: Prepare hosting database configuration
         env:
-          DB_HOST: ${{ secrets.DB_HOST }}
-          DB_PORT: ${{ secrets.DB_PORT }}
-          DB_NAME: ${{ secrets.DB_NAME }}
-          DB_USER: ${{ secrets.DB_USER }}
+          DB_HOST: sql211.infinityfree.com
+          DB_PORT: '3306'
+          DB_NAME: if0_43796970_lingolab
+          DB_USER: if0_43796970
           DB_PASS: ${{ secrets.DB_PASS }}
         run: |
           python3 - <<'PY'
           import base64, json, os
           keys = ("DB_HOST", "DB_PORT", "DB_NAME", "DB_USER", "DB_PASS")
           config = {key: os.environ[key] for key in keys}
+          missing = [key for key, value in config.items() if not value.strip()]
+          if missing:
+              raise SystemExit("Missing required database settings: " + ", ".join(missing))
           config["DB_CREATE_DATABASE"] = "0"
           encoded = base64.b64encode(json.dumps(config).encode()).decode()
           with open("includes/config.local.php", "w", encoding="utf-8") as f:
