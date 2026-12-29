@@ -1,7 +1,7 @@
 <?php
 $logged = isset($_SESSION['uid']);
 $view = $_GET['view'] ?? 'home';
-if (!$logged && $view === 'account') $view = 'home';
+if (!$logged && in_array($view, ['account', 'admin', 'flashcards'], true)) $view = 'home';
 $query = trim($_GET['q'] ?? '');
 $topic = trim($_GET['topic'] ?? '');
 $pageSize = 30;
@@ -10,6 +10,9 @@ $totalPages = 1;
 $totalWords = 0;
 $lang = ($_SESSION['guest_lang'] ?? 'en') === 'zh' ? 'zh' : 'en';
 $learned = 0;
+$learnedToday = 0;
+$flashcardPeriod = ($_GET['period'] ?? 'all') === 'today' ? 'today' : 'all';
+$flashcards = [];
 $isAdmin = false;
 
 if ($logged) {
@@ -36,6 +39,9 @@ if ($logged) {
     $learnedQuery = $pdo->prepare("SELECT COUNT(*) FROM $learnedTable WHERE user_id = ?");
     $learnedQuery->execute([$_SESSION['uid']]);
     $learned = (int)$learnedQuery->fetchColumn();
+    $todayQuery = $pdo->prepare("SELECT COUNT(*) FROM $learnedTable WHERE user_id = ? AND DATE(learned_at) = CURRENT_DATE");
+    $todayQuery->execute([$_SESSION['uid']]);
+    $learnedToday = (int)$todayQuery->fetchColumn();
 }
 
 $topics = $pdo->query("SELECT DISTINCT topic FROM $wordTable ORDER BY topic")->fetchAll(PDO::FETCH_COLUMN);
@@ -70,5 +76,14 @@ $sql .= ' ORDER BY w.id LIMIT ' . $pageSize . ' OFFSET ' . $offset;
 $wordQuery = $pdo->prepare($sql);
 $wordQuery->execute($args);
 $words = $wordQuery->fetchAll();
+if ($logged && $view === 'flashcards') {
+    $flashcardSql = "SELECT $selectedColumns, lw.learned_at FROM $wordTable w INNER JOIN $learnedTable lw ON lw.word_id = w.id WHERE lw.user_id = ?";
+    if ($flashcardPeriod === 'today') $flashcardSql .= ' AND DATE(lw.learned_at) = CURRENT_DATE';
+    $flashcardSql .= ' ORDER BY lw.learned_at DESC, w.id DESC';
+    $flashcardQuery = $pdo->prepare($flashcardSql);
+    $flashcardQuery->execute([$_SESSION['uid']]);
+    $flashcards = $flashcardQuery->fetchAll();
+}
+$flashcardCount = count($flashcards);
 $structures = $pdo->query('SELECT * FROM structures ORDER BY id')->fetchAll();
 ?>
