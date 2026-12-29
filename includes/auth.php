@@ -117,7 +117,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $learnedTable = $languageQuery->fetchColumn() === 'zh' ? 'learned_words_zh' : 'learned_words_en';
         $insert = $pdo->prepare("INSERT IGNORE INTO $learnedTable(user_id,word_id) VALUES(?,?)");
         $insert->execute([$_SESSION['uid'], (int)($_POST['word_id'] ?? 0)]);
-        header('Location: index.php?view=learned');
+        $returnView = $_POST['return_view'] ?? 'new';
+        if (!in_array($returnView, ['home', 'new', 'topics'], true)) $returnView = 'new';
+        $returnParams = ['view' => $returnView];
+        foreach (['q' => 'return_q', 'topic' => 'return_topic'] as $key => $field) {
+            $value = trim((string)($_POST[$field] ?? ''));
+            if ($value !== '') $returnParams[$key] = $value;
+        }
+        $returnPage = max(1, (int)($_POST['return_page'] ?? 1));
+        if ($returnPage > 1) $returnParams['page'] = $returnPage;
+        header('Location: index.php?' . http_build_query($returnParams));
         exit;
     }
 }
