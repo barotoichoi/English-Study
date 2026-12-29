@@ -1,4 +1,4 @@
-?php
+<?php
 $logged = isset($_SESSION['uid']);
 $view = $_GET['view'] ?? 'home';
 if (!$logged && $view === 'account') $view = 'home';
