@@ -95,6 +95,7 @@ CREATE TABLE `users` (
   `name` varchar(80) NOT NULL,
   `email` varchar(190) NOT NULL,
   `password` varchar(255) NOT NULL,
+  `role` enum('user','admin') NOT NULL DEFAULT 'user',
   `learn_lang` enum('en','zh') NOT NULL DEFAULT 'en',
   `created_at` timestamp NULL DEFAULT current_timestamp(),
   `phone` varchar(25) DEFAULT NULL,
@@ -111,7 +112,7 @@ CREATE TABLE `users` (
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
 INSERT INTO `users` VALUES
-(1,'admin1','admin1@example.test','$2y$12$7R9HYFc8wq.h8UWDCPgSA.lY1V7.t5m616hpuFsRq3ORZvRZW/UFC','en','2026-12-28 17:21:49','0900000001');
+(1,'admin1','admin1@example.test','$2y$12$diUWlkOGoDAtpuWamBHMp.aQj1b5uDYYccyw0cg4DELBs8c3uOkCe','admin','en','2026-12-28 17:21:49','0900000001');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 
