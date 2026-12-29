@@ -45,13 +45,49 @@ $pdo->exec("CREATE TABLE IF NOT EXISTS structures (
     topic VARCHAR(80) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
+$pdo->exec("CREATE TABLE IF NOT EXISTS words_en (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    english VARCHAR(120) NOT NULL,
+    vietnamese VARCHAR(180) NOT NULL,
+    topic VARCHAR(80) NOT NULL,
+    example_en VARCHAR(255) NOT NULL,
+    example_vi VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
+$pdo->exec("CREATE TABLE IF NOT EXISTS words_zh (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    chinese VARCHAR(120) NOT NULL,
+    pinyin VARCHAR(140) NOT NULL,
+    vietnamese VARCHAR(180) NOT NULL,
+    topic VARCHAR(80) NOT NULL,
+    example_zh VARCHAR(255) NOT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
+$pdo->exec("CREATE TABLE IF NOT EXISTS learned_words_en (
+    user_id INT NOT NULL,
+    word_id INT NOT NULL,
+    learned_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY(user_id, word_id),
+    FOREIGN KEY(user_id) REFERENCES users(id) ON DELETE CASCADE,
+    FOREIGN KEY(word_id) REFERENCES words_en(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
+$pdo->exec("CREATE TABLE IF NOT EXISTS learned_words_zh (
+    user_id INT NOT NULL,
+    word_id INT NOT NULL,
+    learned_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY(user_id, word_id),
+    FOREIGN KEY(user_id) REFERENCES users(id) ON DELETE CASCADE,
+    FOREIGN KEY(word_id) REFERENCES words_zh(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
 $pdo->exec("CREATE TABLE IF NOT EXISTS app_migrations (
     migration_key VARCHAR(100) PRIMARY KEY,
     applied_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
 // Existing InfinityFree databases may have created tables with latin1 defaults.
-foreach (['users', 'words', 'learned_words', 'structures'] as $table) {
+foreach (['users', 'words', 'learned_words', 'structures', 'words_en', 'words_zh', 'learned_words_en', 'learned_words_zh'] as $table) {
     $collation = $pdo->query("SELECT TABLE_COLLATION FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = '$table'")->fetchColumn();
     if ($collation && stripos((string)$collation, 'utf8mb4_') !== 0) {
         $pdo->exec("ALTER TABLE `$table` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");

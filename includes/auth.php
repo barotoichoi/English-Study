@@ -112,7 +112,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         header('Location: index.php');
         exit;
     } elseif (isset($_SESSION['uid']) && $action === 'learn') {
-        $insert = $pdo->prepare('INSERT IGNORE INTO learned_words(user_id,word_id) VALUES(?,?)');
+        $languageQuery = $pdo->prepare('SELECT learn_lang FROM users WHERE id = ?');
+        $languageQuery->execute([$_SESSION['uid']]);
+        $learnedTable = $languageQuery->fetchColumn() === 'zh' ? 'learned_words_zh' : 'learned_words_en';
+        $insert = $pdo->prepare("INSERT IGNORE INTO $learnedTable(user_id,word_id) VALUES(?,?)");
         $insert->execute([$_SESSION['uid'], (int)($_POST['word_id'] ?? 0)]);
         header('Location: index.php?view=learned');
         exit;
