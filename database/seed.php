@@ -78,3 +78,40 @@ if (!(int)$detailMigrationCheck->fetchColumn()) {
         throw $error;
     }
 }
+
+$wordFormsMigration = 'word_forms_phrases_csv_seed_v1';
+$wordFormsMigrationCheck = $pdo->prepare('SELECT COUNT(*) FROM app_migrations WHERE migration_key = ?');
+$wordFormsMigrationCheck->execute([$wordFormsMigration]);
+if (!(int)$wordFormsMigrationCheck->fetchColumn()) {
+    $pdo->beginTransaction();
+    try {
+        foreach (['words_en', 'words_zh'] as $table) {
+            $path = __DIR__ . '/data/' . $table . '.csv';
+            $file = fopen($path, 'rb');
+            if (!$file) throw new RuntimeException("Không mở được file $path");
+            $header = fgetcsv($file, null, ',', '"', '\\');
+            if (isset($header[0])) $header[0] = preg_replace('/^\xEF\xBB\xBF/', '', (string)$header[0]);
+            if ($header !== csvTableDefinitions()[$table]) {
+                fclose($file);
+                throw new RuntimeException("Header của $table.csv không đúng.");
+            }
+            $positions = array_flip($header);
+            $update = $pdo->prepare("UPDATE $table SET word_forms = COALESCE(NULLIF(word_forms, ''), NULLIF(?, '')), common_phrases = COALESCE(NULLIF(common_phrases, ''), NULLIF(?, '')) WHERE id = ?");
+            while (($row = fgetcsv($file, null, ',', '"', '\\')) !== false) {
+                if ($row === [null] || $row === [] || !ctype_digit((string)($row[$positions['id']] ?? ''))) continue;
+                $update->execute([
+                    (string)($row[$positions['word_forms']] ?? ''),
+                    (string)($row[$positions['common_phrases']] ?? ''),
+                    (int)$row[$positions['id']],
+                ]);
+            }
+            fclose($file);
+        }
+        $recordWordFormsMigration = $pdo->prepare('INSERT INTO app_migrations (migration_key) VALUES (?)');
+        $recordWordFormsMigration->execute([$wordFormsMigration]);
+        $pdo->commit();
+    } catch (Throwable $error) {
+        if ($pdo->inTransaction()) $pdo->rollBack();
+        throw $error;
+    }
+}

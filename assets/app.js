@@ -58,7 +58,7 @@ if(wordGrid&&'IntersectionObserver'in window){
 }
 const wordDetailDialog=document.querySelector('#word-detail-dialog');
 if(wordDetailDialog){
- const detailNodes={title:document.querySelector('#word-detail-title'),topic:document.querySelector('#word-detail-topic'),pronunciation:document.querySelector('#word-detail-pronunciation'),meaning:document.querySelector('#word-detail-meaning'),usage:document.querySelector('#word-detail-usage'),synonyms:document.querySelector('#word-detail-synonyms'),antonyms:document.querySelector('#word-detail-antonyms'),example:document.querySelector('#word-detail-example'),exampleTranslation:document.querySelector('#word-detail-example-translation')};
+ const detailNodes={title:document.querySelector('#word-detail-title'),topic:document.querySelector('#word-detail-topic'),pronunciation:document.querySelector('#word-detail-pronunciation'),meaning:document.querySelector('#word-detail-meaning'),usage:document.querySelector('#word-detail-usage'),wordForms:document.querySelector('#word-detail-word-forms'),commonPhrases:document.querySelector('#word-detail-common-phrases'),synonyms:document.querySelector('#word-detail-synonyms'),antonyms:document.querySelector('#word-detail-antonyms'),example:document.querySelector('#word-detail-example'),exampleTranslation:document.querySelector('#word-detail-example-translation')};
  const setDetail=(node,value,fallback)=>{if(!node)return;node.textContent=value||fallback||'';node.classList.toggle('is-empty',!value)};
  document.querySelectorAll('.word-detail-button').forEach(button=>button.addEventListener('click',()=>{
   const data=button.dataset;
@@ -68,6 +68,8 @@ if(wordDetailDialog){
   detailNodes.pronunciation.hidden=!data.detailPronunciation;
   setDetail(detailNodes.meaning,data.detailMeaning,'');
   setDetail(detailNodes.usage,data.detailUsage,'Chưa bổ sung cách dùng cho từ này.');
+  setDetail(detailNodes.wordForms,data.detailWordForms,'Chưa bổ sung từ loại hoặc dạng liên quan.');
+  setDetail(detailNodes.commonPhrases,data.detailCommonPhrases,'Chưa bổ sung cụm từ thường dùng.');
   setDetail(detailNodes.synonyms,data.detailSynonyms,'Chưa bổ sung từ đồng nghĩa.');
   setDetail(detailNodes.antonyms,data.detailAntonyms,'Chưa bổ sung từ trái nghĩa.');
   setDetail(detailNodes.example,data.detailExample,'');

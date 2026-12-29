@@ -67,8 +67,10 @@ if (in_array($adminAction, $adminActions, true)) {
                     adminActionOptionalText('usage_note'),
                     adminActionOptionalText('synonyms'),
                     adminActionOptionalText('antonyms'),
+                    adminActionOptionalText('word_forms'),
+                    adminActionOptionalText('common_phrases'),
                 ];
-                $columns = 'english=?, vietnamese=?, topic=?, example_en=?, example_vi=?, usage_note=?, synonyms=?, antonyms=?';
+                $columns = 'english=?, vietnamese=?, topic=?, example_en=?, example_vi=?, usage_note=?, synonyms=?, antonyms=?, word_forms=?, common_phrases=?';
             } else {
                 $table = 'words_zh';
                 $values = [
@@ -80,8 +82,10 @@ if (in_array($adminAction, $adminActions, true)) {
                     adminActionOptionalText('usage_note'),
                     adminActionOptionalText('synonyms'),
                     adminActionOptionalText('antonyms'),
+                    adminActionOptionalText('word_forms'),
+                    adminActionOptionalText('common_phrases'),
                 ];
-                $columns = 'chinese=?, pinyin=?, vietnamese=?, topic=?, example_zh=?, usage_note=?, synonyms=?, antonyms=?';
+                $columns = 'chinese=?, pinyin=?, vietnamese=?, topic=?, example_zh=?, usage_note=?, synonyms=?, antonyms=?, word_forms=?, common_phrases=?';
             }
 
             if ($wordId > 0) {
@@ -90,8 +94,8 @@ if (in_array($adminAction, $adminActions, true)) {
                 $statement->execute($values);
             } else {
                 $fields = $catalog === 'zh'
-                    ? 'chinese, pinyin, vietnamese, topic, example_zh, usage_note, synonyms, antonyms'
-                    : 'english, vietnamese, topic, example_en, example_vi, usage_note, synonyms, antonyms';
+                    ? 'chinese, pinyin, vietnamese, topic, example_zh, usage_note, synonyms, antonyms, word_forms, common_phrases'
+                    : 'english, vietnamese, topic, example_en, example_vi, usage_note, synonyms, antonyms, word_forms, common_phrases';
                 $marks = implode(',', array_fill(0, count($values), '?'));
                 $statement = $pdo->prepare("INSERT INTO $table ($fields) VALUES ($marks)");
                 $statement->execute($values);

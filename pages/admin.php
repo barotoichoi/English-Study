@@ -75,6 +75,8 @@ if ($adminSection === 'words') {
                 <label>Cách dùng<textarea name="usage_note" rows="3" maxlength="1200"><?= $adminEsc($adminEditing['usage_note'] ?? '') ?></textarea></label>
                 <label>Từ đồng nghĩa<textarea name="synonyms" rows="2" maxlength="1200" placeholder="Phân cách bằng dấu phẩy"><?= $adminEsc($adminEditing['synonyms'] ?? '') ?></textarea></label>
                 <label>Từ trái nghĩa<textarea name="antonyms" rows="2" maxlength="1200" placeholder="Phân cách bằng dấu phẩy"><?= $adminEsc($adminEditing['antonyms'] ?? '') ?></textarea></label>
+                <label>Từ loại và dạng liên quan<textarea name="word_forms" rows="3" maxlength="1200" placeholder="Ví dụ: noun / adjective / adverb"><?= $adminEsc($adminEditing['word_forms'] ?? '') ?></textarea></label>
+                <label>Cụm từ thường dùng<textarea name="common_phrases" rows="3" maxlength="1200" placeholder="Ghi các cụm thường đi cùng từ này"><?= $adminEsc($adminEditing['common_phrases'] ?? '') ?></textarea></label>
                 <button class="button primary"><?= $adminEditing ? 'Lưu từ đã sửa' : 'Thêm từ tiếng Anh' ?> ↗</button>
             </form>
         <?php elseif ($adminSection === 'words'): ?>
@@ -87,6 +89,8 @@ if ($adminSection === 'words') {
                 <label>Cách dùng<textarea name="usage_note" rows="3" maxlength="1200"><?= $adminEsc($adminEditing['usage_note'] ?? '') ?></textarea></label>
                 <label>Từ đồng nghĩa<textarea name="synonyms" rows="2" maxlength="1200" placeholder="Phân cách bằng dấu phẩy"><?= $adminEsc($adminEditing['synonyms'] ?? '') ?></textarea></label>
                 <label>Từ trái nghĩa<textarea name="antonyms" rows="2" maxlength="1200" placeholder="Phân cách bằng dấu phẩy"><?= $adminEsc($adminEditing['antonyms'] ?? '') ?></textarea></label>
+                <label>Từ loại và dạng liên quan<textarea name="word_forms" rows="3" maxlength="1200" placeholder="Ví dụ: noun / adjective / adverb"><?= $adminEsc($adminEditing['word_forms'] ?? '') ?></textarea></label>
+                <label>Cụm từ thường dùng<textarea name="common_phrases" rows="3" maxlength="1200" placeholder="Ghi các cụm thường đi cùng từ này"><?= $adminEsc($adminEditing['common_phrases'] ?? '') ?></textarea></label>
                 <button class="button primary"><?= $adminEditing ? 'Lưu từ đã sửa' : 'Thêm từ tiếng Trung' ?> ↗</button>
             </form>
         <?php else: ?>
