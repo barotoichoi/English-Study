@@ -72,6 +72,9 @@ if ($adminSection === 'words') {
                 <label>Chủ đề<input name="topic" maxlength="80" value="<?= $adminEsc($adminEditing['topic'] ?? '') ?>" required></label>
                 <label>Ví dụ tiếng Anh<input name="example_en" maxlength="255" value="<?= $adminEsc($adminEditing['example_en'] ?? '') ?>" required></label>
                 <label>Nghĩa ví dụ<input name="example_vi" maxlength="255" value="<?= $adminEsc($adminEditing['example_vi'] ?? '') ?>" required></label>
+                <label>Cách dùng<textarea name="usage_note" rows="3" maxlength="1200"><?= $adminEsc($adminEditing['usage_note'] ?? '') ?></textarea></label>
+                <label>Từ đồng nghĩa<textarea name="synonyms" rows="2" maxlength="1200" placeholder="Phân cách bằng dấu phẩy"><?= $adminEsc($adminEditing['synonyms'] ?? '') ?></textarea></label>
+                <label>Từ trái nghĩa<textarea name="antonyms" rows="2" maxlength="1200" placeholder="Phân cách bằng dấu phẩy"><?= $adminEsc($adminEditing['antonyms'] ?? '') ?></textarea></label>
                 <button class="button primary"><?= $adminEditing ? 'Lưu từ đã sửa' : 'Thêm từ tiếng Anh' ?> ↗</button>
             </form>
         <?php elseif ($adminSection === 'words'): ?>
@@ -81,6 +84,9 @@ if ($adminSection === 'words') {
                 <label>Nghĩa tiếng Việt<input name="vietnamese" maxlength="180" value="<?= $adminEsc($adminEditing['vietnamese'] ?? '') ?>" required></label>
                 <label>Chủ đề<input name="topic" maxlength="80" value="<?= $adminEsc($adminEditing['topic'] ?? '') ?>" required></label>
                 <label>Ví dụ tiếng Trung<input name="example_zh" maxlength="255" value="<?= $adminEsc($adminEditing['example_zh'] ?? '') ?>" required></label>
+                <label>Cách dùng<textarea name="usage_note" rows="3" maxlength="1200"><?= $adminEsc($adminEditing['usage_note'] ?? '') ?></textarea></label>
+                <label>Từ đồng nghĩa<textarea name="synonyms" rows="2" maxlength="1200" placeholder="Phân cách bằng dấu phẩy"><?= $adminEsc($adminEditing['synonyms'] ?? '') ?></textarea></label>
+                <label>Từ trái nghĩa<textarea name="antonyms" rows="2" maxlength="1200" placeholder="Phân cách bằng dấu phẩy"><?= $adminEsc($adminEditing['antonyms'] ?? '') ?></textarea></label>
                 <button class="button primary"><?= $adminEditing ? 'Lưu từ đã sửa' : 'Thêm từ tiếng Trung' ?> ↗</button>
             </form>
         <?php else: ?>

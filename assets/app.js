@@ -56,3 +56,25 @@ if(wordGrid&&'IntersectionObserver'in window){
  },{threshold:.35});
  wordGrid.querySelectorAll('[data-word-id]').forEach(card=>observer.observe(card));
 }
+const wordDetailDialog=document.querySelector('#word-detail-dialog');
+if(wordDetailDialog){
+ const detailNodes={title:document.querySelector('#word-detail-title'),topic:document.querySelector('#word-detail-topic'),pronunciation:document.querySelector('#word-detail-pronunciation'),meaning:document.querySelector('#word-detail-meaning'),usage:document.querySelector('#word-detail-usage'),synonyms:document.querySelector('#word-detail-synonyms'),antonyms:document.querySelector('#word-detail-antonyms'),example:document.querySelector('#word-detail-example'),exampleTranslation:document.querySelector('#word-detail-example-translation')};
+ const setDetail=(node,value,fallback)=>{if(!node)return;node.textContent=value||fallback||'';node.classList.toggle('is-empty',!value)};
+ document.querySelectorAll('.word-detail-button').forEach(button=>button.addEventListener('click',()=>{
+  const data=button.dataset;
+  setDetail(detailNodes.title,data.detailWord,'');
+  setDetail(detailNodes.topic,data.detailTopic,'');
+  setDetail(detailNodes.pronunciation,data.detailPronunciation,'');
+  detailNodes.pronunciation.hidden=!data.detailPronunciation;
+  setDetail(detailNodes.meaning,data.detailMeaning,'');
+  setDetail(detailNodes.usage,data.detailUsage,'Chưa bổ sung cách dùng cho từ này.');
+  setDetail(detailNodes.synonyms,data.detailSynonyms,'Chưa bổ sung từ đồng nghĩa.');
+  setDetail(detailNodes.antonyms,data.detailAntonyms,'Chưa bổ sung từ trái nghĩa.');
+  setDetail(detailNodes.example,data.detailExample,'');
+  setDetail(detailNodes.exampleTranslation,data.detailExampleTranslation,'');
+  detailNodes.exampleTranslation.hidden=!data.detailExampleTranslation;
+  wordDetailDialog.showModal();
+ }));
+ document.querySelector('[data-word-detail-close]')?.addEventListener('click',()=>wordDetailDialog.close());
+ wordDetailDialog.addEventListener('click',event=>{if(event.target===wordDetailDialog)wordDetailDialog.close()});
+}

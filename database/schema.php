@@ -56,7 +56,10 @@ $pdo->exec("CREATE TABLE IF NOT EXISTS words_en (
     vietnamese VARCHAR(180) NOT NULL,
     topic VARCHAR(80) NOT NULL,
     example_en VARCHAR(255) NOT NULL,
-    example_vi VARCHAR(255) NOT NULL
+    example_vi VARCHAR(255) NOT NULL,
+    usage_note TEXT NULL,
+    synonyms TEXT NULL,
+    antonyms TEXT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
 $pdo->exec("CREATE TABLE IF NOT EXISTS words_zh (
@@ -65,8 +68,21 @@ $pdo->exec("CREATE TABLE IF NOT EXISTS words_zh (
     pinyin VARCHAR(140) NOT NULL,
     vietnamese VARCHAR(180) NOT NULL,
     topic VARCHAR(80) NOT NULL,
-    example_zh VARCHAR(255) NOT NULL
+    example_zh VARCHAR(255) NOT NULL,
+    usage_note TEXT NULL,
+    synonyms TEXT NULL,
+    antonyms TEXT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
+$wordDetailColumnCheck = $pdo->prepare("SELECT COUNT(*) FROM information_schema.columns WHERE table_schema = DATABASE() AND table_name = ? AND column_name = ?");
+foreach (['words_en', 'words_zh'] as $detailTable) {
+    foreach (['usage_note', 'synonyms', 'antonyms'] as $detailColumn) {
+        $wordDetailColumnCheck->execute([$detailTable, $detailColumn]);
+        if (!(int)$wordDetailColumnCheck->fetchColumn()) {
+            $pdo->exec("ALTER TABLE `$detailTable` ADD COLUMN `$detailColumn` TEXT NULL");
+        }
+    }
+}
 
 $pdo->exec("CREATE TABLE IF NOT EXISTS learned_words_en (
     user_id INT NOT NULL,

@@ -29,10 +29,10 @@ $wordTable = $lang === 'zh' ? 'words_zh' : 'words_en';
 $learnedTable = $lang === 'zh' ? 'learned_words_zh' : 'learned_words_en';
 $dailyViewsTable = $lang === 'zh' ? 'word_daily_views_zh' : 'word_daily_views_en';
 if ($lang === 'zh') {
-    $selectedColumns = 'w.id, NULL AS english, w.vietnamese, w.chinese, w.pinyin, w.topic, NULL AS example_en, NULL AS example_vi, w.example_zh';
+    $selectedColumns = 'w.id, NULL AS english, w.vietnamese, w.chinese, w.pinyin, w.topic, NULL AS example_en, NULL AS example_vi, w.example_zh, w.usage_note, w.synonyms, w.antonyms';
     $searchColumns = ['w.chinese', 'w.pinyin', 'w.vietnamese'];
 } else {
-    $selectedColumns = 'w.id, w.english, w.vietnamese, NULL AS chinese, NULL AS pinyin, w.topic, w.example_en, w.example_vi, NULL AS example_zh';
+    $selectedColumns = 'w.id, w.english, w.vietnamese, NULL AS chinese, NULL AS pinyin, w.topic, w.example_en, w.example_vi, NULL AS example_zh, w.usage_note, w.synonyms, w.antonyms';
     $searchColumns = ['w.english', 'w.vietnamese'];
 }
 

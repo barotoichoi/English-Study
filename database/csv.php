@@ -2,8 +2,8 @@
 function csvTableDefinitions(): array
 {
     return [
-        'words_en' => ['id', 'english', 'vietnamese', 'topic', 'example_en', 'example_vi'],
-        'words_zh' => ['id', 'chinese', 'pinyin', 'vietnamese', 'topic', 'example_zh'],
+        'words_en' => ['id', 'english', 'vietnamese', 'topic', 'example_en', 'example_vi', 'usage_note', 'synonyms', 'antonyms'],
+        'words_zh' => ['id', 'chinese', 'pinyin', 'vietnamese', 'topic', 'example_zh', 'usage_note', 'synonyms', 'antonyms'],
         'structures' => ['id', 'title', 'pattern', 'meaning', 'example', 'topic'],
     ];
 }

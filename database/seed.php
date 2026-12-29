@@ -40,3 +40,41 @@ if (!(int)$migration->fetchColumn()) {
         }
     }
 }
+
+$wordDetailsMigration = 'word_details_csv_seed_v1';
+$detailMigrationCheck = $pdo->prepare('SELECT COUNT(*) FROM app_migrations WHERE migration_key = ?');
+$detailMigrationCheck->execute([$wordDetailsMigration]);
+if (!(int)$detailMigrationCheck->fetchColumn()) {
+    $pdo->beginTransaction();
+    try {
+        foreach (['words_en', 'words_zh'] as $table) {
+            $path = __DIR__ . '/data/' . $table . '.csv';
+            $file = fopen($path, 'rb');
+            if (!$file) throw new RuntimeException("Không mở được file $path");
+            $header = fgetcsv($file, null, ',', '"', '\\');
+            if (isset($header[0])) $header[0] = preg_replace('/^\xEF\xBB\xBF/', '', (string)$header[0]);
+            if ($header !== csvTableDefinitions()[$table]) {
+                fclose($file);
+                throw new RuntimeException("Header của $table.csv không đúng.");
+            }
+            $positions = array_flip($header);
+            $update = $pdo->prepare("UPDATE $table SET usage_note = COALESCE(NULLIF(usage_note, ''), NULLIF(?, '')), synonyms = COALESCE(NULLIF(synonyms, ''), NULLIF(?, '')), antonyms = COALESCE(NULLIF(antonyms, ''), NULLIF(?, '')) WHERE id = ?");
+            while (($row = fgetcsv($file, null, ',', '"', '\\')) !== false) {
+                if ($row === [null] || $row === [] || !ctype_digit((string)($row[$positions['id']] ?? ''))) continue;
+                $update->execute([
+                    (string)($row[$positions['usage_note']] ?? ''),
+                    (string)($row[$positions['synonyms']] ?? ''),
+                    (string)($row[$positions['antonyms']] ?? ''),
+                    (int)$row[$positions['id']],
+                ]);
+            }
+            fclose($file);
+        }
+        $recordDetailsMigration = $pdo->prepare('INSERT INTO app_migrations (migration_key) VALUES (?)');
+        $recordDetailsMigration->execute([$wordDetailsMigration]);
+        $pdo->commit();
+    } catch (Throwable $error) {
+        if ($pdo->inTransaction()) $pdo->rollBack();
+        throw $error;
+    }
+}

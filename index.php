@@ -68,6 +68,6 @@ $showAuth = !$logged && (
 <?php else: ?>
     <?php require __DIR__ . '/pages/dashboard.php'; ?>
 <?php endif; ?>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=<?= (int)filemtime(__DIR__ . '/assets/app.js') ?>"></script>
 </body>
 </html>

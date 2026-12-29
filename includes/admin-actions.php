@@ -19,6 +19,17 @@ function adminActionText(string $field, int $maxLength): string
     return $value;
 }
 
+function adminActionOptionalText(string $field, int $maxLength = 1200): ?string
+{
+    $rawValue = $_POST[$field] ?? '';
+    if (!is_string($rawValue)) throw new InvalidArgumentException('Nội dung chi tiết không hợp lệ.');
+    $value = trim($rawValue);
+    if (mb_strlen($value, 'UTF-8') > $maxLength) {
+        throw new InvalidArgumentException('Nội dung chi tiết quá dài.');
+    }
+    return $value === '' ? null : $value;
+}
+
 function adminActionRedirect(string $section, string $catalog = 'en', bool $saved = false): void
 {
     $_SESSION['admin_notice'] = $saved ? 'Đã lưu thay đổi.' : 'Đã xóa mục đã chọn.';
@@ -53,8 +64,11 @@ if (in_array($adminAction, $adminActions, true)) {
                     adminActionText('topic', 80),
                     adminActionText('example_en', 255),
                     adminActionText('example_vi', 255),
+                    adminActionOptionalText('usage_note'),
+                    adminActionOptionalText('synonyms'),
+                    adminActionOptionalText('antonyms'),
                 ];
-                $columns = 'english=?, vietnamese=?, topic=?, example_en=?, example_vi=?';
+                $columns = 'english=?, vietnamese=?, topic=?, example_en=?, example_vi=?, usage_note=?, synonyms=?, antonyms=?';
             } else {
                 $table = 'words_zh';
                 $values = [
@@ -63,8 +77,11 @@ if (in_array($adminAction, $adminActions, true)) {
                     adminActionText('vietnamese', 180),
                     adminActionText('topic', 80),
                     adminActionText('example_zh', 255),
+                    adminActionOptionalText('usage_note'),
+                    adminActionOptionalText('synonyms'),
+                    adminActionOptionalText('antonyms'),
                 ];
-                $columns = 'chinese=?, pinyin=?, vietnamese=?, topic=?, example_zh=?';
+                $columns = 'chinese=?, pinyin=?, vietnamese=?, topic=?, example_zh=?, usage_note=?, synonyms=?, antonyms=?';
             }
 
             if ($wordId > 0) {
@@ -73,8 +90,8 @@ if (in_array($adminAction, $adminActions, true)) {
                 $statement->execute($values);
             } else {
                 $fields = $catalog === 'zh'
-                    ? 'chinese, pinyin, vietnamese, topic, example_zh'
-                    : 'english, vietnamese, topic, example_en, example_vi';
+                    ? 'chinese, pinyin, vietnamese, topic, example_zh, usage_note, synonyms, antonyms'
+                    : 'english, vietnamese, topic, example_en, example_vi, usage_note, synonyms, antonyms';
                 $marks = implode(',', array_fill(0, count($values), '?'));
                 $statement = $pdo->prepare("INSERT INTO $table ($fields) VALUES ($marks)");
                 $statement->execute($values);
