@@ -6,27 +6,31 @@ function db(): PDO {
     static $pdo;
     if ($pdo) return $pdo;
 
-    // Local overrides are kept out of Git. On hosting, upload this file once
-    // with the database credentials supplied by the hosting control panel.
+    // Local overrides are kept out of Git. Hosting config is uploaded by the
+    // deployment workflow. Read the returned array directly because some
+    // shared hosts (including InfinityFree) disable putenv().
+    $config = [];
     $localConfig = __DIR__ . '/config.local.php';
     if (is_file($localConfig)) {
-        $config = require $localConfig;
-        if (is_array($config)) {
-            foreach ($config as $key => $value) {
-                if (is_string($key) && is_scalar($value)) {
-                    putenv($key . '=' . (string)$value);
-                }
-            }
-        }
+        $loadedConfig = require $localConfig;
+        if (is_array($loadedConfig)) $config = $loadedConfig;
     }
 
-    $host = getenv('DB_HOST') ?: '127.0.0.1';
-    $port = getenv('DB_PORT') ?: '3307';
-    $name = getenv('DB_NAME') ?: 'lingua_young';
-    $user = getenv('DB_USER') ?: 'root';
-    $pass = getenv('DB_PASS') ?: '';
-    $createDatabaseSetting = getenv('DB_CREATE_DATABASE');
-    $createDatabase = filter_var($createDatabaseSetting === false ? '1' : $createDatabaseSetting, FILTER_VALIDATE_BOOLEAN);
+    $readSetting = static function (string $key, string $default) use ($config): string {
+        if (isset($config[$key]) && is_scalar($config[$key]) && (string)$config[$key] !== '') {
+            return (string)$config[$key];
+        }
+        $environmentValue = getenv($key);
+        return $environmentValue !== false && $environmentValue !== '' ? $environmentValue : $default;
+    };
+
+    $host = $readSetting('DB_HOST', '127.0.0.1');
+    $port = $readSetting('DB_PORT', '3307');
+    $name = $readSetting('DB_NAME', 'lingua_young');
+    $user = $readSetting('DB_USER', 'root');
+    $pass = $readSetting('DB_PASS', '');
+    $createDatabaseSetting = $readSetting('DB_CREATE_DATABASE', '1');
+    $createDatabase = filter_var($createDatabaseSetting, FILTER_VALIDATE_BOOLEAN);
 
     $dsn = "mysql:host=$host;port=$port;charset=utf8mb4";
     if (!$createDatabase) $dsn .= ';dbname=' . $name;
