@@ -42,3 +42,17 @@ if(flashcardDeck){
  document.querySelector('#flashcard-next')?.addEventListener('click',()=>{current=(current+1)%cards.length;flipped=false;render()});
  document.querySelector('#flashcard-shuffle')?.addEventListener('click',()=>{for(let i=cards.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[cards[i],cards[j]]=[cards[j],cards[i]]}current=0;flipped=false;render()});
 }
+const wordGrid=document.querySelector('.word-grid[data-view-token]');
+if(wordGrid&&'IntersectionObserver'in window){
+ const viewToken=wordGrid.dataset.viewToken;
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+   if(!entry.isIntersecting)return;
+   const card=entry.target;
+   observer.unobserve(card);
+   const payload=new URLSearchParams({action:'track_word_view',word_id:card.dataset.wordId||'',language:card.dataset.language||'',view_token:viewToken});
+   fetch('index.php',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/x-www-form-urlencoded;charset=UTF-8'},body:payload,keepalive:true}).catch(()=>{});
+  });
+ },{threshold:.35});
+ wordGrid.querySelectorAll('[data-word-id]').forEach(card=>observer.observe(card));
+}

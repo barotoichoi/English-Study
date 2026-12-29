@@ -86,13 +86,31 @@ $pdo->exec("CREATE TABLE IF NOT EXISTS learned_words_zh (
     FOREIGN KEY(word_id) REFERENCES words_zh(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
+$pdo->exec("CREATE TABLE IF NOT EXISTS word_daily_views_en (
+    word_id INT NOT NULL,
+    viewed_on DATE NOT NULL,
+    view_count INT UNSIGNED NOT NULL DEFAULT 0,
+    PRIMARY KEY(word_id, viewed_on),
+    KEY idx_word_views_en_day_count (viewed_on, view_count),
+    FOREIGN KEY(word_id) REFERENCES words_en(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
+$pdo->exec("CREATE TABLE IF NOT EXISTS word_daily_views_zh (
+    word_id INT NOT NULL,
+    viewed_on DATE NOT NULL,
+    view_count INT UNSIGNED NOT NULL DEFAULT 0,
+    PRIMARY KEY(word_id, viewed_on),
+    KEY idx_word_views_zh_day_count (viewed_on, view_count),
+    FOREIGN KEY(word_id) REFERENCES words_zh(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
 $pdo->exec("CREATE TABLE IF NOT EXISTS app_migrations (
     migration_key VARCHAR(100) PRIMARY KEY,
     applied_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
 // Existing InfinityFree databases may have created tables with latin1 defaults.
-foreach (['users', 'words', 'learned_words', 'structures', 'words_en', 'words_zh', 'learned_words_en', 'learned_words_zh'] as $table) {
+foreach (['users', 'words', 'learned_words', 'structures', 'words_en', 'words_zh', 'learned_words_en', 'learned_words_zh', 'word_daily_views_en', 'word_daily_views_zh'] as $table) {
     $collation = $pdo->query("SELECT TABLE_COLLATION FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = '$table'")->fetchColumn();
     if ($collation && stripos((string)$collation, 'utf8mb4_') !== 0) {
         $pdo->exec("ALTER TABLE `$table` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
