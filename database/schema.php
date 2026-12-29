@@ -7,7 +7,7 @@ $pdo->exec("CREATE TABLE IF NOT EXISTS users (
     password VARCHAR(255) NOT NULL,
     learn_lang ENUM('en','zh') NOT NULL DEFAULT 'en',
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
-) ENGINE=InnoDB");
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
 // Migrate installations created before phone-based sign-in was added.
 $phoneColumn = $pdo->query("SELECT COUNT(*) FROM information_schema.columns WHERE table_schema = DATABASE() AND table_name = 'users' AND column_name = 'phone'")->fetchColumn();
@@ -25,7 +25,7 @@ $pdo->exec("CREATE TABLE IF NOT EXISTS words (
     example_en VARCHAR(255) NOT NULL,
     example_vi VARCHAR(255) NOT NULL,
     example_zh VARCHAR(255) NOT NULL
-) ENGINE=InnoDB");
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
 $pdo->exec("CREATE TABLE IF NOT EXISTS learned_words (
     user_id INT NOT NULL,
@@ -34,7 +34,7 @@ $pdo->exec("CREATE TABLE IF NOT EXISTS learned_words (
     PRIMARY KEY(user_id, word_id),
     FOREIGN KEY(user_id) REFERENCES users(id) ON DELETE CASCADE,
     FOREIGN KEY(word_id) REFERENCES words(id) ON DELETE CASCADE
-) ENGINE=InnoDB");
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
 
 $pdo->exec("CREATE TABLE IF NOT EXISTS structures (
     id INT AUTO_INCREMENT PRIMARY KEY,
@@ -43,5 +43,18 @@ $pdo->exec("CREATE TABLE IF NOT EXISTS structures (
     meaning VARCHAR(180) NOT NULL,
     example VARCHAR(255) NOT NULL,
     topic VARCHAR(80) NOT NULL
-) ENGINE=InnoDB");
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
+$pdo->exec("CREATE TABLE IF NOT EXISTS app_migrations (
+    migration_key VARCHAR(100) PRIMARY KEY,
+    applied_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci");
+
+// Existing InfinityFree databases may have created tables with latin1 defaults.
+foreach (['users', 'words', 'learned_words', 'structures'] as $table) {
+    $collation = $pdo->query("SELECT TABLE_COLLATION FROM information_schema.TABLES WHERE TABLE_SCHEMA = DATABASE() AND TABLE_NAME = '$table'")->fetchColumn();
+    if ($collation && stripos((string)$collation, 'utf8mb4_') !== 0) {
+        $pdo->exec("ALTER TABLE `$table` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci");
+    }
+}
 
