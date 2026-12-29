@@ -1,4 +1,4 @@
-<main class="auth-wrap">
+﻿<main class="auth-wrap">
     <section class="auth-art">
         <a class="brand" href="index.php"><span class="brand-mark">l.</span>lingo<span class="brand-dot">.</span>lab</a>
         <div class="art-copy"><span class="eyebrow">A LITTLE EVERY DAY ✳</span><h1>Thêm một ngôn ngữ,<br><em>thêm một phiên bản</em><br>của bạn.</h1><p>Học tiếng Anh và tiếng Trung theo nhịp riêng. Chậm một chút cũng được, miễn là mình vẫn tiến lên.</p></div>
@@ -38,7 +38,7 @@
                 <button class="button primary full">Tìm tài khoản <span>⌕</span></button>
                 <?php if ($recoveryNotice): ?><div class="recovery-result"><?= htmlspecialchars($recoveryNotice, ENT_QUOTES, 'UTF-8') ?></div><?php endif; ?>
             </form>
-            <p class="auth-foot">Một tài khoản nhỏ, một hành trình dài hơn <span>✦</span></p>
+            <p class="auth-foot">Một tài khoản nhỏ, một hành trình dài hơn <span>✦</span><br><a href="index.php">Tiếp tục học không cần đăng nhập ↗</a></p>
         </div>
     </section>
 </main>

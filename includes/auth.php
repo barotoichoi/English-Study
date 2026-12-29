@@ -17,7 +17,8 @@ if (isset($_GET['logout'])) {
     exit;
 }
 
-$authTab = isset($_GET['recover']) ? 'recovery' : (isset($_GET['register']) ? 'register' : 'login');
+$requestedAuthTab = $_GET['auth'] ?? '';
+$authTab = isset($_GET['recover']) || $requestedAuthTab === 'recovery' ? 'recovery' : ($requestedAuthTab === 'register' ? 'register' : 'login');
 $recoveryNotice = '';
 $recoveryPhone = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -100,10 +101,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             header('Location: index.php?view=account&password=updated');
             exit;
         }
-    } elseif (isset($_SESSION['uid']) && $action === 'language') {
+    } elseif ($action === 'language') {
         $lang = ($_POST['lang'] ?? 'en') === 'zh' ? 'zh' : 'en';
-        $update = $pdo->prepare('UPDATE users SET learn_lang = ? WHERE id = ?');
-        $update->execute([$lang, $_SESSION['uid']]);
+        if (isset($_SESSION['uid'])) {
+            $update = $pdo->prepare('UPDATE users SET learn_lang = ? WHERE id = ?');
+            $update->execute([$lang, $_SESSION['uid']]);
+        } else {
+            $_SESSION['guest_lang'] = $lang;
+        }
         header('Location: index.php');
         exit;
     } elseif (isset($_SESSION['uid']) && $action === 'learn') {

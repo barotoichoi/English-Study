@@ -13,6 +13,11 @@ try {
 
 require __DIR__ . '/includes/auth.php';
 require __DIR__ . '/includes/queries.php';
+$authAction = $_POST['action'] ?? '';
+$showAuth = !$logged && (
+    isset($_GET['auth']) ||
+    in_array($authAction, ['login', 'register', 'find_account'], true)
+);
 ?>
 <!doctype html>
 <html lang="vi">
@@ -27,10 +32,10 @@ require __DIR__ . '/includes/queries.php';
     <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<?php if ($logged): ?>
-    <?php require __DIR__ . '/pages/dashboard.php'; ?>
-<?php else: ?>
+<?php if ($showAuth): ?>
     <?php require __DIR__ . '/pages/login.php'; ?>
+<?php else: ?>
+    <?php require __DIR__ . '/pages/dashboard.php'; ?>
 <?php endif; ?>
 <script src="assets/app.js"></script>
 </body>
