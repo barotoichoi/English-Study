@@ -10,12 +10,17 @@ $totalPages = 1;
 $totalWords = 0;
 $lang = ($_SESSION['guest_lang'] ?? 'en') === 'zh' ? 'zh' : 'en';
 $learned = 0;
+$isAdmin = false;
 
 if ($logged) {
-    $userQuery = $pdo->prepare('SELECT learn_lang FROM users WHERE id = ?');
+    $userQuery = $pdo->prepare('SELECT learn_lang, role FROM users WHERE id = ?');
     $userQuery->execute([$_SESSION['uid']]);
-    $lang = $userQuery->fetchColumn() === 'zh' ? 'zh' : 'en';
+    $currentUser = $userQuery->fetch();
+    $lang = ($currentUser['learn_lang'] ?? 'en') === 'zh' ? 'zh' : 'en';
+    $isAdmin = ($currentUser['role'] ?? 'user') === 'admin';
 }
+
+if ($view === 'admin' && !$isAdmin) $view = 'home';
 
 $wordTable = $lang === 'zh' ? 'words_zh' : 'words_en';
 $learnedTable = $lang === 'zh' ? 'learned_words_zh' : 'learned_words_en';

@@ -17,7 +17,15 @@ Trang đăng ký mở trực tiếp tại `http://localhost/project/Englishstudy
 - Số điện thoại / đăng nhập: `0900000001`
 - Mật khẩu: `Admin1Test!`
 
-Đây là tài khoản học thử thông thường, chưa có quyền quản trị riêng.
+Trên XAMPP, tài khoản này có quyền quản trị để thử trang **Quản lý**.
+
+Trên hosting, để cấp quyền quản trị cho tài khoản đã đăng ký, mở phpMyAdmin của hosting và chạy câu lệnh sau, thay email bằng email của tài khoản đó:
+
+```sql
+UPDATE users SET role = 'admin' WHERE email = 'email-cua-ban@example.com';
+```
+
+Trang **Quản lý** cho phép admin thêm, sửa, xóa từ tiếng Anh, từ tiếng Trung và cấu trúc câu. Xóa từ sẽ xóa cả tiến độ học gắn với từ đó.
 
 MySQL XAMPP trên máy này chạy cổng `3307` vì MySQL Server 8.0 riêng đang dùng cổng `3306`. Có thể đổi kết nối bằng các biến `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, `DB_PASS` trong `includes/config.local.php` (file này không được đưa lên Git).
 
@@ -42,9 +50,11 @@ Tài khoản `admin1` của XAMPP không tự chuyển lên database mới. Sau 
 - `database/data/words_en.csv`, `database/data/words_zh.csv`, `database/data/structures.csv`: dữ liệu CSV UTF-8 tách theo bảng.
 - `database/csv.php`: hàm đọc/ghi CSV.
 - `database/sync.php`: công cụ đồng bộ database ↔ CSV, chỉ chạy bằng PHP CLI.
+- `database/promote-admin.php`: cấp quyền quản trị cho tài khoản đã đăng ký trên XAMPP bằng PHP CLI.
 - `includes/auth.php`: đăng nhập, đăng ký, đăng xuất, chọn ngôn ngữ, đánh dấu từ đã học.
+- `includes/admin-actions.php`: xử lý thao tác quản trị có kiểm tra quyền và CSRF.
 - `includes/queries.php`: truy vấn dữ liệu theo trang/chủ đề/tìm kiếm.
-- `pages/login.php`, `pages/dashboard.php`, `pages/database-error.php`: giao diện từng trang.
+- `pages/login.php`, `pages/dashboard.php`, `pages/admin.php`, `pages/database-error.php`: giao diện từng trang.
 - `assets/style.css`, `assets/app.js`: giao diện và tương tác trình duyệt.
 - `database/setup.sql`: bản sao database đời trước để khôi phục dữ liệu; ứng dụng tự tạo và di trú sang các bảng ngôn ngữ mới khi được mở.
 

@@ -12,6 +12,7 @@ try {
 }
 
 require __DIR__ . '/includes/auth.php';
+require __DIR__ . '/includes/admin-actions.php';
 require __DIR__ . '/includes/queries.php';
 $authAction = $_POST['action'] ?? '';
 $showAuth = !$logged && (

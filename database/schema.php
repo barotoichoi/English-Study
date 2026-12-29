@@ -15,6 +15,11 @@ if (!(int)$phoneColumn) {
     $pdo->exec('ALTER TABLE users ADD COLUMN phone VARCHAR(25) NULL, ADD UNIQUE KEY uniq_users_phone (phone)');
 }
 
+$roleColumn = $pdo->query("SELECT COUNT(*) FROM information_schema.columns WHERE table_schema = DATABASE() AND table_name = 'users' AND column_name = 'role'")->fetchColumn();
+if (!(int)$roleColumn) {
+    $pdo->exec("ALTER TABLE users ADD COLUMN role ENUM('user','admin') NOT NULL DEFAULT 'user' AFTER password");
+}
+
 $pdo->exec("CREATE TABLE IF NOT EXISTS words (
     id INT AUTO_INCREMENT PRIMARY KEY,
     english VARCHAR(120) NOT NULL,
